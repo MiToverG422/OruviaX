@@ -62,7 +62,7 @@ internal fun BoxScope.DeskCheck(
     }
     val showing = visible || alpha.value > 0f
     val effects = LocalCouiOpen17Effects.current
-    val glass = showing && !marked && effects.backgroundBlur && artwork != null
+    val glass = showing && !marked && LocalAppearance.current.supportsFeatureBackground && effects.backgroundBlur && artwork != null
     // Record just this icon, excluding its badge. Only empty glass badges need a copy.
     val icon = if (glass) rememberGraphicsLayer() else null
     artwork?.invoke(if (icon == null) Modifier else Modifier.drawWithContent {
@@ -101,6 +101,8 @@ internal fun BoxScope.DeskCheck(
         } else {
             // The fallback assets both have a light mark on a 20-unit viewport.
             val check = remember { Path() }
+            val ink = if (marked && LocalAppearance.current.style == UiStyle.MD3E)
+                LocalPalette.current.onPrimary else Color(0xfffafafa)
             Canvas(Modifier.matchParentSize()) {
                 val u = size.width / 20f
                 check.reset()
@@ -112,7 +114,7 @@ internal fun BoxScope.DeskCheck(
                 check.lineTo(4.89f * u, 10.38f * u)
                 check.lineTo(5.82f * u, 9.45f * u)
                 check.close()
-                drawPath(check, Color(0xfffafafa))
+                drawPath(check, ink)
             }
         }
     }

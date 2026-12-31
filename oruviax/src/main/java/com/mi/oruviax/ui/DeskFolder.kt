@@ -47,7 +47,6 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.graphics.TransformOrigin
 import androidx.compose.ui.graphics.graphicsLayer
-import com.mi.couiopen17.CouiOpen17Theme
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.layout.LayoutCoordinates
 import androidx.compose.ui.layout.boundsInRoot
@@ -706,7 +705,7 @@ internal fun DeskOpenFolder(
             minOf(top, limit.coerceAtLeast(status)).coerceAtLeast(0.dp)
         }
         val shape = RoundedCornerShape(if (landscape) 15.dp else 30.dp)
-        val dark = CouiOpen17Theme.isDark
+        val dark = deskIsDark
         // DeskWallpaper owns the material mix. A second full-screen tint here
         // would obscure both the wallpaper and the workspace during handoff.
         if (!motion.released) Spacer(Modifier.matchParentSize()

@@ -55,6 +55,36 @@ class OruviaControlsTest {
     @Test fun lightControls() = verify(Mode.Light)
     @Test fun darkControls() = verify(Mode.Dark)
 
+    private fun assertFixedDuringDrag(handle: SemanticsNodeInteraction, content: SemanticsNodeInteraction) {
+        // The outer hit box stays put even when the inner layer is pulled out of its clip.
+        val initial = content.assertIsDisplayed().fetchSemanticsNode().boundsInRoot
+        handle.performTouchInput {
+            down(center)
+            advanceEventTime(android.view.ViewConfiguration.getLongPressTimeout() + 100L)
+            moveTo(center + Offset(width * .4f, -height * 2.5f))
+        }
+        try {
+            rule.mainClock.advanceTimeBy(250)
+            val dragged = content.assertIsDisplayed().fetchSemanticsNode().boundsInRoot
+            check(initial == dragged) { "Bottom bar moved from $initial to $dragged" }
+        } finally {
+            handle.performTouchInput {
+                moveTo(center)
+                up()
+            }
+        }
+    }
+
+    @Test fun heldDragKeepsTabsInPlaceAndCancelsThePress() {
+        open(Mode.Dark)
+        val features = tab(R.string.tab_features)
+        val home = tab(R.string.tab_home)
+        assertFixedDuringDrag(features, home)
+        home.assertIsSelected()
+        features.performTouchInput { click() }
+        features.assertIsSelected()
+    }
+
     @Test fun compactLanguageMenuFitsLabelsAndReopensAtTheLastSelection() {
         val kit = UiStyle.ORUVIA.kit
         val options = AppLanguage.entries.map { it.nativeName.ifEmpty { "跟随系统" } }
@@ -108,6 +138,8 @@ class OruviaControlsTest {
         node("couiAppBarBlur").assertDoesNotExist()
         val compact = node("bottomBarFolder").assertIsDisplayed()
         shot("compact")
+        val expand = rule.activity.getString(com.mi.couiopen17.R.string.coui_open_17_bottom_bar_expand)
+        assertFixedDuringDrag(compact, rule.onNodeWithContentDescription(expand, useUnmergedTree = true))
         compact.performTouchInput { click() }
         tab(R.string.tab_home).assertIsDisplayed().performTouchInput { click() }
         tab(R.string.tab_home).assertIsSelected()

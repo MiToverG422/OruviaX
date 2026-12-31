@@ -2,15 +2,25 @@ package com.mi.oruviax.ui
 
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.background
+import androidx.compose.foundation.selection.selectableGroup
+import androidx.compose.material3.ButtonGroupDefaults
+import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
+import androidx.compose.material3.Slider as MaterialSlider
+import androidx.compose.material3.Text
+import androidx.compose.material3.ToggleButton
+import androidx.compose.material3.rememberSliderState
 import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.role
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
-import com.mi.couiopen17.CouiOpen17ResetRow
 import com.mi.couiopen17.CouiOpen17SegmentedControl
 import com.mi.couiopen17.CouiOpen17SectionSlider
 import com.mi.couiopen17.CouiOpen17SettingsSlider
@@ -69,11 +79,11 @@ private fun DeskManualSettings(kit: UiKit, storage: DeskStorage, reset: String) 
         if (haptic) haptics.performHapticFeedback(HapticFeedbackType.TextHandleMove)
         storage.changeStyle(next)
     }
-    val flat = LocalAppearance.current.style == UiStyle.ORUVIA
+    val folderEffects = LocalAppearance.current.supportsFeatureBackground
     kit.JoinedRows(buildList<Slot> {
         add {
             kit.Item(stringResource(R.string.desk_width), below = {
-                CouiOpen17SegmentedControl(
+                DeskColumns(
                     labels = (3..5).map { stringResource(R.string.desk_columns, it) },
                     selectedIndex = style.columns - 3,
                     onSelect = { change(storage.style.copy(columns = it + 3)) },
@@ -82,7 +92,7 @@ private fun DeskManualSettings(kit: UiKit, storage: DeskStorage, reset: String) 
             })
         }
         add {
-            DeskSlider(R.string.desk_icon_size, "deskSize", style.iconSize, defaults.iconSize, 0..100,
+            kit.DeskSlider(R.string.desk_icon_size, "deskSize", style.iconSize, defaults.iconSize, 0..100,
                 "${style.iconDp.toInt()} dp", reset,
             ) { value, haptic -> change(storage.style.copy(iconSize = value), haptic) }
         }
@@ -92,12 +102,12 @@ private fun DeskManualSettings(kit: UiKit, storage: DeskStorage, reset: String) 
                 1 -> R.string.desk_superellipse
                 else -> R.string.desk_rect
             }
-            DeskSlider(R.string.desk_radius, "deskRadius", style.corner, defaults.corner, 0..2,
+            kit.DeskSlider(R.string.desk_radius, "deskRadius", style.corner, defaults.corner, 0..2,
                 stringResource(shape), reset, sectioned = true,
             ) { value, haptic -> change(storage.style.copy(corner = value), haptic) }
         }
         add {
-            DeskSlider(R.string.desk_label_size, "deskFont", style.fontIndex, defaults.fontIndex, 0..4,
+            kit.DeskSlider(R.string.desk_label_size, "deskFont", style.fontIndex, defaults.fontIndex, 0..4,
                 "${style.nameDp} dp", reset, enabled = !style.hideLabels, sectioned = true,
             ) { value, haptic -> change(storage.style.copy(fontIndex = value), haptic) }
         }
@@ -108,7 +118,7 @@ private fun DeskManualSettings(kit: UiKit, storage: DeskStorage, reset: String) 
                 }
             }
         }
-        if (flat) return@buildList
+        if (!folderEffects) return@buildList
         add {
             Box(Modifier.testTag("deskFolderBlur")) {
                 kit.SwitchItem(stringResource(R.string.desk_folder_blur), style.folderBlur) {
@@ -126,21 +136,58 @@ private fun DeskManualSettings(kit: UiKit, storage: DeskStorage, reset: String) 
     })
 }
 
+@OptIn(ExperimentalMaterial3ExpressiveApi::class)
 @Composable
-private fun DeskSlider(
+private fun DeskColumns(labels: List<String>, selectedIndex: Int, onSelect: (Int) -> Unit, modifier: Modifier) {
+    if (LocalAppearance.current.style.isCoui) {
+        CouiOpen17SegmentedControl(
+            labels = labels, selectedIndex = selectedIndex, onSelect = onSelect, modifier = modifier,
+        )
+        return
+    }
+    Row(modifier.fillMaxWidth().selectableGroup(),
+        horizontalArrangement = Arrangement.spacedBy(ButtonGroupDefaults.ConnectedSpaceBetween)) {
+        labels.forEachIndexed { index, label ->
+            ToggleButton(
+                checked = index == selectedIndex,
+                onCheckedChange = { if (it) onSelect(index) },
+                modifier = Modifier.weight(1f).semantics { role = Role.RadioButton },
+                shapes = when (index) {
+                    0 -> ButtonGroupDefaults.connectedLeadingButtonShapes()
+                    labels.lastIndex -> ButtonGroupDefaults.connectedTrailingButtonShapes()
+                    else -> ButtonGroupDefaults.connectedMiddleButtonShapes()
+                },
+                contentPadding = PaddingValues(horizontal = 4.dp),
+            ) { Text(label, textAlign = TextAlign.Center) }
+        }
+    }
+}
+
+@Composable
+private fun UiKit.DeskSlider(
     label: Int, tag: String, value: Int, default: Int, range: IntRange, display: String, reset: String,
     enabled: Boolean = true, sectioned: Boolean = false, change: (Int, Boolean) -> Unit,
 ) {
     val title = stringResource(label)
-    CouiOpen17ResetRow(
-        title = title, value = display, resetLabel = "$reset · $title",
-        onReset = { change(default, true) }, isDefault = value == default, enabled = enabled,
+    SliderRow(
+        title = title, displayValue = display, resetLabel = "$reset · $title",
+        reset = { change(default, true) }, isDefault = value == default, enabled = enabled,
     ) {
         val modifier = Modifier.fillMaxWidth().testTag(tag)
-        if (sectioned) CouiOpen17SectionSlider(value, { change(it, false) }, modifier, enabled, range)
-        else CouiOpen17SettingsSlider(value.toFloat(), { change(it.roundToInt(), true) },
-            modifier = modifier, enabled = enabled,
-            valueRange = range.first.toFloat()..range.last.toFloat(), steps = range.last - range.first - 1)
+        val bounds = range.first.toFloat()..range.last.toFloat()
+        val steps = range.last - range.first - 1
+        if (LocalAppearance.current.style.isCoui) {
+            if (sectioned) CouiOpen17SectionSlider(value, { change(it, false) }, modifier, enabled, range)
+            else CouiOpen17SettingsSlider(value.toFloat(), { change(it.roundToInt(), true) },
+                modifier = modifier, enabled = enabled, valueRange = bounds, steps = steps)
+        } else if (sectioned) {
+            val state = rememberSliderState(value.toFloat(), steps, bounds)
+            state.value = value.toFloat()
+            MaterialSlider(state, onValueChange = { change(it.roundToInt(), true) },
+                modifier = modifier, enabled = enabled)
+        } else {
+            Slider(value / 100f, enabled, modifier) { change((it * 100).roundToInt(), false) }
+        }
     }
 }
 

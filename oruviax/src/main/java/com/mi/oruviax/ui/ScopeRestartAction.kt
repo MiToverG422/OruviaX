@@ -176,20 +176,27 @@ internal fun ScopeRestartButton(
                 Modifier.size(24.dp).then(LocalCouiOpen17ChromeForeground.current))
         }
     } else {
-        // IconButton has its own click detector. Use a single gesture detector for both actions.
-        val interactions = remember { MutableInteractionSource() }
-        val pressed by interactions.collectIsPressedAsState()
-        val shapes = IconButtonDefaults.shapes()
-        val colors = IconButtonDefaults.iconButtonColors()
-        Box(modifier.minimumInteractiveComponentSize().size(IconButtonDefaults.smallContainerSize())
-            .clip(if (pressed) shapes.pressedShape else shapes.shape)
-            .combinedClickable(
-                interactionSource = interactions, indication = ripple(), enabled = available, role = Role.Button,
-                onClick = click, onLongClick = longClick, onLongClickLabel = longLabel,
-            ), contentAlignment = Alignment.Center) {
-            Glyph(R.drawable.ic_restart_scope, if (available) colors.contentColor else colors.disabledContentColor,
-                Modifier.size(24.dp))
-        }
+        MaterialLongClickTool(R.drawable.ic_restart_scope, modifier, available, click, longLabel, longClick)
+    }
+}
+
+@Composable
+internal fun MaterialLongClickTool(
+    icon: Int, modifier: Modifier, enabled: Boolean, click: () -> Unit, longLabel: String, longClick: () -> Unit,
+) {
+    // IconButton has its own click detector. Use a single gesture detector for both actions.
+    val interactions = remember { MutableInteractionSource() }
+    val pressed by interactions.collectIsPressedAsState()
+    val shapes = IconButtonDefaults.shapes()
+    val colors = IconButtonDefaults.iconButtonColors()
+    Box(modifier.minimumInteractiveComponentSize().size(IconButtonDefaults.smallContainerSize())
+        .clip(if (pressed) shapes.pressedShape else shapes.shape)
+        .combinedClickable(
+            interactionSource = interactions, indication = ripple(), enabled = enabled, role = Role.Button,
+            onClick = click, onLongClick = longClick, onLongClickLabel = longLabel,
+        ), contentAlignment = Alignment.Center) {
+        Glyph(icon, if (enabled) colors.contentColor else colors.disabledContentColor,
+            Modifier.size(24.dp))
     }
 }
 

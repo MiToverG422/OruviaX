@@ -136,7 +136,6 @@ internal fun <T : Any> RootNavDisplay(
     // System back and in-page swipes share this dispatcher. Always handle completion,
     // even when the user has opted out of the interactive preview.
     val appearance = LocalAppearance.current
-    val iconMotion = animate && appearance.style.isCoui
     val canPreview = appearance.predictiveBack && handleBack && previousEntry != null
     val dragging by remember(canPreview, navigationState) {
         derivedStateOf { canPreview && navigationState.transitionState is InProgress }
@@ -171,7 +170,7 @@ internal fun <T : Any> RootNavDisplay(
     // the final layer removal / isRunning change from the BoxWithConstraints scope.
     val reportedTransitionRunning = transitionRunning
     SideEffect {
-        featureHost.syncInput(enabled = iconMotion && !reportedTransitionRunning, displayedFlight = flight.takeIf { iconMotion })
+        featureHost.syncInput(enabled = animate && !reportedTransitionRunning, displayedFlight = flight.takeIf { animate })
         onTransitionRunningChanged(reportedTransitionRunning)
     }
 
@@ -230,7 +229,7 @@ internal fun <T : Any> RootNavDisplay(
     for (motion in flights) key(motion) {
         val closing = motion.target !in stackKeys
         val preview = motion === flight && featureDrag
-        val orphaned = !iconMotion || motion.source !in stackKeys || (!closing && motion !== flight)
+        val orphaned = !animate || motion.source !in stackKeys || (!closing && motion !== flight)
         LaunchedEffect(closing, preview, orphaned, if (preview) motion.swipeSerial else 0) {
             if (orphaned) {
                 featureHost.flights.remove(motion)
@@ -290,7 +289,7 @@ internal fun <T : Any> RootNavDisplay(
     }
     val featureCorner = if (flight != null) physicalCorner ?: 30.dp else 0.dp
     val background = androidx.compose.material3.MaterialTheme.colorScheme.background
-    val display = if (iconMotion) modifier.featureReturnInput(featureHost, featureBar) else modifier
+    val display = if (animate) modifier.featureReturnInput(featureHost, featureBar) else modifier
     BoxWithConstraints(modifier = if (flight != null) display.background(background) else display) {
         val width = constraints.maxWidth.coerceAtLeast(1).toFloat()
         val viewport = Size(width, constraints.maxHeight.coerceAtLeast(1).toFloat())

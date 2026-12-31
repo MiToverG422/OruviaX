@@ -63,7 +63,7 @@ private val dropOutlineSpec = tween<Float>(350, easing = CubicBezierEasing(.3f, 
 private fun DeskDropHint(grid: DeskMetrics, target: DeskItem) {
     val style = LocalDeskStyle.current
     val native = CouiOpen17Theme.nativeContours
-    val ink = if (CouiOpen17Theme.isDark) Color.White else Color.Black
+    val ink = if (deskIsDark) Color.White else Color.Black
     val plate = grid.localPlate(target)
     val density = LocalDensity.current
     val opacity = remember(target) { Animatable(0f) }

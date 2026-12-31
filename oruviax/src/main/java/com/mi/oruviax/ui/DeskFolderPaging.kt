@@ -27,7 +27,6 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
-import com.mi.couiopen17.CouiOpen17Theme
 import kotlinx.coroutines.delay
 import kotlin.math.abs
 import kotlin.math.pow
@@ -61,7 +60,7 @@ internal fun DeskFolderCaption(desk: DeskEditor, item: DeskItem, hidden: Boolean
     val name = animateFloatAsState(if (visible) 0f else 1f, if (visible) hide else show, label = "Folder title")
     Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
         if (!hidden) Box(Modifier.graphicsLayer { alpha = name.value }) { label() }
-        val color = if (CouiOpen17Theme.isDark) Color.White else Color.Black
+        val color = if (deskIsDark) Color.White else Color.Black
         Canvas(Modifier.matchParentSize().testTag("folderIndicator-${item.id}")) {
             val opacity = dots.value
             if (opacity <= 0f || !allowed) return@Canvas
@@ -216,7 +215,7 @@ internal fun ExpandedFolderPages(
         }
         Row(Modifier.align(Alignment.BottomCenter).padding(bottom = 3.dp).graphicsLayer { alpha = headerAlpha() },
             horizontalArrangement = Arrangement.spacedBy(4.dp)) {
-            val color = if (CouiOpen17Theme.isDark) Color.White else Color.Black
+            val color = if (deskIsDark) Color.White else Color.Black
             repeat(count) { index ->
                 Spacer(Modifier.size(5.dp).graphicsLayer {
                     val fraction = (1f - abs(pager.currentPage + pager.currentPageOffsetFraction - index))

@@ -3,6 +3,8 @@
 package com.mi.oruviax.ui.material
 
 import android.view.HapticFeedbackConstants
+import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.foundation.background
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.indication
 import androidx.compose.foundation.interaction.InteractionSource
@@ -91,13 +93,24 @@ internal object ExpressiveKit : UiKit {
     @Composable
     override fun Frame(title: String, back: (() -> Unit)?, action: Slot, bottom: Slot, navigationBar: Boolean,
                        content: @Composable (PaddingValues) -> Unit) {
+        val header = if (back == null) LocalMainPageSearch.current else null
         val behavior = TopAppBarDefaults.exitUntilCollapsedScrollBehavior()
         val surface = MaterialTheme.colorScheme.surfaceContainer
         val colors = TopAppBarDefaults.topAppBarColors(containerColor = surface, scrolledContainerColor = surface)
         Scaffold(
             modifier = if (back == null) Modifier.nestedScroll(behavior.nestedScrollConnection) else Modifier,
             topBar = {
-                if (back == null) {
+                if (header != null) {
+                    val insets = TopAppBarDefaults.windowInsets
+                    Column(Modifier.deskChrome().background(surface)
+                        .windowInsetsPadding(insets.only(WindowInsetsSides.Top + WindowInsetsSides.Horizontal))) {
+                        AnimatedVisibility(!header.editing) {
+                            LargeFlexibleTopAppBar(title = { Text(title) }, actions = { action() },
+                                colors = colors, scrollBehavior = behavior, windowInsets = WindowInsets(0.dp))
+                        }
+                        header.editor()
+                    }
+                } else if (back == null) {
                     LargeFlexibleTopAppBar(title = { Text(title) }, actions = { action() },
                         colors = colors, scrollBehavior = behavior)
                 } else {

@@ -40,13 +40,13 @@ class DeskStylePageTest {
     private val ids = FeatureTile.shortcuts.map { it.name }
     private lateinit var stack: NavBackStack<NavKey>
 
-    private fun mount(layout: DeskLayout, dark: Boolean = true) {
+    private fun mount(layout: DeskLayout, dark: Boolean = true, style: UiStyle = UiStyle.COUI) {
         val activity = rule.activity
         activity.deleteSharedPreferences(prefs)
         val storage = DeskStorage(activity, prefs).apply { save(layout) }
         rule.runOnUiThread {
             activity.setContent {
-                val appearance = Appearance(flowBackground = false)
+                val appearance = Appearance(style = style, flowBackground = false)
                 val kit = appearance.style.kit
                 CompositionLocalProvider(
                     LocalAppearance provides appearance,
@@ -125,6 +125,60 @@ class DeskStylePageTest {
         val reloaded = DeskStorage(rule.activity, prefs)
         assertEquals(style, reloaded.effectiveStyle(checkNotNull(system.value)))
         assertEquals(layout, reloaded.load(layout.columns, ids))
+    }
+
+    @Test fun materialDeskKeepsCustomColumnsAcrossSearch() {
+        val layout = DeskLayout.initial(4, ids)
+        mount(layout, style = UiStyle.MD3E)
+        val original = cell()
+        capture("md3e")
+        openStyle()
+        node("deskFolderBlur").assertDoesNotExist()
+        node("deskFolderLight").assertDoesNotExist()
+        tap("deskColumns", 1f / 6f)
+        node("deskDemoCell-5").assertIsDisplayed()
+        node("deskDemoCell-6").assertDoesNotExist()
+        capture("md3e-preview")
+        back()
+        val customised = cell()
+        assertTrue(customised.width > original.width)
+        rule.onNode(hasSetTextAction(), true).performClick()
+            .performTextReplacement(rule.activity.getString(R.string.display_theme))
+        node("mainFeature-Display").assertIsDisplayed()
+        node("mainFeature-Update").assertDoesNotExist()
+        back()
+        node("deskPlate-Update").assertIsDisplayed()
+        assertEquals(customised, cell())
+        assertSaved(factory.copy(columns = 3), layout)
+    }
+
+    @Test fun materialDeskCanGroupIconsAndResetOnlyAfterConfirmation() {
+        val layout = DeskLayout.initial(4, ids)
+        mount(layout, dark = false, style = UiStyle.MD3E)
+        fun hold(tag: String) = node(tag).performTouchInput {
+            longClick(center, android.view.ViewConfiguration.getLongPressTimeout() + 300L)
+        }
+        fun tapItem(tag: String) = node(tag).assertIsDisplayed().performTouchInput { click() }
+        hold("deskPlate-Display")
+        rule.waitUntil(2_000) { node("deskMulti").isDisplayed() }
+        tapItem("deskMulti")
+        tapItem("deskPlate-Update")
+        tapItem("deskGroup")
+        back()
+        tapItem("deskFolder")
+        node("folderPanel").assertIsDisplayed()
+        back()
+        node("deskFolder").assertIsDisplayed()
+        hold("deskStyleButton")
+        rule.onNodeWithText(rule.activity.getString(R.string.desk_reset_layout)).assertIsDisplayed()
+        val folder = DeskStorage(rule.activity, prefs).load(4, ids).items.single { it.folder }
+        assertEquals(setOf("Display", "Update"), folder.members.toSet())
+        val confirm = rule.activity.getString(R.string.desk_reset_confirm)
+        rule.onNode(hasAnyAncestor(isDialog()) and hasText(confirm) and hasClickAction()).performClick()
+        node("deskFolder").assertDoesNotExist()
+        node("deskPlate-Display").assertIsDisplayed()
+        node("deskPlate-Update").assertIsDisplayed()
+        assertSaved(factory, layout)
     }
 
     @Test fun brushOpensLivePreviewAndSettingsSurviveBackUntilReset() {

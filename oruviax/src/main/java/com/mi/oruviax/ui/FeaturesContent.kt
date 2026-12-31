@@ -43,7 +43,10 @@ import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.unit.dp
+import com.mi.couiopen17.CouiOpen17Options
 import com.mi.couiopen17.CouiOpen17PageScroll
+import com.mi.couiopen17.CouiOpen17Surfaces
+import com.mi.couiopen17.CouiOpen17Theme
 import com.mi.couiopen17.CouiOpen17SearchBar
 import com.mi.couiopen17.CouiOpen17SearchHistory
 import com.mi.couiopen17.CouiOpen17ToolbarMaterial
@@ -65,7 +68,7 @@ import kotlinx.coroutines.launch
 private val deskHeaderGlass = CouiOpen17ToolbarMaterial.BottomBar
 
 internal data class FeatureSearchHeader(val editor: Slot, val editing: Boolean)
-internal class FeaturePage(val header: FeatureSearchHeader?, val actions: Slot, val body: @Composable (PaddingValues) -> Unit)
+internal class FeaturePage(val header: FeatureSearchHeader, val actions: Slot, val body: @Composable (PaddingValues) -> Unit)
 
 /** The main tab owns the editor. Detail pages and style switches keep the same query. */
 @Composable
@@ -73,7 +76,7 @@ internal fun featurePage(
     kit: UiKit, search: TextFieldState, scroll: CouiOpen17PageScroll, active: Boolean, open: (Page) -> Unit,
 ): FeaturePage {
     val appearance = LocalAppearance.current
-    val pinned = appearance.style.isCoui
+    val coui = appearance.style.isCoui
     val focus = LocalFocusManager.current
     val keyboard = LocalSoftwareKeyboardController.current
     var focused by remember { mutableStateOf(false) }
@@ -81,14 +84,14 @@ internal fun featurePage(
     val term = search.text.toString()
     // Cancel clears the editor immediately. Keep the previous results during their exit.
     var lastTerm by remember { mutableStateOf("") }
-    if (pinned && editing) SideEffect { lastTerm = term }
-    val input = if (pinned && !editing) lastTerm else term
+    if (editing) SideEffect { lastTerm = term }
+    val input = if (!editing) lastTerm else term
     val query = input.trim()
     val storage = checkNotNull(LocalDeskStorage.current)
     val navigation = LocalSearchNavigation.current
     val resources = LocalResources.current
     val matches = if (query.isEmpty()) {
-        if (pinned) emptyList() else storage.tiles.map { LiteralMatch(it) }
+        emptyList()
     } else storage.tiles.mapNotNull { tile ->
         val setting = if (tile.feature == ONextBoxFeature.Desktop) {
             launcherSearchRows.firstOrNull { resources.getString(it).contains(query, ignoreCase = true) }
@@ -113,116 +116,132 @@ internal fun featurePage(
     }
     fun launchTile(tile: FeatureTile) = launch(tile.destination)
     fun select(match: LiteralMatch) {
-        if (pinned) storage.recordSearch(query)
+        storage.recordSearch(query)
         launch(match.target?.page ?: match.tile.destination, match.target)
     }
     fun selectSmart(target: SmartTarget) {
-        if (pinned) storage.recordSearch(query)
+        storage.recordSearch(query)
         launch(target.page, target)
     }
     LaunchedEffect(active) { if (!active) dismissEditor() }
-    BackHandler(enabled = active && editing) {
+    fun cancelSearch() {
         search.clearText()
         dismissEditor()
     }
+    BackHandler(enabled = active && editing, onBack = ::cancelSearch)
 
     val hint = stringResource(R.string.feature_search_hint)
     val clear = stringResource(R.string.feature_clear)
     val owner = LocalFeatureOwner.current
     val modifier = Modifier.testTag("mainFeatureSearch").onFocusChanged { focused = it.hasFocus }.focusGroup()
-        .then(if (pinned && owner != null) Modifier.onGloballyPositioned { owner.header = it } else Modifier)
-    val submit: () -> Unit = {
-        if (pinned) {
-            // Settings records the submission and hides the IME, even for a single match.
-            storage.recordSearch(query)
-        } else {
-            if (content.smart?.isEmpty() == true && matches.size == 1) select(matches.single())
-            else dismissEditor()
-        }
-    }
+        .then(if (owner != null) Modifier.onGloballyPositioned { owner.header = it } else Modifier)
     val editor: Slot = {
-        if (appearance.style.isCoui) {
+        if (coui) {
             CouiOpen17SearchBar(
                 search, hint, clear, modifier, homeScroll = scroll,
-                material = if (pinned) deskHeaderGlass else CouiOpen17ToolbarMaterial.Default,
-                animateMaterialOnScroll = !pinned,
-                focusOnClear = pinned,
-                onSearch = { submit() }, onCancel = { focused = false },
+                material = deskHeaderGlass, animateMaterialOnScroll = false, focusOnClear = true,
+                onSearch = { storage.recordSearch(query) }, onCancel = { focused = false },
             )
         } else {
-            MaterialFeatureSearch(search, hint, clear, modifier, submit)
+            MaterialFeatureSearch(search, hint, clear, modifier, editing, ::cancelSearch) {
+                if (content.smart?.isEmpty() == true && matches.size == 1) select(matches.single())
+                else {
+                    storage.recordSearch(query)
+                    dismissEditor()
+                }
+            }
         }
     }
     var resetRequested by rememberSaveable(active, editing) { mutableStateOf(false) }
-    val lightSearch = pinned && lightSearchMotion()
-    val header = if (pinned) FeatureSearchHeader(editor, editing) else null
-    val scopeRequest = scopeActionRequest(kit, enabled = active && !(pinned && editing))
+    val lightSearch = coui && lightSearchMotion()
+    val header = FeatureSearchHeader(editor, editing)
+    val scopeRequest = scopeActionRequest(kit, enabled = active && !editing)
     val actions: Slot = {
-        Row(horizontalArrangement = Arrangement.spacedBy(10.dp), verticalAlignment = Alignment.CenterVertically) {
-            if (pinned) CouiOpen17TopBarButton(
-                onClick = { open(Page.DeskStyle) },
-                modifier = if (editing) Modifier.clearAndSetSemantics { } else Modifier.testTag("deskStyleButton"),
-                enabled = active && !editing,
-                material = deskHeaderGlass,
-                onLongClickLabel = stringResource(R.string.desk_reset_layout),
-                onLongClick = { resetRequested = true },
-            ) {
-                val label = stringResource(R.string.desk_customise)
-                if (LocalFlatControls.current) FlatToolIcon(FlatToolSymbol.Brush, label)
-                else Glyph(R.drawable.ic_desk_brush, kit.palette.foreground,
-                    Modifier.size(24.dp).then(LocalCouiOpen17ChromeForeground.current), label)
+        Row(horizontalArrangement = Arrangement.spacedBy(if (coui) 10.dp else 0.dp),
+            verticalAlignment = Alignment.CenterVertically) {
+            val label = stringResource(R.string.desk_customise)
+            val brush = if (editing) Modifier.clearAndSetSemantics { } else Modifier.testTag("deskStyleButton")
+            val reset = stringResource(R.string.desk_reset_layout)
+            val customise: () -> Unit = { open(Page.DeskStyle) }
+            if (coui) {
+                CouiOpen17TopBarButton(
+                    onClick = customise, modifier = brush, enabled = active && !editing,
+                    material = deskHeaderGlass, onLongClickLabel = reset, onLongClick = { resetRequested = true },
+                ) {
+                    if (LocalFlatControls.current) FlatToolIcon(FlatToolSymbol.Brush, label)
+                    else Glyph(R.drawable.ic_desk_brush, kit.palette.foreground,
+                        Modifier.size(24.dp).then(LocalCouiOpen17ChromeForeground.current), label)
+                }
+            } else {
+                MaterialLongClickTool(R.drawable.ic_desk_brush, brush.semantics { contentDescription = label },
+                    active && !editing, customise, reset) { resetRequested = true }
             }
-            ScopeRestartButton(kit, target = null, request = scopeRequest, hidden = pinned && editing, material = deskHeaderGlass)
+            ScopeRestartButton(kit, target = null, request = scopeRequest, hidden = editing, material = deskHeaderGlass)
         }
     }
     return FeaturePage(header, actions) { padding ->
-        if (pinned) {
-            // Keep the row in the outgoing popup while the page resolves the requested scope.
-            DeskSurface(active, editing, padding, scroll, ::launchTile, onScopeAction = { target, action ->
-                scopeRequest?.invoke(target, action)
-            }) { desk ->
-                kit.Dialog(if (!resetRequested || !active || editing) null else DialogSpec(
-                    title = stringResource(R.string.desk_reset_layout),
-                    summary = stringResource(R.string.desk_reset_layout_detail),
-                    cancel = stringResource(R.string.cancel),
-                    accept = stringResource(R.string.desk_reset_confirm),
-                    dismiss = { resetRequested = false },
-                    confirm = {
-                        resetRequested = false
-                        desk.resetLayout()
-                    },
-                ))
-                FeatureSearchContent(kit, padding, scroll, appearance.floatingBar, editing,
-                    grid = { Box(if (desk.folder == null) Modifier.featureReturnScroll() else Modifier) {
-                        DeskGrid(desk, ::launchTile)
-                    } },
-                    results = { insets ->
-                        FeatureSearchPanels(kit, insets, appearance.floatingBar, content, lightSearch,
-                            history = { onCollapse ->
-                                val resources = LocalResources.current
-                                CouiOpen17SearchHistory(
-                                    terms = storage.searchHistory,
-                                    title = stringResource(R.string.feature_history),
-                                    clearLabel = stringResource(R.string.feature_history_clear),
-                                    expandLabel = stringResource(R.string.feature_history_expand),
-                                    collapseLabel = stringResource(R.string.feature_history_collapse),
-                                    removeLabel = { resources.getString(R.string.feature_history_remove, it) },
-                                    onSelect = { search.setTextAndPlaceCursorAtEnd(it) },
-                                    onRemove = storage::removeSearch,
-                                    onClear = storage::clearSearchHistory,
-                                    onCollapse = onCollapse,
-                                )
-                            },
-                            select = ::select, selectSmart = ::selectSmart,
-                        )
-                    },
-                )
-            }
-        } else {
-            kit.PageColumn(padding, scroll.content, appearance.floatingBar) {
-                editor()
-                FeatureResults(kit, content, ::select, ::selectSmart)
-            }
+        // Keep the row in the outgoing popup while the page resolves the requested scope.
+        DeskSurface(active, editing, padding, scroll, ::launchTile, onScopeAction = { target, action ->
+            scopeRequest?.invoke(target, action)
+        }) { desk ->
+            kit.Dialog(if (!resetRequested || !active || editing) null else DialogSpec(
+                title = stringResource(R.string.desk_reset_layout),
+                summary = stringResource(R.string.desk_reset_layout_detail),
+                cancel = stringResource(R.string.cancel),
+                accept = stringResource(R.string.desk_reset_confirm),
+                dismiss = { resetRequested = false },
+                confirm = {
+                    resetRequested = false
+                    desk.resetLayout()
+                },
+            ))
+            FeatureSearchContent(kit, padding, scroll, appearance.floatingBar, editing,
+                grid = { Box(if (desk.folder == null) Modifier.featureReturnScroll() else Modifier) {
+                    DeskGrid(desk, ::launchTile)
+                } },
+                results = { insets ->
+                    FeatureSearchPanels(kit, insets, appearance.floatingBar, content, lightSearch,
+                        history = { onCollapse ->
+                            FeatureHistory(storage, search, onCollapse)
+                        },
+                        select = ::select, selectSmart = ::selectSmart,
+                    )
+                },
+            )
+        }
+    }
+}
+
+@Composable
+private fun FeatureHistory(storage: DeskStorage, search: TextFieldState, onCollapse: () -> Unit) {
+    if (storage.searchHistory.isEmpty()) return
+    val chips: Slot = {
+        val resources = LocalResources.current
+        CouiOpen17SearchHistory(
+            terms = storage.searchHistory,
+            title = stringResource(R.string.feature_history),
+            clearLabel = stringResource(R.string.feature_history_clear),
+            expandLabel = stringResource(R.string.feature_history_expand),
+            collapseLabel = stringResource(R.string.feature_history_collapse),
+            removeLabel = { resources.getString(R.string.feature_history_remove, it) },
+            onSelect = { search.setTextAndPlaceCursorAtEnd(it) },
+            onRemove = storage::removeSearch,
+            onClear = storage::clearSearchHistory,
+            onCollapse = onCollapse,
+        )
+    }
+    if (LocalAppearance.current.style.isCoui) {
+        chips()
+    } else {
+        // Reuse chip measurement and long-press motion with Material surface tones.
+        val colors = MaterialTheme.colorScheme
+        val options = remember(colors) {
+            CouiOpen17Options(overrideColor = colors.primary, surfaces = CouiOpen17Surfaces(
+                surface = colors.surfaceContainer, card = colors.surfaceContainerHighest, onSurface = colors.onSurface,
+            ))
+        }
+        CompositionLocalProvider(LocalFlatControls provides true) {
+            CouiOpen17Theme(deskIsDark, options, content = chips)
         }
     }
 }
@@ -239,20 +258,25 @@ private fun FeatureSearchContent(
             visibilityThreshold = .001f),
         label = "Search results",
     )
-    val gridVisible by remember(scroll) { derivedStateOf { scroll.searchContentAlpha > 0f } }
+    val coui = LocalAppearance.current.style.isCoui
+    // COUI animates its header and grid together. Material owns a separate app bar.
+    val gridAlpha = remember(scroll, progress, coui) {
+        derivedStateOf { if (coui) scroll.searchContentAlpha else (1f - progress.value).coerceIn(0f, 1f) }
+    }
+    val gridVisible by remember(gridAlpha) { derivedStateOf { gridAlpha.value > 0f } }
     val resultsVisible by remember(progress) { derivedStateOf { progress.value > 0f } }
     if (!editing || gridVisible) {
         // Bring the active page to the front for hit testing too. The fading
         // result links remain inert and must never swallow a fresh desk gesture.
         Box(Modifier.fillMaxSize().zIndex(if (editing) 0f else 1f).activeSearchLayer(!editing).graphicsLayer {
-            alpha = scroll.searchContentAlpha
+            alpha = gridAlpha.value
         }) {
             kit.PageColumn(padding, scroll.content, floating, compactHeader = true) { grid() }
         }
     }
     if (editing || resultsVisible) {
         // The results are anchored to the fixed search row during the whole transition.
-        val resultPadding = PaddingValues(
+        val resultPadding = if (!coui) padding else PaddingValues(
             top = WindowInsets.systemBars.asPaddingValues().calculateTopPadding() + 52.dp,
             bottom = padding.calculateBottomPadding(),
         )
@@ -389,7 +413,8 @@ private fun FeatureResults(
 
 @Composable
 private fun MaterialFeatureSearch(
-    state: TextFieldState, hint: String, clear: String, modifier: Modifier, submit: () -> Unit,
+    state: TextFieldState, hint: String, clear: String, modifier: Modifier,
+    editing: Boolean, cancel: () -> Unit, submit: () -> Unit,
 ) {
     val surface = MaterialTheme.colorScheme.surfaceContainerHigh
     TextField(
@@ -398,7 +423,11 @@ private fun MaterialFeatureSearch(
             .semantics { contentDescription = hint },
         shape = CircleShape,
         placeholder = { Text(hint) },
-        leadingIcon = { Icon(painterResource(R.drawable.oruviax_features_search), null) },
+        leadingIcon = {
+            if (editing) IconButton(onClick = cancel) {
+                Icon(painterResource(R.drawable.ic_back), stringResource(R.string.back))
+            } else Icon(painterResource(R.drawable.oruviax_features_search), null)
+        },
         trailingIcon = if (state.text.isEmpty()) null else ({
             IconButton(onClick = { state.clearText() }) {
                 Icon(painterResource(R.drawable.oruviax_features_clear), clear)

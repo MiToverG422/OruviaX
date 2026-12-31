@@ -61,12 +61,13 @@ class DeskEditorTest {
 
     private fun mount(layout: DeskLayout, targets: Map<FeatureTile, DeskAppTarget> = emptyMap(),
         dark: Boolean = true, winter: com.mi.oruviax.ui.winter.WinterState? = null,
-        depth: DeskDepth = DeskDepth(), preview: Boolean = false, flow: Boolean = winter != null || preview) {
+        depth: DeskDepth = DeskDepth(), preview: Boolean = false, flow: Boolean = winter != null || preview,
+        style: UiStyle = UiStyle.COUI) {
         storage = DeskStorage(rule.activity, testFile, preview)
         storage.save(layout)
         rule.runOnUiThread {
             rule.activity.setContent {
-                val appearance = Appearance(flowBackground = flow)
+                val appearance = Appearance(style = style, flowBackground = flow)
                 val kit = appearance.style.kit
                 CompositionLocalProvider(
                     LocalAppearance provides appearance,
@@ -1780,7 +1781,14 @@ class DeskEditorTest {
         assertEquals(folder, saved().items.single { it.folder })
     }
 
-    @Test fun secondSelectedIconLeadsBothIntoAnEmptyRow() {
+    @Test fun materialMultiSelectDrag() {
+        mount(DeskLayout.initial(4, ids), style = UiStyle.MD3E)
+        checkBatchMove()
+    }
+
+    @Test fun secondSelectedIconLeadsBothIntoAnEmptyRow() = checkBatchMove()
+
+    private fun checkBatchMove() {
         selectTwo()
         val first = plate("Display").center
         val second = plate("Update").center
@@ -1809,7 +1817,14 @@ class DeskEditorTest {
         assertTrue((plate("Update").center - second).getDistance() < 2f)
     }
 
-    @Test fun resizeHandleChangesTheActualLaunchAndReturnBounds() {
+    @Test fun materialResizeAndReturn() {
+        mount(DeskLayout.initial(4, ids), style = UiStyle.MD3E)
+        checkResizeAndReturn()
+    }
+
+    @Test fun resizeHandleChangesTheActualLaunchAndReturnBounds() = checkResizeAndReturn()
+
+    private fun checkResizeAndReturn() {
         val initial = plate("Display")
         hold("deskPlate-Display")
         val handle = bounds("deskHandle").center

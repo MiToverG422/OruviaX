@@ -2,6 +2,7 @@ package com.mi.oruviax.ui
 
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -131,8 +132,9 @@ private class FolderSample(private val source: LayoutCoordinates) {
  * cropping to the folder, so the filter never stretches a clipped corner. */
 @Composable
 internal fun FolderPlate(item: DeskItem, shape: Shape, modifier: Modifier, radius: Float? = null) {
-    if (LocalAppearance.current.style == UiStyle.ORUVIA) {
-        val color = CouiOpen17Theme.card
+    if (!LocalAppearance.current.supportsFeatureBackground) {
+        val color = if (LocalAppearance.current.style == UiStyle.MD3E)
+            MaterialTheme.colorScheme.surfaceContainerHighest else CouiOpen17Theme.card
         Spacer(modifier.clip(shape).drawBehind { drawRect(color) })
         return
     }

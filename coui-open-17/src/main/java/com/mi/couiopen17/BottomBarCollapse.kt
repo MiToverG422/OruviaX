@@ -118,7 +118,8 @@ internal fun Modifier.bottomBarCollapseGestures(
     state: BottomBarCollapseState?,
     startupRevealProgress: () -> Float = { 1f },
     expandedHoldMotion: CouiOpen17DialogButtonMotion? = null,
-): Modifier = if (state == null) this else pointerInput(state, startupRevealProgress, expandedHoldMotion) {
+    consumeHoldDrag: Boolean = false,
+): Modifier = if (state == null) this else pointerInput(state, startupRevealProgress, expandedHoldMotion, consumeHoldDrag) {
     awaitEachGesture {
         val down = awaitFirstDown(requireUnconsumed = false, pass = PointerEventPass.Initial)
         if (startupRevealProgress() < 1f) return@awaitEachGesture
@@ -126,7 +127,7 @@ internal fun Modifier.bottomBarCollapseGestures(
         var crossedSlop = false
         var axis = 0
         var handled = false
-        var holdMotion: CouiOpen17DialogButtonMotion? = null
+        var holding = false
         try {
             do {
                 val event = awaitPointerEvent(PointerEventPass.Initial)
@@ -135,15 +136,15 @@ internal fun Modifier.bottomBarCollapseGestures(
                 if (!crossedSlop && drag.getDistance() > touchSlop) {
                     crossedSlop = true
                     if (change.uptimeMillis - down.uptimeMillis >= viewConfiguration.longPressTimeoutMillis) {
-                        // The standard bar and the folder already handle direct touch motion.
-                        holdMotion = expandedHoldMotion?.takeIf { state.interactionReady }
-                            ?: return@awaitEachGesture
-                        holdMotion.begin()
+                        // Cancel the tab press even when this bar has no drag animation.
+                        if (!consumeHoldDrag || !state.interactionReady) return@awaitEachGesture
+                        holding = true
+                        expandedHoldMotion?.begin()
                     }
                 }
-                if (holdMotion != null) {
+                if (holding) {
                     change.consume()
-                    if (change.pressed) holdMotion.drag(drag, size)
+                    if (change.pressed) expandedHoldMotion?.drag(drag, size)
                     continue
                 }
                 if (axis == 0 && crossedSlop) {
@@ -161,7 +162,7 @@ internal fun Modifier.bottomBarCollapseGestures(
                 }
             } while (event.changes.any { it.pressed })
         } finally {
-            holdMotion?.release(size)
+            if (holding) expandedHoldMotion?.release(size)
         }
     }
 }
@@ -175,10 +176,13 @@ internal fun CollapsibleBottomBarSurface(
 ) {
     if (state == null || !state.mode.isSide) {
         Box(Modifier.fillMaxSize(), contentAlignment = contentAlignment) { background(); content() }
-    } else CouiOpen17TopBarButton(
+        return
+    }
+    val flat = LocalFlatControls.current
+    CouiOpen17TopBarButton(
         onClick = state::expand,
         enabled = state.folderCollapsed,
-        feedbackProgress = { state.progress },
+        feedbackProgress = { if (flat) 0f else state.progress },
         background = background,
         contentAlignment = contentAlignment,
         modifier = Modifier.fillMaxSize().then(if (state.folderCollapsed) Modifier.testTag("bottomBarFolder") else Modifier),

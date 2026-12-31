@@ -889,7 +889,9 @@ class MainPagesTest {
         rule.onNodeWithTag("mainFeature-Camera").assertIsDisplayed()
         rule.onNodeWithTag("mainFeature-Desktop").assertDoesNotExist()
         back()
-        rule.onNodeWithTag("mainFeature-Desktop").assertExists()
+        // The user's shared desk may have Desktop inside a folder.
+        rule.onNodeWithTag("deskStyleButton", true).assertIsDisplayed()
+        rule.onNodeWithTag("deskSurface", true).assertIsDisplayed()
         back()
         rule.onNodeWithTag("homeHero").assertIsDisplayed()
     }

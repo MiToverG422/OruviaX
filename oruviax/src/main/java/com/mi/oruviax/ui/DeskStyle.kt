@@ -1,9 +1,17 @@
 package com.mi.oruviax.ui
 
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.runtime.Composable
 import androidx.compose.runtime.Immutable
 import androidx.compose.runtime.compositionLocalOf
+import androidx.compose.ui.graphics.luminance
+import com.mi.couiopen17.CouiOpen17Theme
 import kotlin.math.roundToInt
 import kotlinx.serialization.Serializable
+
+internal val deskIsDark: Boolean
+    @Composable get() = if (LocalAppearance.current.style == UiStyle.MD3E)
+        MaterialTheme.colorScheme.surface.luminance() < .5f else CouiOpen17Theme.isDark
 
 internal val LocalDeskStyle = compositionLocalOf { DeskStyle() }
 internal val LocalDeskSystemStyle = compositionLocalOf<DeskStyle?> { null }

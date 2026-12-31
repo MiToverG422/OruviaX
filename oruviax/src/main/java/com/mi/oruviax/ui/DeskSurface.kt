@@ -14,7 +14,14 @@ import kotlinx.coroutines.coroutineScope
 import kotlinx.coroutines.launch
 import androidx.compose.animation.core.tween
 import androidx.compose.animation.core.Easing
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.material3.Button
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Alignment
@@ -25,6 +32,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.mi.couiopen17.CouiOpen17FloatingAction
 import com.mi.couiopen17.CouiOpen17FloatingActions
@@ -142,14 +150,16 @@ internal fun DeskSurface(
         }
         Box(Modifier.fillMaxSize().deskInput(desk, enabled && (!motion.dismissing || motion.released || desk.drag != null), LocalHapticFeedback.current, bottomPx, owner)) {
             val showActions = desk.multiple && !manipulating && desk.folder == null && enabled
-            CouiOpen17FloatingActions(
+            DeskFloatingActions(
                 visible = showActions, bottomInset = bottom,
                 modifier = Modifier.testTag("deskActions").onGloballyPositioned { desk.toolbar = it },
                 content = {
                     val retained = (desk.shortcut(depth.id) ?: desk.item(depth.id))?.takeIf { enabled }
                     val menuItem = focused ?: retained
                     val palette = LocalPalette.current
-                    DeskWallpaper(palette.primary, CouiOpen17Theme.isDark, active)
+                    val surface = if (LocalAppearance.current.style == UiStyle.MD3E)
+                        MaterialTheme.colorScheme.surfaceContainer else CouiOpen17Theme.surface
+                    DeskWallpaper(palette.primary, deskIsDark, active, surface)
                     // The menu window receives taps. Only its shadow belongs behind the lifted item.
                     if (menuItem != null) key(menuItem.id) {
                         DeskMenu(desk, menuItem, padding, focused != null, fastDismiss,
@@ -201,6 +211,44 @@ internal fun DeskSurface(
 }
 
 @Composable
+private fun DeskFloatingActions(
+    visible: Boolean, bottomInset: Dp, modifier: Modifier,
+    content: @Composable BoxScope.() -> Unit, actions: @Composable RowScope.() -> Unit,
+) {
+    if (LocalAppearance.current.style.isCoui) {
+        CouiOpen17FloatingActions(visible, bottomInset, modifier, content, actions)
+        return
+    }
+    Box(Modifier.fillMaxSize()) {
+        Box(Modifier.matchParentSize(), content = content)
+        AnimatedVisibility(
+            visible, modifier = Modifier.align(Alignment.BottomCenter)
+                .padding(horizontal = 12.dp).padding(bottom = bottomInset + 12.dp),
+        ) {
+            Surface(modifier, shape = MaterialTheme.shapes.extraLarge,
+                color = MaterialTheme.colorScheme.surfaceContainerHigh, shadowElevation = 6.dp) {
+                Row(Modifier.padding(horizontal = 8.dp, vertical = 4.dp)
+                    .horizontalScroll(rememberScrollState(), enabled = visible),
+                    verticalAlignment = Alignment.CenterVertically, content = actions)
+            }
+        }
+    }
+}
+
+@Composable
+private fun DeskActionButton(
+    text: String, enabled: Boolean, modifier: Modifier, primary: Boolean = false, onClick: () -> Unit,
+) {
+    if (LocalAppearance.current.style.isCoui) {
+        CouiOpen17FloatingAction(text, enabled, modifier, primary, onClick)
+    } else if (primary) {
+        Button(onClick, modifier, enabled) { Text(text) }
+    } else {
+        TextButton(onClick, modifier, enabled) { Text(text) }
+    }
+}
+
+@Composable
 private fun RowScope.DeskActions(desk: DeskEditor, enabled: Boolean) {
     // Closing multi-select clears the model immediately. Keep the last visible
     // actions and count until the (already disabled) row has finished sliding out.
@@ -212,7 +260,7 @@ private fun RowScope.DeskActions(desk: DeskEditor, enabled: Boolean) {
     val all = choices.isNotEmpty() && choices.containsAll(visible)
     if (visible.isNotEmpty() || choices.isNotEmpty()) {
         val label = stringResource(if (all) R.string.desk_none else R.string.desk_all)
-        CouiOpen17FloatingAction("$label  ${choices.size}", enabled,
+        DeskActionButton("$label  ${choices.size}", enabled,
             Modifier.testTag("deskAll").animateContentSize(tween(200), Alignment.Center)) {
             desk.selected = if (all) emptyList() else (choices + visible).distinct()
         }
@@ -223,7 +271,7 @@ private fun RowScope.DeskActions(desk: DeskEditor, enabled: Boolean) {
         enter = expandHorizontally(tween(220), expandFrom = Alignment.CenterHorizontally) + fadeIn(tween(160)),
         exit = shrinkHorizontally(tween(200), shrinkTowards = Alignment.CenterHorizontally) + fadeOut(tween(110)),
     ) {
-        CouiOpen17FloatingAction(stringResource(R.string.desk_group), enabled && groupable,
+        DeskActionButton(stringResource(R.string.desk_group), enabled && groupable,
             Modifier.testTag("deskGroup")) {
             val first = choices.first()
             // Materialize a selected folder child before using it as the group anchor.
@@ -236,6 +284,6 @@ private fun RowScope.DeskActions(desk: DeskEditor, enabled: Boolean) {
             }
         }
     }
-    CouiOpen17FloatingAction(stringResource(R.string.desk_done), enabled,
+    DeskActionButton(stringResource(R.string.desk_done), enabled,
         Modifier.testTag("deskDone"), primary = true) { desk.done() }
 }

@@ -16,7 +16,6 @@ import com.mi.oruviax.FeatureAvailability
 import com.mi.oruviax.ui.FeatureTile
 import com.mi.oruviax.ui.ONextBoxFeature
 import com.mi.oruviax.ui.LauncherIcon
-import com.mi.oruviax.ui.LocalAppearance
 import com.mi.oruviax.ui.LocalPalette
 import com.mi.oruviax.ui.Slot
 import com.mi.oruviax.ui.UiKit
@@ -127,17 +126,15 @@ internal fun UiKit.Pages(
  * search, About, or a subpage keep normal page motion across activity recreation. */
 @Composable
 private fun rememberLaunchHost(stack: NavBackStack<NavKey>): FeatureLaunchHost {
-    val appearance = LocalAppearance.current
-    val gridEnabled = appearance.style.isCoui
     val resolver = LocalContext.current.contentResolver
     val saver = Saver<FeatureLaunchHost, String>(
         save = { host ->
-            host.flight?.takeIf { gridEnabled && it.source == Page.Main.name &&
+            host.flight?.takeIf { it.source == Page.Main.name &&
                 stack.getOrNull(1)?.toString() == it.target }?.target?.toString()
         },
         restore = { name ->
             val tile = FeatureTile.entries.firstOrNull { it.destination.name == name }
-            if (!gridEnabled || tile == null || stack.firstOrNull() != Page.Main ||
+            if (tile == null || stack.firstOrNull() != Page.Main ||
                 stack.getOrNull(1) != tile.destination) null
             else FeatureLaunchHost(stack).apply {
                 val anchor = FeatureOwner(this, Page.Main.name).anchorFor(tile.destination)

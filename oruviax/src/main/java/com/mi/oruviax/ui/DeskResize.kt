@@ -25,7 +25,6 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.Stroke
-import com.mi.couiopen17.CouiOpen17Theme
 import com.mi.couiopen17.rememberCouiOpen17IconContour
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.LayoutDirection
@@ -277,7 +276,7 @@ internal fun DeskResizeFrame(
     val depth = LocalDeskDepth.current
     val mask = remember { Path() }
     val contour = rememberCouiOpen17IconContour()
-    val bright = !CouiOpen17Theme.isDark
+    val bright = !deskIsDark
     val frameColor = if (bright) Color(0x33000000) else Color(0x4DFFFFFF)
     val handleColor = if (bright) Color(0xFF808080) else Color.White
     // ResizeFrameStrokeManager: zero bounce, period 0.25 s, k = (2π / T)².

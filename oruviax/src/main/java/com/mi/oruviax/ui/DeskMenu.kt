@@ -10,8 +10,21 @@ import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.input.pointer.PointerEventPass
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.selection.selectableGroup
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.DropdownMenuGroup
+import androidx.compose.material3.DropdownMenuItem
+import androidx.compose.material3.DropdownMenuPopup
+import androidx.compose.material3.DropdownMenuPopupPositionProvider
+import androidx.compose.material3.LocalContentColor
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.MenuDefaults
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.*
+import androidx.compose.ui.AbsoluteAlignment
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.geometry.CornerRadius
@@ -30,8 +43,12 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.*
 import androidx.compose.ui.unit.IntOffset
+import androidx.compose.ui.unit.IntRect
+import androidx.compose.ui.unit.IntSize
+import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.compose.ui.window.PopupProperties
 import com.mi.couiopen17.CouiOpen17ShortcutMenu
 import com.mi.couiopen17.CouiOpen17ShortcutAnchor
 import com.mi.couiopen17.CouiOpen17ShortcutChoices
@@ -97,7 +114,6 @@ internal val LocalDeskTargets = staticCompositionLocalOf<Map<FeatureTile, DeskAp
 @Composable
 internal fun Modifier.deskChrome(hotseat: Boolean = false): Modifier {
     val depth = LocalDeskDepth.current ?: return this
-    if (!LocalAppearance.current.style.isCoui) return this
     val folder = depth.folderMotion
     // The launcher positions its title over the search header. A fully
     // transparent sibling would still own DOWN. Keep its measurement and
@@ -291,11 +307,13 @@ internal fun DeskMenu(
             }
         }
         val labels = actions.map { stringResource(it.label) }
+        val material = LocalAppearance.current.style == UiStyle.MD3E
         val insets = WindowInsets.safeDrawing
         val direction = androidx.compose.ui.platform.LocalLayoutDirection.current
         val left = maxOf(edge, insets.getLeft(density, direction))
         val right = constraints.maxWidth - maxOf(edge, insets.getRight(density, direction))
-        val width = with(density) { CouiOpen17ShortcutWidth.roundToPx() }.coerceAtMost(right - left).coerceAtLeast(1)
+        val preferredWidth = if (material) 224.dp else CouiOpen17ShortcutWidth
+        val width = with(density) { preferredWidth.roundToPx() }.coerceAtMost(right - left).coerceAtLeast(1)
         val columns = if (child) folderGrid?.columns ?: 3 else grid.columns
         val column = if (child) rank % columns else item.x
         val folderRow = if (child) rank / columns % (folderGrid?.rows ?: 3) else null
@@ -305,34 +323,104 @@ internal fun DeskMenu(
         val bar = if (navigation == 0) edge else navigation + with(density) { 32.dp.roundToPx() }
         val bottom = constraints.maxHeight - maxOf(bar, insets.getBottom(density),
             with(density) { padding.calculateBottomPadding().roundToPx() })
-        val desired = couiOpen17ShortcutHeightPx(labels, width, showStyles)
+        val desired = if (material) with(density) {
+            (16.dp + 48.dp * (labels.size + if (showStyles) 1 else 0)).roundToPx()
+        } else couiOpen17ShortcutHeightPx(labels, width, showStyles)
         val (above, y, limit) = deskMenuVertical(plate, top, bottom, desired, density.density, folderRow)
         val anchor = CouiOpen17ShortcutAnchor(above, ((plate.center.x - x) / width).coerceIn(0f, 1f),
             with(density) { width.toDp() }, with(density) { limit.toDp() }, fastDismiss, closing?.second,
             shadowInHost = true, pathOrigin = deskMenuPathOrigin(plate, x, y, width, above))
-        Box(Modifier.absoluteOffset { IntOffset(x, y) }.width(anchor.width).height(0.dp)) {
+        val choices = if (!showStyles) null else CouiOpen17ShortcutChoices(
+            groupLabel = stringResource(R.string.desk_folder_style),
+            descriptions = listOf(stringResource(R.string.desk_nine), stringResource(R.string.desk_four),
+                stringResource(R.string.desk_featured)),
+            selectedIndex = item.style,
+            modifier = { Modifier.testTag("deskStyle-$it") },
+            icon = { index, color -> DeskFolderStyleIcon(index, color) },
+            onSelect = { style ->
+                if (active && style != item.style) {
+                    desk.done()
+                    desk.commit(desk.layout.style(item.id, style))
+                }
+            },
+        )
+        val dismiss: () -> Unit = { if (active) desk.done() }
+        val select: (Int) -> Unit = { if (active) actions[it].run() }
+        Box(Modifier.align(AbsoluteAlignment.TopLeft).absoluteOffset { IntOffset(x, y) }
+            .width(anchor.width).height(0.dp)) {
+            if (material) {
+                MaterialDeskMenu(active, anchor, actions, labels, choices, dismiss, select)
+                return@Box
+            }
             CouiOpen17ShortcutMenu(
                 show = active, anchor = anchor, labels = labels,
-                onDismissRequest = { if (active) desk.done() },
-                onItemClick = { if (active) actions[it].run() },
+                onDismissRequest = dismiss, onItemClick = select,
                 modifier = Modifier.testTag("deskMenu"), rowModifier = { Modifier.testTag(actions[it].tag) },
                 leading = { index, color -> DeskActionIcon(actions[index].label, color) },
                 destructiveIndex = actions.indexOfFirst { it.label == R.string.desk_dissolve },
-                choices = if (!showStyles) null else CouiOpen17ShortcutChoices(
-                    groupLabel = stringResource(R.string.desk_folder_style),
-                    descriptions = listOf(stringResource(R.string.desk_nine), stringResource(R.string.desk_four),
-                        stringResource(R.string.desk_featured)),
-                    selectedIndex = item.style,
-                    modifier = { Modifier.testTag("deskStyle-$it") },
-                    icon = { index, color -> DeskFolderStyleIcon(index, color) },
-                    onSelect = { style ->
-                        if (active && style != item.style) {
-                            desk.done()
-                            desk.commit(desk.layout.style(item.id, style))
-                        }
-                    },
-                ),
+                choices = choices,
             )
+        }
+    }
+}
+
+@Composable
+private fun MaterialDeskMenu(
+    active: Boolean, anchor: CouiOpen17ShortcutAnchor, actions: List<DeskAction>, labels: List<String>,
+    choices: CouiOpen17ShortcutChoices?, dismiss: () -> Unit, select: (Int) -> Unit,
+) {
+    if (!active && anchor.fastDismiss) return
+    val gap = with(LocalDensity.current) { 8.dp.roundToPx() }
+    val position = remember(anchor.above, anchor.pivotX, gap) {
+        object : DropdownMenuPopupPositionProvider {
+            override val transformOrigin = TransformOrigin(anchor.pivotX, if (anchor.above) 1f else 0f)
+            override fun calculatePosition(
+                anchorBounds: IntRect, windowSize: IntSize, layoutDirection: LayoutDirection, popupContentSize: IntSize,
+            ): IntOffset {
+                val y = if (anchor.above) anchorBounds.top - gap - popupContentSize.height else anchorBounds.bottom + gap
+                return IntOffset(anchorBounds.left, y)
+            }
+        }
+    }
+    // The desk keeps the original pointer stream, BACK and taps outside the menu.
+    // A focusable popup would prevent a second down on the resize grip.
+    DropdownMenuPopup(
+        expanded = active, onDismissRequest = dismiss, popupPositionProvider = position,
+        properties = PopupProperties(focusable = false, dismissOnBackPress = false, dismissOnClickOutside = false),
+        modifier = Modifier.width(anchor.width).heightIn(max = anchor.height).testTag("deskMenu"),
+    ) {
+        DropdownMenuGroup(MenuDefaults.groupShape(0, 1), modifier = Modifier.verticalScroll(rememberScrollState())) {
+            val colors = MaterialTheme.colorScheme
+            if (choices != null) {
+                Row(Modifier.fillMaxWidth().padding(horizontal = 8.dp).selectableGroup()
+                    .semantics { contentDescription = choices.groupLabel }) {
+                    choices.descriptions.forEachIndexed { index, label ->
+                        val selected = index == choices.selectedIndex
+                        Surface(
+                            selected = selected, onClick = { choices.onSelect(index) },
+                            modifier = choices.modifier(index).weight(1f).height(48.dp).semantics {
+                                role = Role.RadioButton
+                                contentDescription = label
+                            },
+                            shape = MaterialTheme.shapes.large,
+                            color = if (selected) colors.secondaryContainer else Color.Transparent,
+                            contentColor = if (selected) colors.onSecondaryContainer else colors.onSurfaceVariant,
+                        ) {
+                            Box(contentAlignment = Alignment.Center) { choices.icon(index, LocalContentColor.current) }
+                        }
+                    }
+                }
+            }
+            actions.forEachIndexed { index, action ->
+                val tint = if (action.label == R.string.desk_dissolve) colors.error else Color.Unspecified
+                DropdownMenuItem(
+                    onClick = { select(index) }, text = { Text(labels[index]) },
+                    shape = MenuDefaults.itemShape(index, actions.size).shape,
+                    modifier = Modifier.fillMaxWidth().testTag(action.tag),
+                    leadingIcon = { DeskActionIcon(action.label, LocalContentColor.current) },
+                    colors = MenuDefaults.itemColors(textColor = tint, leadingIconColor = tint),
+                )
+            }
         }
     }
 }

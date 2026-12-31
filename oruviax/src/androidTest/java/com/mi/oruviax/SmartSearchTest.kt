@@ -35,7 +35,7 @@ class SmartSearchTest {
         rule.activity.deleteSharedPreferences(settings)
     }
 
-    private fun open(style: UiStyle) {
+    private fun open(style: UiStyle, focusSearch: Boolean = true) {
         val activity = rule.activity
         val updates by activity.viewModels<UpdateSession>()
         val store = AppearanceStore(activity.getSharedPreferences(settings, 0))
@@ -50,7 +50,30 @@ class SmartSearchTest {
         }
         val label = activity.getString(R.string.tab_features)
         rule.onNode(hasContentDescription(label) or (hasText(label) and isSelectable())).performClick()
+        if (focusSearch) field().performClick()
+    }
+
+    private fun capture(name: String) {
+        if (InstrumentationRegistry.getArguments().getString("exportShots") != "1") return
+        val image = rule.onRoot().captureToImage().asAndroidBitmap()
+        rule.activity.testArtifact("$name.png").outputStream().use {
+            assertTrue(image.compress(Bitmap.CompressFormat.PNG, 100, it))
+        }
+    }
+
+    @Test fun materialDeskOpensTileAndKeepsSearchVisibleOnScroll() {
+        open(UiStyle.MD3E, focusSearch = false)
+        node("deskPlate-Camera").assertIsDisplayed().performTouchInput { click() }
+        node("featurePreview-Camera").assertIsDisplayed()
+        back()
+        node("deskPlate-Camera").assertIsDisplayed()
+        capture("material-desk")
+        node("deskSurface").performTouchInput { swipeUp() }
+        node("mainFeatureSearch").assertIsDisplayed()
         field().performClick()
+        search("去广告", R.string.weather_remove_ads)
+        back()
+        node("deskSurface").assertIsDisplayed()
     }
 
     private fun search(query: String, id: Int) {
@@ -68,12 +91,7 @@ class SmartSearchTest {
         header.assertIsDisplayed()
         assertTrue(normal.fetchSemanticsNode().boundsInRoot.bottom <= header.fetchSemanticsNode().boundsInRoot.top)
         assertTrue(header.fetchSemanticsNode().boundsInRoot.bottom <= result(R.string.weather_remove_ads).fetchSemanticsNode().boundsInRoot.top)
-        if (InstrumentationRegistry.getArguments().getString("exportShots") == "1") {
-            val image = rule.onRoot().captureToImage().asAndroidBitmap()
-            rule.activity.testArtifact("smart-search-$style.png").outputStream().use {
-                assertTrue(image.compress(Bitmap.CompressFormat.PNG, 100, it))
-            }
-        }
+        capture("smart-search-$style")
         search("hide PiP in screenshots", R.string.hide_screenshot_floating_title)
         result(R.string.hide_screenshot_floating_title).performClick()
         node("featurePreview-Screenshot").assertIsDisplayed()
@@ -95,7 +113,7 @@ class SmartSearchTest {
         field().performTextReplacement("zzzzzzzzzz")
         rule.waitUntil(3000) { rule.onNodeWithText(rule.activity.getString(R.string.feature_search_empty)).isDisplayed() }
         result(R.string.launcher_folder_dissolve).assertDoesNotExist()
-        if (style.isCoui) assertEquals(
+        assertEquals(
             listOf("icons per row", "missing folder animation", "hide PiP in screenshots"),
             DeskStorage(rule.activity, desk, preview = true).searchHistory,
         )

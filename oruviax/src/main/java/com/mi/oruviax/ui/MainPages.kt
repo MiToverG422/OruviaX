@@ -85,7 +85,7 @@ internal fun MainNavigation(
         storage.effectiveStyle(LocalDeskSystemStyle.current ?: rememberDeskSystemLayout())
     } else storage.style
     val provided = LocalDeskTargets.current
-    val targets = if (provided.isEmpty() && coui) rememberONextBoxTargets(storage.tiles)
+    val targets = if (provided.isEmpty()) rememberONextBoxTargets(storage.tiles)
         else provided
     val depth = LocalDeskDepth.current ?: remember { DeskDepth() }
     val c17Bar = appearance.usesCouiGlassBar
@@ -164,14 +164,16 @@ private fun MainPager(
             if (reservedHeight != null) {
                 Spacer(Modifier.height(reservedHeight))
             } else if (appearance.barVisible) {
-                kit.MainTabBar(MainTab.entries[pager.targetPage], selectTab)
+                Box(Modifier.deskChrome(hotseat = true)) {
+                    kit.MainTabBar(MainTab.entries[pager.targetPage], selectTab)
+                }
             }
         },
     ) { navigation ->
         // Match PageColumn's horizontal insets before the lazy pager creates Features.
         // This empty measurement has no pixels or touch target. Only one loader owns
         // each bitmap through a tab change, search or an interrupted swipe.
-        if (appearance.style.isCoui && LocalDeskTargets.current.isNotEmpty()) {
+        if (LocalDeskTargets.current.isNotEmpty()) {
             BoxWithConstraints(Modifier.fillMaxWidth()
                 .windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Horizontal))) {
                 val spec = deskGridSpec()

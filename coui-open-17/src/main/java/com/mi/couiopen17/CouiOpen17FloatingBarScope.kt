@@ -70,10 +70,13 @@ class CouiOpen17FloatingBarScope internal constructor(
                 .bottomBarStartupReveal(startupRevealProgress),
             contentAlignment = Alignment.Center,
         ) {
-            val density = LocalDensity.current
-            val expandedHoldMotion = remember(density.density) { CouiOpen17DialogButtonMotion(density.density) }
-            DisposableEffect(expandedHoldMotion) {
-                onDispose { expandedHoldMotion.dispose() }
+            // Flat bars clip the whole capsule. Its contents must stay in that same frame.
+            val holdMotion = if (LocalFlatControls.current) null else {
+                val density = LocalDensity.current.density
+                remember(density) { CouiOpen17DialogButtonMotion(density) }
+            }
+            if (holdMotion != null) DisposableEffect(holdMotion) {
+                onDispose { holdMotion.dispose() }
             }
             val expandedWidth = compactFloatingBottomBarWidth(maxWidth, items.size)
             Box(
@@ -93,13 +96,13 @@ class CouiOpen17FloatingBarScope internal constructor(
                             } while (event.changes.any { it.pressed })
                         }
                     }
-                    .bottomBarCollapseGestures(collapseState, startupRevealProgress, expandedHoldMotion)
-                    .graphicsLayer {
-                        translationX = expandedHoldMotion.translationX
-                        translationY = expandedHoldMotion.translationY
-                        scaleX = expandedHoldMotion.scaleX
-                        scaleY = expandedHoldMotion.scaleY
-                    },
+                    .bottomBarCollapseGestures(collapseState, startupRevealProgress, holdMotion, consumeHoldDrag = true)
+                    .then(if (holdMotion == null) Modifier else Modifier.graphicsLayer {
+                        translationX = holdMotion.translationX
+                        translationY = holdMotion.translationY
+                        scaleX = holdMotion.scaleX
+                        scaleY = holdMotion.scaleY
+                    }),
                 contentAlignment = Alignment.CenterStart,
             ) {
                 content(expandedWidth)
