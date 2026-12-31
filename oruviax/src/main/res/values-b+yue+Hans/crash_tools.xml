@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="crash_no_report">暂无崩溃报告</string>
+    <string name="crash_report">崩溃报告</string>
+    <string name="crash_reports">崩溃记录</string>
+    <string name="crash_delete_reports">清空崩溃记录</string>
+    <string name="crash_copy">复制完整信息</string>
+    <string name="crash_export">导出完整信息</string>
+    <string name="crash_restart">重新打开 OruviaX</string>
+    <string name="crash_delete_confirm">删除本地保存的所有崩溃报告？</string>
+    <string name="crash_section">崩溃处理</string>
+    <string name="crash_intercept">App 崩溃拦截</string>
+    <string name="crash_intercept_summary">储存 Java 同 Kotlin 异常并打开报告</string>
+    <string name="crash_collect">收集崩溃诊断信息</string>
+    <string name="crash_collect_summary">加入系统环境、授权状态、日志同线程堆栈</string>
+    <string name="crash_demo">崩溃报告演示</string>
+    <string name="crash_demo_summary">生成示例报告</string>
+    <string name="crash_test">触发测试崩溃</string>
+    <string name="crash_test_confirm">会触发真实崩溃同结束主进程，确定继续？</string>
+    <string name="crash_failed">处理崩溃报告失败</string>
+</resources>

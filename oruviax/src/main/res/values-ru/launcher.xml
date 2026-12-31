@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="launcher_folder_dissolve">Исправить исчезновение анимации расформирования папки</string>
+    <string name="launcher_framework_unavailable">Эта функция временно недоступна</string>
+    <string name="launcher_unsupported">Эта версия системного лаунчера не поддерживается.</string>
+    <string name="launcher_sync_failed">Не удалось сохранить настройки. Откройте страницу заново и повторите попытку.</string>
+</resources>

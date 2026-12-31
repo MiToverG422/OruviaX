@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="network_identity_group">國家與電信業者</string>
+    <string name="network_identity_title">偽裝國家與電信業者（實驗性）</string>
+    <string name="network_identity_summary">支援 SIM 1、SIM 2 分別設定國家碼、電信業者名稱及 MCC/MNC</string>
+    <string name="network_identity_preserve_call_region">號碼歸屬地使用實際地區</string>
+    <string name="network_identity_preserve_call_region_summary">依實際 SIM 卡和目前網路地區辨識號碼</string>
+    <string name="network_identity_region">國家／地區</string>
+    <string name="network_identity_list">電信業者清單</string>
+    <string name="network_identity_popular">常用電信業者</string>
+    <string name="network_identity_all">全部已收錄編碼</string>
+    <string name="network_identity_operator">電信業者</string>
+    <string name="network_identity_original">使用原始資訊</string>
+    <string name="network_identity_notice">重新開啟目標應用程式即可重新整理快取</string>
+</resources>

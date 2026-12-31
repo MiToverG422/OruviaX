@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dev_permissions">앱 권한</string>
+    <string name="dev_permission_settings">앱 권한 설정</string>
+    <string name="dev_notifications">알림 설정</string>
+    <string name="dev_permission_count">허용됨 %1$d / %2$d개</string>
+    <string name="dev_granted">허용됨</string>
+    <string name="dev_denied">허용 안 됨</string>
+    <string name="dev_permission_error">권한에 접근할 수 없습니다</string>
+    <string name="dev_bundle">진단 자료 내보내기</string>
+    <string name="dev_bundle_notice">기기와 프레임워크 정보, 설정, 로그, 충돌 보고서가 포함됩니다. 공유 전에 확인하세요</string>
+    <string name="dev_export_zip">ZIP 내보내기</string>
+    <string name="dev_bundle_busy">내보내는 중…</string>
+    <string name="dev_bundle_done">내보냈습니다</string>
+    <string name="dev_bundle_error">내보내기 실패</string>
+</resources>

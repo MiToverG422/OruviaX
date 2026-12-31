@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reference_detail_title">参考資料の詳細</string>
+    <string name="reference_info">基本情報</string>
+    <string name="reference_author">作者・組織</string>
+    <string name="reference_version">バージョン</string>
+    <string name="reference_artifact">依存関係の座標</string>
+    <string name="reference_identifier">プロジェクト ID</string>
+    <string name="reference_license">オープンソースライセンス</string>
+    <string name="reference_license_text">ライセンス全文を表示</string>
+    <string name="reference_website">プロジェクトのホームページ</string>
+    <string name="reference_source">ソースコード</string>
+    <string name="reference_links">関連リンク</string>
+    <string name="reference_revision">ソースコードのリビジョン</string>
+    <string name="reference_module">ローカルモジュール</string>
+</resources>

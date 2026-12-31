@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="launcher_ios_motion_enable">アプリ切り替え演出を使う</string>
+    <string name="launcher_ios_motion_title">iOS 27 風のアプリ切り替え</string>
+    <string name="launcher_ios_motion_summary">アプリをアイコンから開き、終了時はウィンドウをアイコンへ収納します</string>
+    <string name="launcher_ios_shape_group">ウィンドウの形状</string>
+    <string name="launcher_ios_genie">アイコンに沿って変形</string>
+    <string name="launcher_ios_genie_summary">アイコンの位置に合わせてウィンドウが曲がり、アイコンとの表示が滑らかにつながります</string>
+    <string name="launcher_ios_opening_apps">起動時に変形</string>
+    <string name="launcher_ios_closing_apps">終了時に変形</string>
+    <string name="launcher_ios_bend">曲がり具合</string>
+    <string name="launcher_ios_droplet_corners">変化するウィンドウの角丸</string>
+    <string name="launcher_ios_droplet_corners_summary">ウィンドウが開閉するときに角の丸みが滑らかに変わります</string>
+    <string name="launcher_ios_widgets">ウィジェットにも変形を適用</string>
+    <string name="launcher_ios_widgets_summary">ホーム画面のウィジェットから起動・終了するときも曲面切り替えと弾みを使います</string>
+    <string name="launcher_ios_static_wallpaper">壁紙を固定</string>
+    <string name="launcher_ios_static_wallpaper_summary">アプリの起動や終了時にホーム画面の壁紙が拡大・縮小しないようにします</string>
+    <string name="launcher_ios_motion_apps">切り替えの速度と弾み</string>
+    <string name="launcher_ios_open_speed">起動時の切り替え速度</string>
+    <string name="launcher_ios_close_speed">終了時の切り替え速度</string>
+    <string name="launcher_ios_bounce">ホームに戻るときに弾ませる</string>
+    <string name="launcher_ios_bounce_summary">上にスワイプしてホームに戻ると、ウィンドウがアイコンに収まる位置で軽く弾みます</string>
+    <string name="launcher_ios_bounce_strength">弾みの強さ</string>
+    <string name="launcher_ios_timing_group">再生倍率</string>
+    <string name="launcher_ios_slow_motion">切り替え時間の倍率</string>
+</resources>

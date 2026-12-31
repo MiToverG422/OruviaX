@@ -1,0 +1,39 @@
+<resources>
+    <string name="gallery">组件展示</string>
+    <string name="appearance">外观</string>
+    <string name="controls">基础控件</string>
+    <string name="accent">主题色</string>
+    <string name="animation">轨道动画</string>
+    <string name="animation_summary">让电子沿着轨道运行</string>
+    <string name="stars">显示星点</string>
+    <string name="speed">动画速度</string>
+    <string name="speed_reset">重置动画速度</string>
+    <string name="percent">%1$d%%</string>
+    <string name="details">组件信息</string>
+    <string name="coui_details">%1$s 是 OruviaX 自研的组件库，沿用 ONextBox 的布局、按压光效和转场动画。系统不支持原生模糊时，应用会使用备用效果。</string>
+    <string name="md3_details">Material 3 Expressive %1$s\n使用表达性主题、分段列表、开关、滑块和紧凑型导航栏。</string>
+    <string name="reset">恢复默认</string>
+    <string name="reset_title">恢复默认参数？</string>
+    <string name="reset_body">将重置主题色、星点和轨道动画设置，保留当前界面风格和明暗模式。</string>
+    <string name="feature_controls">功能控件</string>
+    <string name="feature_color">取色器</string>
+    <string name="feature_mode">明暗模式</string>
+    <string name="feature_check">复选框</string>
+    <string name="feature_edit_hint">输入文字</string>
+    <string name="feature_refresh">刷新</string>
+    <string name="feature_loading">刷新中</string>
+    <string name="feature_recommended">你可能还在找</string>
+    <string name="feature_link_display">调整界面样式</string>
+    <string name="feature_link_updates">查看软件版本</string>
+    <string-array name="feature_filter">
+        <item>全部</item>
+        <item>已注册</item>
+        <item>未注册</item>
+    </string-array>
+    <string-array name="feature_color_channels">
+        <item>色相</item>
+        <item>饱和度</item>
+        <item>明度</item>
+        <item>不透明度</item>
+    </string-array>
+</resources>

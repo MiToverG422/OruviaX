@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="network_identity_group">Country and operator</string>
+    <string name="network_identity_title">Override network identity (experimental)</string>
+    <string name="network_identity_summary">Configure country, operator name and MCC/MNC separately for SIM 1 and SIM 2</string>
+    <string name="network_identity_preserve_call_region">Use actual region for caller ID</string>
+    <string name="network_identity_preserve_call_region_summary">Uses the actual SIM and network region to identify numbers</string>
+    <string name="network_identity_region">Country / region</string>
+    <string name="network_identity_list">Operator list</string>
+    <string name="network_identity_popular">Common operators</string>
+    <string name="network_identity_all">All recorded codes</string>
+    <string name="network_identity_operator">Operator</string>
+    <string name="network_identity_original">Use original information</string>
+    <string name="network_identity_notice">Reopen the target app to refresh cached data</string>
+</resources>

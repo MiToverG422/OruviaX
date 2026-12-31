@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ONextBox ee2d691, values-zh-rCN/strings.xml. Feature grid labels in launcher order. -->
+<resources>
+    <string name="onextbox_section_system_desktop">系统桌面</string>
+    <string name="onextbox_section_lsp">系统界面</string>
+    <string name="onextbox_tab_settings">设置</string>
+    <string name="onextbox_feature_permission_manager_title">权限管理</string>
+    <string name="onextbox_phone_manager_title">手机管家</string>
+    <string name="onextbox_secure_pay_title">安全支付</string>
+    <string name="onextbox_game_assistant_title">游戏助手</string>
+    <string name="onextbox_theme_store_title">主题商店</string>
+    <string name="onextbox_camera_page_title">相机</string>
+    <string name="onextbox_gallery_page_title">相册</string>
+    <string name="onextbox_multiapp_page_title">应用分身</string>
+    <string name="onextbox_oshare_title">互传</string>
+    <string name="onextbox_ota_page_title">软件更新</string>
+    <string name="onextbox_feature_file_manager_title">文件管理器</string>
+    <string name="onextbox_battery_page_title">电池</string>
+    <string name="onextbox_traffic_page_title">流量管理</string>
+    <string name="onextbox_keyboard_page_title">小布输入法</string>
+    <string name="onextbox_browser_page_title">浏览器</string>
+    <string name="onextbox_weather_page_title">天气</string>
+    <string name="onextbox_photopicker_page_title">照片和视频</string>
+    <string name="onextbox_engineer_page_title">工程模式</string>
+    <string name="onextbox_pictorial_page_title">乐划锁屏</string>
+    <string name="onextbox_feature_wallpapers_title">壁纸与个性化</string>
+    <string name="onextbox_feature_mobile_network_title">移动网络</string>
+    <string name="onextbox_feature_aod_enhance_title">息屏显示</string>
+    <string name="onextbox_feature_screenshot_title">截图</string>
+    <string name="onextbox_feature_screen_recording_title">录屏</string>
+    <string name="onextbox_feature_assistant_title">智能助手</string>
+    <string name="onextbox_feature_translation_title">翻译</string>
+    <string name="onextbox_sidebar_page_title">智能侧边栏</string>
+    <string name="onextbox_installer_cleanup_title">应用安装器</string>
+    <string name="onextbox_package_installer_title">软件包安装程序</string>
+    <string name="onextbox_feature_android_system_title">Android 系统</string>
+    <string name="onextbox_feature_app_market_title">应用商店</string>
+    <string name="onextbox_feature_wallet_title">钱包与卡片</string>
+    <string name="onextbox_feature_quick_app_services_title">快应用服务</string>
+</resources>

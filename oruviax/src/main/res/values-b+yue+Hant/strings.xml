@@ -1,0 +1,490 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Navigation -->
+    <string name="tab_features">功能</string>
+    <string name="tab_home">首頁</string>
+    <string name="tab_about">關於</string>
+    <string name="app_settings">應用程式設定</string>
+    <string name="app_settings_general">一般</string>
+    <string name="setting_app_language">應用語言</string>
+    <string name="language_system">跟隨系統</string>
+    <!-- Home -->
+    <string name="home_view_update">睇更新</string>
+    <string name="home_card_show_hybrid">轉用混搭卡片</string>
+    <string name="home_card_show_classic">轉用經典卡片</string>
+    <string name="home_support_notice_title">系統支援範圍調整公告</string>
+    <string name="home_support_notice_summary">而家會優先支援 ColorOS 17。</string>
+    <string name="home_support_notice_dismiss">關閉並唔再顯示</string>
+    <string name="home_info_root">Root 狀態</string>
+    <string name="home_status_lsp">LSPosed 狀態</string>
+    <string name="home_status_root_missing">未授予 Root 權限</string>
+    <string name="home_status_root_granted">已授予 Root 權限</string>
+    <string name="lsp_status_checking">檢查緊…</string>
+    <string name="lsp_status_module_disabled">未喺 LSPosed 開啟模組</string>
+    <string name="lsp_status_ready">已就緒</string>
+    <string name="lsp_status_unknown">未能確認啟用狀態</string>
+    <string name="home_info_region">國家／地區</string>
+    <string name="home_info_android_api">Android / API</string>
+    <string name="home_dash_android_api_format">Android %1$s / API %2$d</string>
+    <string name="home_android_easter_egg">Android %1$d 彩蛋</string>
+    <string name="info_device_model">裝置型號</string>
+    <string name="home_info_system_version">系統版本</string>
+    <string name="home_info_system_architecture">系統架構</string>
+    <string name="home_info_system_fingerprint">系統指紋</string>
+    <string name="home_info_kernel_version">核心版本</string>
+    <string name="home_info_unknown">未知</string>
+    <string name="home_copy_title">要唔要複製%1$s？</string>
+    <string name="home_copy_action">複製</string>
+    <string name="home_copy_failed">複製唔到，請再試一次</string>
+    <string name="feature_updates_device">裝置詳細資料</string>
+    <string name="device_details_summary">電池、運行內存、閃存與屏幕</string>
+    <string name="home_region_europe">歐洲</string>
+    <string name="home_region_latam">拉丁美洲</string>
+    <string name="home_region_mea">中東與非洲</string>
+    <string name="home_region_global">全球</string>
+    <!-- Device -->
+    <string name="feature_esim_diag_yes">支援</string>
+    <string name="battery_health_status_label">健康狀態</string>
+    <string name="battery_health_good">良好</string>
+    <string name="battery_health_overheat">過熱</string>
+    <string name="battery_health_dead">損壞</string>
+    <string name="battery_health_over_voltage">電壓過高</string>
+    <string name="battery_health_failure">故障</string>
+    <string name="battery_health_cold">過冷</string>
+    <string name="diagnostics_loading">正在讀取…</string>
+    <string name="device_missing_permission">設備未提供或當前權限不可讀取</string>
+    <string name="device_unknown_hardware">未知（設備未提供或無讀取權限）</string>
+    <string name="common_yes">是</string>
+    <string name="common_no">否</string>
+    <string name="device_raw_date">%1$s（原始值，日期格式未確認）</string>
+    <string name="device_raw_code">%1$s（驅動原始代碼）</string>
+    <string name="device_source_ac">交流充電器</string>
+    <string name="device_source_wireless">無線</string>
+    <string name="device_source_dock">底座</string>
+    <string name="device_source_none">未接入</string>
+    <string name="device_battery_serial">電池序列號</string>
+    <string name="device_battery_ic_serial">電池 IC 序列號（驅動）</string>
+    <string name="device_battery_manufacture_date">電池出廠日期</string>
+    <string name="device_battery_first_use">首次使用日期</string>
+    <string name="device_cell_manufacturer">電芯廠家</string>
+    <string name="device_battery_system_model">系統電池型號標識</string>
+    <string name="device_battery_type">電池類型（驅動標識）</string>
+    <string name="device_battery_chemistry">電池化學類型</string>
+    <string name="device_battery_chem_id">電芯化學編號</string>
+    <string name="device_gauge_model">電量計型號</string>
+    <string name="device_gauge_vendor">電量計廠家標識</string>
+    <string name="device_gauge_type">電量計類型代碼</string>
+    <string name="device_battery_auth">電池認證（驅動上報）</string>
+    <string name="device_auth_pass">通過</string>
+    <string name="device_auth_fail">未通過</string>
+    <string name="device_battery_part_status">電池部件狀態（系統）</string>
+    <string name="device_part_original">原始部件</string>
+    <string name="device_part_replaced">替換部件</string>
+    <string name="device_battery_soh">健康度 SOH（系統 / 驅動上報）</string>
+    <string name="device_battery_ui_soh">界面健康度（驅動上報）</string>
+    <string name="device_battery_cycles">完整循環次數</string>
+    <string name="device_battery_ui_cycles">界面循環計數（驅動字段）</string>
+    <string name="device_battery_fcc">當前滿充容量 FCC</string>
+    <string name="device_battery_design">設計容量（驅動上報）</string>
+    <string name="device_battery_rated">額定容量（系統配置）</string>
+    <string name="device_battery_typical">典型容量（系統配置）</string>
+    <string name="device_battery_ratio">容量比估算（FCC ÷ 設計容量）</string>
+    <string name="device_battery_system_fcc">系統滿充容量</string>
+    <string name="device_battery_system_design">系統設計容量</string>
+    <string name="device_battery_qmax">化學容量 Qmax（驅動上報）</string>
+    <string name="device_battery_rm">剩餘容量（驅動 RM）</string>
+    <string name="device_battery_charge_counter">剩餘電荷量（系統計數器）</string>
+    <string name="device_battery_used_flag">已使用標記（驅動原始值）</string>
+    <string name="device_battery_present">電池是否存在</string>
+    <string name="device_battery_level">當前電量</string>
+    <string name="device_battery_status">充電狀態</string>
+    <string name="device_status_charging">充電中</string>
+    <string name="device_status_discharging">放電中</string>
+    <string name="device_status_not_charging">未在充電</string>
+    <string name="device_status_full">已充滿</string>
+    <string name="device_battery_power_source">供電來源</string>
+    <string name="device_battery_temperature">電池温度</string>
+    <string name="device_battery_voltage">電池電壓</string>
+    <string name="device_battery_ocv">開路電壓（驅動估算）</string>
+    <string name="device_battery_current">瞬時電流</string>
+    <string name="device_battery_average_current">平均電流（系統上報）</string>
+    <string name="device_battery_power">電池瞬時功率（電壓 × 電流估算）</string>
+    <string name="device_battery_energy">剩餘能量（系統計數器）</string>
+    <string name="device_battery_min_voltage">設計最低電壓</string>
+    <string name="device_battery_undervoltage">欠壓閾值（驅動上報）</string>
+    <string name="device_battery_gauge_voltage">電量計電壓</string>
+    <string name="device_usb_online">USB 供電在線</string>
+    <string name="device_usb_type">USB 供電類型</string>
+    <string name="device_usb_voltage">USB 輸入電壓</string>
+    <string name="device_usb_current">USB 輸入電流</string>
+    <string name="device_usb_power">USB 輸入功率（電壓 × 電流估算）</string>
+    <string name="device_input_current_max">輸入電流上限</string>
+    <string name="device_input_voltage_max">輸入電壓上限</string>
+    <string name="device_input_power_max">輸入功率上限（電壓 × 電流）</string>
+    <string name="device_usb_current_limit">輸入限流（USB 驅動）</string>
+    <string name="device_fast_charging">快充狀態（驅動）</string>
+    <string name="device_vooc_active">VOOC 充電中</string>
+    <string name="device_pps_active">PPS 充電中</string>
+    <string name="device_adapter_power">充電器功率（驅動上報）</string>
+    <string name="device_charging_capability">設備充電功率能力（驅動上報）</string>
+    <string name="device_charging_technology">充電技術代碼</string>
+    <string name="device_charging_protocol">充電協議代碼</string>
+    <string name="device_wireless_online">無線供電在線</string>
+    <string name="device_time_to_full">預計充滿時間（系統估算）</string>
+    <string name="device_minutes_estimate">約 %1$d 分鐘</string>
+    <string name="device_battery">電池</string>
+    <string name="device_battery_summary">電量、健康狀況、充電同生產資料</string>
+    <string name="device_memory">內存同儲存空間</string>
+    <string name="device_memory_summary">運行內存、閃存規格同可用空間</string>
+    <string name="device_screen">屏幕</string>
+    <string name="device_screen_summary">面板、解像度、刷新率同色彩</string>
+    <string name="device_refresh">刷新設備信息</string>
+    <string name="device_updated">更新於 %1$s</string>
+    <string name="device_battery_updated">更新於 %1$s · 電池數據在本頁每 30 秒更新</string>
+    <string name="device_ram_section">運行內存（RAM）</string>
+    <string name="device_storage_section">閃存</string>
+    <string name="device_driver_type">類型（驅動上報）</string>
+    <string name="device_manufacturer">廠家</string>
+    <string name="device_ram_chip">顆粒信息（驅動上報）</string>
+    <string name="device_ram_total">系統可見總量</string>
+    <string name="device_ram_usage">當前可用 / 已使用</string>
+    <string name="device_type">類型</string>
+    <string name="device_vendor_id">廠商 ID：%1$s</string>
+    <string name="device_model">型號</string>
+    <string name="device_ufs_version">UFS 規範版本</string>
+    <string name="device_firmware">固件版本</string>
+    <string name="device_storage_capacity">主存儲邏輯單元容量</string>
+    <string name="device_data_partition">數據分區總量 / 可用</string>
+    <string name="device_panel_vendor">屏幕廠家</string>
+    <string name="device_touch_vendor_value">%1$s（觸控模組上報）</string>
+    <string name="device_panel_vendor_raw">顯示面板廠家原始標識</string>
+    <string name="device_panel_model">面板型號 / 版本</string>
+    <string name="device_panel_name">面板名稱（驅動上報）</string>
+    <string name="device_panel_material">屏幕系列 / 發光材料</string>
+    <string name="device_driver_name_value">%1$s（驅動名稱）</string>
+    <string name="device_panel_material_unknown">未公開，無法從內部料號確認</string>
+    <string name="device_display_mode">當前顯示模式</string>
+    <string name="device_display_supported_modes">支持的分辨率與刷新率</string>
+    <string name="device_display_render_rates">系統支持的渲染刷新率</string>
+    <string name="device_display_density">顯示密度</string>
+    <string name="device_physical_dpi">物理 DPI（系統上報）</string>
+    <string name="device_dpi_axes">橫向 %1$.1f / 縱向 %2$.1f</string>
+    <string name="device_wide_color">廣色域</string>
+    <string name="device_support_not_reported">系統未報告支持</string>
+    <string name="device_color_modes">支持的色彩模式</string>
+    <string name="device_panel_depth">色域覆蓋率 / 面板位深</string>
+    <string name="device_precision_unavailable">系統未公開，無法準確讀取</string>
+    <string name="device_hdr_formats">HDR 格式（當前模式）</string>
+    <string name="device_type_value">類型 %1$d</string>
+    <string name="device_hdr_luminance">HDR 亮度（系統上報）</string>
+    <string name="device_hdr_luminance_values">峯值 %1$s\n最大平均 %2$s\n最低 %3$s</string>
+    <string name="device_display_capability">顯示能力</string>
+    <string name="device_native_color_mode">原生模式</string>
+    <string name="device_color_mode_value">模式 %1$d</string>
+    <string name="device_vendor_boe">BOE 京東方</string>
+    <string name="device_vendor_tianma">Tianma 天馬</string>
+    <string name="device_vendor_samsung">Samsung 三星</string>
+    <string name="device_vendor_csot">CSOT 華星光電</string>
+    <string name="device_vendor_visionox">Visionox 維信諾</string>
+    <string name="device_vendor_sharp">Sharp 夏普</string>
+    <string name="device_vendor_auo">AUO 友達</string>
+    <plurals name="device_cycles_count">
+        <item quantity="other">%1$d 次</item>
+    </plurals>
+    <!-- Features -->
+    <string name="feature_search_hint">搜尋功能</string>
+    <string name="feature_search_empty">搵唔到相符嘅功能</string>
+    <string name="feature_clear">清除搜尋</string>
+    <string name="feature_history">搜尋紀錄</string>
+    <string name="feature_history_clear">清除搜尋紀錄</string>
+    <string name="feature_history_remove">刪除搜尋紀錄 %1$s</string>
+    <string name="feature_history_expand">展開搜尋紀錄</string>
+    <string name="feature_history_collapse">收起搜尋紀錄</string>
+    <string name="main_feature_results">結果（%1$d）</string>
+    <string name="feature_smart_search">智能搜尋（%1$d）</string>
+    <!-- Appearance -->
+    <string name="display_theme">顯示與主題</string>
+    <string name="holidays_and_seasons">節日同季節</string>
+    <string name="season_effects_enabled">啟用節日同季節</string>
+    <string name="season_holidays">節日</string>
+    <string name="season_new_year">元旦</string>
+    <string name="season_new_year_dates">12月31號至下年1月3號</string>
+    <string name="season_spring_festival">農曆新年</string>
+    <string name="season_spring_festival_dates">除夕至正月十五</string>
+    <string name="season_lantern">元宵節</string>
+    <string name="season_lantern_dates">農曆正月十五</string>
+    <string name="season_valentine">情人節</string>
+    <string name="season_valentine_dates">2月14號</string>
+    <string name="season_arbor">植樹節</string>
+    <string name="season_arbor_dates">3月12號</string>
+    <string name="season_children">兒童節</string>
+    <string name="season_children_dates">6月1號</string>
+    <string name="season_dragon_boat">端午節</string>
+    <string name="season_dragon_boat_dates">農曆五月初五</string>
+    <string name="season_qixi">七夕節</string>
+    <string name="season_qixi_dates">農曆七月初七</string>
+    <string name="season_mid_autumn">中秋節</string>
+    <string name="season_mid_autumn_dates">農曆八月十三至十七</string>
+    <string name="season_double_ninth">重陽節</string>
+    <string name="season_double_ninth_dates">農曆九月初九</string>
+    <string name="season_halloween">萬聖節</string>
+    <string name="season_halloween_dates">10月28號至11月1號</string>
+    <string name="season_solstice">冬至</string>
+    <string name="season_solstice_dates">每年冬至嗰日</string>
+    <string name="season_christmas">聖誕節</string>
+    <string name="season_christmas_dates">12月24號至12月26號</string>
+    <string name="season_seasons">季節</string>
+    <string name="season_division">季節劃分</string>
+    <string name="season_north">北半球</string>
+    <string name="season_south">南半球</string>
+    <string name="season_solar_terms">二十四節氣</string>
+    <string name="season_now">而家係%1$s</string>
+    <string name="season_spring">春季</string>
+    <string name="season_summer">夏季</string>
+    <string name="season_autumn">秋季</string>
+    <string name="season_solar_dates">%1$s至下年%2$s</string>
+    <string name="season_dates">%1$s至%2$s</string>
+    <string name="season_solar_hint">節氣日期以北京時間為準，四季分別由立春、立夏、立秋同立冬嗰日開始</string>
+    <string name="season_none">唔分季節</string>
+    <string name="season_current">而家係「%1$s」</string>
+    <string name="season_auto_current">而家嘅劃分：%1$s · %2$s</string>
+    <string name="season_winter">冬季</string>
+    <string name="season_effect_amount">效果數量</string>
+    <string name="season_effect_light">少量</string>
+    <string name="season_effect_default">預設</string>
+    <string name="season_effect_heavy">增強</string>
+    <string name="season_north_dates">12月1號至下年2月底</string>
+    <string name="season_south_dates">6月1號至8月31號</string>
+    <string name="season_no_seasons">唔會自動顯示季節效果</string>
+    <string name="season_auto">自動</string>
+    <string name="season_always_on">長開</string>
+    <string name="season_always_off">長關</string>
+    <string name="season_automatic_hint">自動模式會按當地日期顯示節日效果，並按你揀嘅劃分方式顯示季節效果</string>
+    <string name="season_manual_hint">揀咗「長開」嘅效果會取代同一類入面上次揀嘅效果</string>
+    <string name="season_restore">還原預設設定</string>
+    <string name="appearance_preview">顯示與主題示範</string>
+    <string name="classic_icon_style">經典圖示樣式</string>
+    <string name="classic_icon_switch_failed">切換唔到圖示，請等一陣再試</string>
+    <string name="theme_colors">主題與配色</string>
+    <string name="ui_style">介面樣式</string>
+    <string name="trial_color">自訂主題色</string>
+    <string name="use_theme">使用主題配色</string>
+    <string name="smoother_corners">更平滑的圓角</string>
+    <string name="theme_mode">主題模式</string>
+    <string name="coui_accent">主題色調</string>
+    <string name="theme_seed">主題種子色</string>
+    <string name="palette_style">調色板風格</string>
+    <string name="color_spec">顏色規範</string>
+    <string name="feature_page">功能頁</string>
+    <string name="feature_background">功能頁背景效果</string>
+    <string name="bottom_bar">底欄</string>
+    <string name="bottom_bar_collapse">底欄自動收起</string>
+    <string name="bar_hide_labels">底欄無字</string>
+    <string name="gestures">手勢</string>
+    <string name="main_swipe">滑動切換主頁</string>
+    <string name="main_swipe_hint">左右掃可以切換主頁分頁</string>
+    <string name="sub_swipe">子頁面滑動返回</string>
+    <string name="switch_haptics">開關震動回饋</string>
+    <string name="switch_haptics_hint">唔適用於底欄操作</string>
+    <string name="predictive_back_gesture">預測返回手勢</string>
+    <string name="predictive_back_gesture_desc">滑動返回嗰陣，跟住手勢預覽上一頁</string>
+    <string name="visual_effects">質感視效</string>
+    <string name="visual_blur">視覺模糊</string>
+    <string name="visual_outline">流光輪廓</string>
+    <string name="animation_blur">動畫模糊</string>
+    <string-array name="theme_modes">
+        <item>跟隨系統</item>
+        <item>淺色模式</item>
+        <item>深色模式</item>
+        <item>Monet 跟隨系統</item>
+        <item>Monet 淺色</item>
+        <item>Monet 深色</item>
+    </string-array>
+    <string-array name="coui_colors">
+        <item>跟隨系統</item>
+        <item>藍色</item>
+        <item>綠色</item>
+        <item>紫色</item>
+        <item>紅色</item>
+        <item>橙色</item>
+        <item>黃色</item>
+    </string-array>
+    <string-array name="theme_seeds">
+        <item>預設</item>
+        <item>藍色</item>
+        <item>綠色</item>
+        <item>紫色</item>
+        <item>黃色</item>
+        <item>橙色</item>
+        <item>粉色</item>
+        <item>青色</item>
+    </string-array>
+    <string-array name="feature_backgrounds">
+        <item>關閉</item>
+        <item>流動柔光</item>
+    </string-array>
+    <string-array name="bar_modes">
+        <item>COUI</item>
+        <item>LiquidGlass</item>
+        <item>普通底欄</item>
+        <item>關閉</item>
+    </string-array>
+    <string-array name="collapse_modes">
+        <item>收埋到左邊</item>
+        <item>收埋到右邊</item>
+        <item>收埋到底部</item>
+        <item>關閉</item>
+    </string-array>
+    <string-array name="visual_effect_modes">
+        <item>跟隨系統</item>
+        <item>關閉</item>
+        <item>開啟</item>
+    </string-array>
+    <string name="material_color_spec">顏色規範</string>
+    <string name="material_palette_style">調色盤</string>
+    <string name="material_dynamic">動態取色</string>
+    <string name="material_dynamic_on">用系統桌布嘅配色</string>
+    <string name="material_dynamic_off">用你揀嘅主題顏色</string>
+    <string name="material_palette">主題顏色</string>
+    <string name="material_floating_bar">浮動底欄</string>
+    <string name="material_floating_bar_summary">使用浮動式底部導覽列</string>
+    <string name="material_haptics">震動回饋</string>
+    <string name="material_haptics_summary">用底欄切換分頁時提供震動回饋</string>
+    <string name="material_switch_icons">顯示開關圖示</string>
+    <string name="material_switch_icons_summary">喺開關滑塊上顯示開關狀態圖示</string>
+    <!-- Updates -->
+    <string name="update_options">更多選項</string>
+    <string name="update_settings">更新設定</string>
+    <string name="version_label">軟件版本</string>
+    <string name="version_format">%1$s(%2$s)</string>
+    <string name="new_version">新版本</string>
+    <string name="release_version">%1$s · %2$s</string>
+    <string name="log_link">睇更新說明</string>
+    <string name="log_title">更新說明</string>
+    <string name="loading_release_notes">攞緊更新說明</string>
+    <string name="release_notes_failed">攞唔到更新說明，請返去再檢查更新</string>
+    <string name="no_release_notes">呢個版本暫時冇更新說明</string>
+    <string name="expanded">已展開</string>
+    <string name="collapsed">已收起</string>
+    <string name="notices">注意事項</string>
+    <string name="notice_body">1. 下載完成後，撳「安裝更新」，喺系統安裝畫面確認。\n2. 如果系統要求授權，請允許 OruviaX 安裝應用程式，返嚟再撳「安裝更新」。</string>
+    <string name="no_updates">已經係最新版本</string>
+    <string name="no_matching_release">呢個渠道暫時冇符合嘅版本</string>
+    <string name="check">檢查緊更新</string>
+    <string name="check_again">再檢查</string>
+    <string name="check_failed">攞唔到更新資料</string>
+    <string name="version_available">有新版本</string>
+    <string name="download">下載安裝檔</string>
+    <string name="download_size">下載更新（%1$s）</string>
+    <string name="downloading">下載緊更新</string>
+    <string name="download_percent">下載緊 %1$d%%</string>
+    <string name="cancel_download">取消下載</string>
+    <string name="downloaded">更新檔已下載</string>
+    <string name="download_failed">下載失敗</string>
+    <string name="download_again">重新下載</string>
+    <string name="install">安裝更新</string>
+    <string name="startup_summary">開啟應用程式時檢查所選渠道有冇新版本</string>
+    <string name="startup_prompt">啟動時檢查更新</string>
+    <string name="channel">更新渠道</string>
+    <string name="build_type">建置類型</string>
+    <string name="update_rate_limit">已達 GitHub 請求次數上限，請遲啲再檢查</string>
+    <string name="update_http_failure">GitHub 請求失敗（HTTP %1$d），請遲啲再試</string>
+    <string name="update_network_failure">連唔到 GitHub，請檢查網絡再試</string>
+    <string name="update_invalid_response">讀唔到 GitHub 發佈資料，請遲啲再試</string>
+    <string name="update_incomplete_list">發佈記錄太多，確認唔到而家呢個渠道嘅版本</string>
+    <string name="update_download_error">下載未完成，請檢查網絡同剩餘儲存空間再試</string>
+    <string name="update_storage_unavailable">建立唔到更新資料夾，請檢查剩餘儲存空間</string>
+    <string name="update_size_mismatch">安裝檔大小唔符，請重新下載</string>
+    <string name="update_digest_mismatch">安裝檔嘅 SHA-256 驗證失敗，請重新下載</string>
+    <string name="update_invalid_apk">驗證唔到安裝檔，請重新下載</string>
+    <string name="update_wrong_package">安裝檔嘅套件名稱同而家個應用程式唔同</string>
+    <string name="update_version_mismatch">安裝檔版本同發佈資料唔符</string>
+    <string name="update_version_not_newer">安裝檔版本唔比而家嘅版本新</string>
+    <string name="update_signer_mismatch">安裝檔冇簽署，或者簽署同而家個應用程式唔符</string>
+    <string name="update_source_permission">請允許呢個來源安裝應用程式，返嚟再撳安裝</string>
+    <string name="update_source_unavailable">開唔到授權頁面，請喺系統設定允許呢個來源安裝應用程式</string>
+    <string name="update_installer_unavailable">開唔到系統安裝程式</string>
+    <!-- About -->
+    <string name="about_version">版本：%1$s</string>
+    <string name="about_description">OPlus 系統自訂工具箱</string>
+    <string name="info_version">版本</string>
+    <string name="info_package_name">套件名稱</string>
+    <string name="about_detail_build_time">建置時間</string>
+    <string name="about_detail_build_timestamp">建置時間戳記</string>
+    <string name="about_author">作者</string>
+    <string name="about_contributors">貢獻人員</string>
+    <string name="about_contributors_onextbox">ONextBox 貢獻人員</string>
+    <string name="about_contributor_accounts">GitHub@%1$s\n酷安@%1$s</string>
+    <string name="about_agreements">協議同聲明</string>
+    <string name="onextbox_snapshot_entry">ONextBox 協議同引用內容快照</string>
+    <string name="about_credits">協議同引用內容</string>
+    <string name="about_credits_hint">睇吓呢個項目用咗邊啲開源程式庫、資源同工具</string>
+    <string name="about_repository">GitHub 倉庫</string>
+    <string name="about_repository_hint">睇 OruviaX 原始碼同開發進度</string>
+    <string name="about_channels_and_groups">頻道同群組</string>
+    <string name="about_news_hint">正式發佈同公告</string>
+    <string name="about_ci_hint">測試版</string>
+    <string name="about_chat_hint">交流同回報問題</string>
+    <string name="about_link_unavailable">開唔到連結，請檢查瀏覽器設定</string>
+    <string name="project_references_ui">UI 框架同互動框架</string>
+    <string name="project_references_features">功能同資源引用</string>
+    <string name="project_references_libraries">核心庫同框架</string>
+    <string name="project_references_tools">開發同測試工具</string>
+    <!-- Common -->
+    <string name="system">跟隨系統</string>
+    <string name="light">淺色模式</string>
+    <string name="dark">深色模式</string>
+    <string name="default_accent">預設</string>
+    <string name="mint">松石綠</string>
+    <string name="violet">鳶尾紫</string>
+    <string name="orange">珊瑚橙</string>
+    <string name="cancel">取消</string>
+    <string name="confirm">確定</string>
+    <string name="close">關閉</string>
+    <string name="back">返上一步</string>
+    <string name="update">軟件更新</string>
+    <string name="intro_greeting">你好</string>
+    <string name="intro_fresh">煥然一新</string>
+    <string name="intro_skip">跳過動畫</string>
+    <string name="intro_start">開始用</string>
+    <string name="intro_language_title">揀語言</string>
+    <string name="intro_language_summary">揀 OruviaX 用嘅語言</string>
+    <string name="intro_appearance_title">介面同主題</string>
+    <string name="intro_appearance_summary">揀 OruviaX 嘅介面樣式同主題模式</string>
+    <string name="intro_unavailable">暫時揀唔到</string>
+    <string name="intro_colors_summary">揀主題色，或者用牆紙嘅顏色</string>
+    <string name="intro_oruvia_colors_summary">Oruvia UI 固定用紅色，可以試下下面嘅滑桿同開關</string>
+    <string name="intro_icons_title">圖示同背景</string>
+    <string name="intro_icons_summary">揀應用程式圖示同功能頁背景</string>
+    <string name="intro_icon_only_title">應用程式圖示</string>
+    <string name="intro_icon_only_summary">揀圖示樣式</string>
+    <string name="intro_navigation_title">底欄同手勢</string>
+    <string name="intro_navigation_summary">調整底欄款式同滑動操作</string>
+    <string name="intro_monet">莫奈取色</string>
+    <string name="intro_permissions_title">授予權限</string>
+    <string name="intro_permissions_summary">要驗證咗 Root 權限，啟用咗嘅模組亦連上框架服務，先可以繼續</string>
+    <string name="intro_root_title">Root 權限</string>
+    <string name="intro_root_summary">只係驗證呢個應用程式攞唔攞到 Root 權限，系統可能會彈出授權要求</string>
+    <string name="intro_lsp_title">LSPosed 模組</string>
+    <string name="intro_lsp_summary">喺 LSPosed 啟用 OruviaX，然後返嚟重新整理。用桌面功能請揀「系統桌面」。如果仲未連到，請重啟 OruviaX</string>
+    <string name="access_root_unchecked">撳一下驗證授權</string>
+    <string name="access_root_denied">未獲授權</string>
+    <string name="access_root_unavailable">用唔到 su</string>
+    <string name="access_root_timeout">驗證逾時</string>
+    <string name="access_root_unknown">確認唔到授權</string>
+    <string name="access_root_check">驗證 Root 權限</string>
+    <string name="access_verify">驗證</string>
+    <string name="access_refresh">重新整理</string>
+    <string name="access_lsp_unbound">未連上框架服務</string>
+    <string name="access_lsp_old">框架 API 版本太舊</string>
+    <string name="access_lsp_connected">已連接 · API %1$d</string>
+    <string name="access_lsp_detail">%1$s %2$s · API %3$d</string>
+    <string name="access_lsp_explain">呢度只會顯示框架嘅連線狀態，確認唔到系統桌面（com.android.launcher）係咪已經載入咗模組</string>
+    <string name="access_required">要驗證 Root 權限同埋連上框架服務</string>
+    <string name="access_recheck">重新驗證</string>
+    <string name="access_starting">驗證緊存取權限…</string>
+    <string name="access_module_description">OruviaX 現代 Xposed 模組，只會喺系統桌面生效，資料夾解散動畫修復預設係關嘅</string>
+    <string name="intro_finish">完成</string>
+    <string name="intro_next">下一步</string>
+    <string name="intro_back">返上一步</string>
+</resources>

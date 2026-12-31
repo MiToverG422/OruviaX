@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="launcher_ios_motion_enable">Enable app transitions</string>
+    <string name="launcher_ios_motion_title">iOS 27–style app transitions</string>
+    <string name="launcher_ios_motion_summary">Open apps from their icons and fold their windows back into place when you leave</string>
+    <string name="launcher_ios_shape_group">Window shape</string>
+    <string name="launcher_ios_genie">Shape the window around its icon</string>
+    <string name="launcher_ios_genie_summary">The window bends toward its icon, with a continuous handoff between the two</string>
+    <string name="launcher_ios_opening_apps">Bend on launch</string>
+    <string name="launcher_ios_closing_apps">Bend on exit</string>
+    <string name="launcher_ios_bend">Amount of bending</string>
+    <string name="launcher_ios_droplet_corners">Dynamic window corners</string>
+    <string name="launcher_ios_droplet_corners_summary">The window corners round smoothly as the app expands or folds away</string>
+    <string name="launcher_ios_widgets">Bend home widgets</string>
+    <string name="launcher_ios_widgets_summary">Apply the curved transition when opening or leaving apps from home screen widgets</string>
+    <string name="launcher_ios_static_wallpaper">Keep wallpaper still</string>
+    <string name="launcher_ios_static_wallpaper_summary">Prevent the home screen wallpaper from zooming in and out during app transitions</string>
+    <string name="launcher_ios_motion_apps">Transition speed and spring</string>
+    <string name="launcher_ios_open_speed">Launch transition speed</string>
+    <string name="launcher_ios_close_speed">Exit transition speed</string>
+    <string name="launcher_ios_bounce">Bounce when returning home</string>
+    <string name="launcher_ios_bounce_summary">Swipe home and let the window spring lightly as it settles into its icon</string>
+    <string name="launcher_ios_bounce_strength">Spring intensity</string>
+    <string name="launcher_ios_timing_group">Playback multiplier</string>
+    <string name="launcher_ios_slow_motion">Transition duration multiplier</string>
+</resources>

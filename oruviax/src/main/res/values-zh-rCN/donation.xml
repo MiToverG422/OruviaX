@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="diagnostics_refresh">刷新</string>
+    <string name="about_donate_title">捐赠</string>
+    <string name="about_donation_greeting_title">心意收到啦</string>
+    <string name="about_donation_greeting_body">你能点进这里，我已经很开心了。写这个工具箱本来就是自己爱折腾、顺便分享给大家用，真不用破费。有这笔钱不如去买杯喜欢的喝的、吃顿好的，或者早点睡个好觉。能用得顺手，偶尔帮我点个 Star、提点建议，就比什么都强。钱我就不收啦，给你放场小烟花。\n\n—— GitHub@MiToverG422</string>
+    <string name="about_donation_keep_money">收下啦</string>
+    <string name="about_donation_continue">还要去捐赠</string>
+    <string name="about_donation_fireworks">送给你的烟花</string>
+    <string name="about_donation_responsible">理性捐赠，量力而行</string>
+    <string name="about_donation_wechat_code">微信赞赏码</string>
+    <string name="about_donation_wechat_note">请用微信扫码赞赏，并在备注中填写希望在捐赠榜上显示的名字或昵称</string>
+    <string name="about_donation_instructions">支付宝（中国）仅支持口令红包，请将口令和署名私信发给作者</string>
+    <string name="about_donation_leaderboard">捐赠榜</string>
+    <string name="about_donation_leaderboard_loading">正在读取捐赠榜…</string>
+    <string name="about_donation_leaderboard_empty">暂无捐赠记录</string>
+    <string name="about_donation_leaderboard_load_failed">读取失败，请点击右上角重试</string>
+    <string name="about_donation_leaderboard_cached">刷新失败，正在显示上次保存的榜单</string>
+    <string name="about_donation_sort">排序方式</string>
+    <string name="about_donation_sort_amount_desc">金额：高到低</string>
+    <string name="about_donation_sort_amount_asc">金额：低到高</string>
+    <string name="about_donation_sort_time_desc">时间：新到旧</string>
+    <string name="about_donation_sort_time_asc">时间：旧到新</string>
+</resources>

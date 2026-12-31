@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="crash_intercept">Обработка сбоев приложения</string>
+    <string name="crash_collect">Собирать диагностику сбоев</string>
+    <string name="crash_collect_summary">Добавлять данные системы, разрешения, журналы и стеки потоков</string>
+    <string name="crash_copy">Копировать полный отчёт</string>
+    <string name="crash_section">Обработка сбоев</string>
+    <string name="crash_delete_confirm">Удалить все локально сохранённые отчёты о сбоях?</string>
+    <string name="crash_delete_reports">Очистить историю сбоев</string>
+    <string name="crash_demo">Предпросмотр отчёта о сбое</string>
+    <string name="crash_demo_summary">Создать пример отчёта</string>
+    <string name="crash_export">Экспортировать полный отчёт</string>
+    <string name="crash_intercept_summary">Сохранять исключения Java и Kotlin и открывать отчёт</string>
+    <string name="crash_no_report">Нет отчётов о сбоях</string>
+    <string name="crash_test">Вызвать тестовый сбой</string>
+    <string name="crash_test_confirm">Вызвать реальный сбой и завершить основной процесс?</string>
+    <string name="crash_report">Отчёт о сбое</string>
+    <string name="crash_reports">История сбоев</string>
+    <string name="crash_restart">Открыть OruviaX снова</string>
+    <string name="crash_failed">Не удалось обработать отчёт о сбое</string>
+</resources>

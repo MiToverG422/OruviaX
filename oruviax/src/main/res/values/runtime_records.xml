@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="runtime_system_files">System file updates</string>
+    <string name="runtime_reloading">Reloading</string>
+    <string name="runtime_scope_count">Granted scopes · %1$d</string>
+    <string name="runtime_process_info">Version %1$d · PID %2$d</string>
+    <string name="runtime_selected">Selected tags · %1$d</string>
+    <string name="runtime_cache_hit">Cache hit</string>
+    <string name="runtime_cache_miss">Resolved again</string>
+    <string name="runtime_history">Records</string>
+</resources>

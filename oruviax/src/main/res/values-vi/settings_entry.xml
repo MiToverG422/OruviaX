@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_system_entry">Lối vào</string>
+    <string name="setting_settings_home_entry">Biểu tượng trong Cài đặt</string>
+    <string name="setting_settings_home_entry_summary">Đặt vị trí lối tắt mô-đun trong Cài đặt hệ thống</string>
+    <string name="setting_settings_home_entry_save_failed">Không thể lưu cài đặt. Hãy kiểm tra kết nối khung Xposed và thử lại</string>
+    <string name="setting_settings_home_entry_disabled">Tắt</string>
+    <string name="setting_settings_home_entry_top">Trên cùng</string>
+    <string name="setting_settings_home_entry_middle">Ở giữa</string>
+    <string name="setting_settings_home_entry_bottom">Dưới cùng</string>
+    <string name="setting_settings_home_entry_style">Kiểu biểu tượng</string>
+    <string name="setting_settings_home_entry_style_system">Mặc định</string>
+    <string name="setting_settings_home_entry_style_app">Biểu tượng ứng dụng</string>
+    <string name="setting_hide_module_icon">Ẩn biểu tượng ứng dụng mô-đun</string>
+    <string name="setting_hide_module_icon_failed">Không thể thay đổi trạng thái hiển thị biểu tượng</string>
+</resources>

@@ -1,0 +1,148 @@
+package com.mi.oruviax.launcher.icons
+
+import android.content.SharedPreferences
+import android.util.Log
+import com.mi.oruviax.diagnostics.DiagnosticData
+import com.mi.oruviax.diagnostics.FeatureProbe
+import com.mi.oruviax.launcher.LAUNCHER_GROUP
+import com.mi.oruviax.launcher.tryDeoptimize
+import com.mi.oruviax.launcher.tryLauncherAction
+import io.github.libxposed.api.XposedInterface
+import java.lang.reflect.Executable
+import java.lang.reflect.Field
+import java.lang.reflect.Method
+import java.lang.reflect.Modifier
+import java.util.concurrent.ConcurrentHashMap
+
+internal typealias Call = XposedInterface.Chain
+internal const val HOME = "com.android.launcher3."
+internal const val LAUNCHER = "com.android.launcher.Launcher"
+internal const val FOLDER = HOME + "folder."
+internal const val BUBBLE = HOME + "BubbleTextView"
+internal const val OP_BUBBLE = HOME + "OplusBubbleTextView"
+internal const val ITEM = HOME + "model.data.ItemInfo"
+private const val TAG = "OruviaX-Icons"
+
+private class LiveIcons(private val file: SharedPreferences) : SharedPreferences.OnSharedPreferenceChangeListener {
+    @Volatile var value = IconSettings.read(file.all)
+        private set
+
+    init {
+        tryLauncherAction("observe icon preferences") { file.registerOnSharedPreferenceChangeListener(this) }
+        onSharedPreferenceChanged(file, null)
+    }
+
+    override fun onSharedPreferenceChanged(sharedPreferences: SharedPreferences, key: String?) {
+        if (key == null || key.startsWith("launcher_")) {
+            value = runCatching { IconSettings.read(file.all) }.getOrElse { IconSettings() }
+        }
+    }
+}
+
+internal class IconHost(api: XposedInterface, loader: ClassLoader) : LauncherHost(api, loader) {
+    private val source = LiveIcons(api.getRemotePreferences(LAUNCHER_GROUP))
+    val settings get() = source.value
+    fun active(vararg options: IconOption) = options.any { settings[it] }
+}
+
+internal open class LauncherHost(val api: XposedInterface, val loader: ClassLoader) {
+    private val bound = ConcurrentHashMap.newKeySet<Executable>()
+    private val reported = ConcurrentHashMap.newKeySet<String>()
+
+    fun type(name: String): Class<*>? = runCatching { loader.loadClass(name) }.getOrNull()
+    fun require(name: String) = checkNotNull(type(name)) { name }
+
+    fun bind(action: String, block: () -> Unit) {
+        runCatching(block).onFailure {
+            if (reported.add(action)) {
+                DiagnosticData.failure(action, it)
+                Log.w(TAG, "Native binding unavailable: $action", it)
+            }
+        }
+    }
+
+    fun around(member: Executable, handle: (Call) -> Any?) {
+        if (Modifier.isAbstract(member.modifiers) || !bound.add(member)) return
+        bind(member.toString()) {
+            try {
+                api.hook(member).setExceptionMode(XposedInterface.ExceptionMode.PROTECTIVE)
+                    .intercept { if (DiagnosticData.paused) it.proceed() else handle(it) }
+                DiagnosticData.installed(member)
+            } catch (failure: Throwable) {
+                bound.remove(member)
+                throw failure
+            }
+        }
+    }
+
+    fun installed(vararg members: Executable) = members.all { it in bound }
+
+    fun after(member: Executable, inspect: (Call, Any?) -> Unit) = around(member) { call ->
+        val result = call.proceed()
+        runCatching { inspect(call, result) }.onFailure {
+            if (reported.add(member.name)) {
+                DiagnosticData.failure(member.name, it)
+                Log.w(TAG, "Skipping ${member.name}", it)
+            }
+        }
+        result
+    }
+
+    fun deopt(name: String, vararg names: String) {
+        type(name)?.methodsNamed(*names)?.forEach(api::tryDeoptimize)
+    }
+}
+
+internal fun Class<*>.methodsNamed(vararg names: String): List<Method> =
+    declaredMethods.filter { it.name in names && !it.isBridge && !Modifier.isAbstract(it.modifiers) }
+
+internal fun Class<*>.field(vararg names: String): Field? {
+    var owner: Class<*>? = this
+    while (owner != null && owner != Any::class.java) {
+        for (name in names) {
+            try { return owner.getDeclaredField(name).apply { isAccessible = true } }
+            catch (_: NoSuchFieldException) { }
+        }
+        owner = owner.superclass
+    }
+    return null
+}
+
+internal fun Class<*>.slot(vararg names: String): Field =
+    checkNotNull(field(*names)) { "$name.${names.first()}" }
+
+internal fun Class<*>.method(name: String, vararg types: Class<*>): Method? {
+    var owner: Class<*>? = this
+    while (owner != null && owner != Any::class.java) {
+        try { return owner.getDeclaredMethod(name, *types).apply { isAccessible = true } }
+        catch (_: NoSuchMethodException) { owner = owner.superclass }
+    }
+    // A number of group-view contracts inherit getters from another interface.
+    return runCatching { getMethod(name, *types).apply { isAccessible = true } }.getOrNull()
+}
+
+internal fun installIconOptions(api: XposedInterface, loader: ClassLoader) {
+    val host = runCatching { IconHost(api, loader) }.getOrElse { Log.w(TAG, "Cannot read launcher options", it); return }
+    with(host) {
+        fun feature(label: String, vararg options: IconOption, install: () -> Unit) {
+            val current = settings
+            val keys = options.filter { current[it] }.map { it.key }
+            if (keys.isNotEmpty()) bind(label) { FeatureProbe.record(*keys.toTypedArray(), install = install) }
+        }
+        if (active(IconOption.Size, IconOption.Grid, IconOption.FolderSize)) bind("dimensions") {
+            // Folder grid has separate, version-specific hooks after the common dimensions.
+            val resize = listOf(IconOption.Size, IconOption.FolderSize).filter { settings[it] }.map { it.key }
+            FeatureProbe.record(*resize.toTypedArray()) { installDimensions() }
+        }
+        feature("labels", IconOption.LabelGap) { installLabelSpacing() }
+        feature("shortcut grouping", IconOption.FlatMenu) { installFlatMenu() }
+        feature("widgets", IconOption.Widgets) { installWidgetMenu() }
+        feature("badging", IconOption.Shortcut, IconOption.Work, IconOption.Clone) { installBadges() }
+        feature("updates", IconOption.Updates) { installUpdateDots() }
+        feature("dot paint", IconOption.Color, IconOption.Shadow) { installDotPaint() }
+        feature("folder surfaces", IconOption.Background) { installFolderSurfaces() }
+        feature("folder indicators", IconOption.Indicator) { installFolderIndicators() }
+        feature("folder close", IconOption.ReturnHome) { installFolderReturn() }
+        feature("folder names", IconOption.LongNames) { installFolderNames() }
+    }
+}

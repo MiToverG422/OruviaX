@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ONextBox ee2d691, values-ko/strings.xml. Feature grid labels in launcher order. -->
+<resources>
+    <string name="onextbox_section_system_desktop">시스템 런처</string>
+    <string name="onextbox_section_lsp">시스템 UI</string>
+    <string name="onextbox_tab_settings">설정</string>
+    <string name="onextbox_feature_permission_manager_title">권한 관리</string>
+    <string name="onextbox_phone_manager_title">휴대전화 관리자</string>
+    <string name="onextbox_secure_pay_title">안전 결제</string>
+    <string name="onextbox_game_assistant_title">게임 도우미</string>
+    <string name="onextbox_theme_store_title">테마 스토어</string>
+    <string name="onextbox_camera_page_title">카메라</string>
+    <string name="onextbox_gallery_page_title">사진</string>
+    <string name="onextbox_multiapp_page_title">앱 복제</string>
+    <string name="onextbox_oshare_title">Share</string>
+    <string name="onextbox_ota_page_title">소프트웨어 업데이트</string>
+    <string name="onextbox_feature_file_manager_title">파일 관리자</string>
+    <string name="onextbox_battery_page_title">배터리</string>
+    <string name="onextbox_traffic_page_title">데이터 관리</string>
+    <string name="onextbox_keyboard_page_title">Xiaobu 키보드</string>
+    <string name="onextbox_browser_page_title">브라우저</string>
+    <string name="onextbox_weather_page_title">날씨</string>
+    <string name="onextbox_photopicker_page_title">사진 및 동영상</string>
+    <string name="onextbox_engineer_page_title">엔지니어 모드</string>
+    <string name="onextbox_pictorial_page_title">잠금 화면 매거진</string>
+    <string name="onextbox_feature_wallpapers_title">배경화면 및 개인화</string>
+    <string name="onextbox_feature_mobile_network_title">모바일 네트워크</string>
+    <string name="onextbox_feature_aod_enhance_title">AOD</string>
+    <string name="onextbox_feature_screenshot_title">스크린샷</string>
+    <string name="onextbox_feature_screen_recording_title">화면 녹화</string>
+    <string name="onextbox_feature_assistant_title">스마트 어시스턴트</string>
+    <string name="onextbox_feature_translation_title">번역</string>
+    <string name="onextbox_sidebar_page_title">스마트 사이드바</string>
+    <string name="onextbox_installer_cleanup_title">앱 설치 프로그램</string>
+    <string name="onextbox_package_installer_title">패키지 설치 프로그램</string>
+    <string name="onextbox_feature_android_system_title">안드로이드 시스템</string>
+    <string name="onextbox_feature_app_market_title">앱 마켓</string>
+    <string name="onextbox_feature_wallet_title">지갑 및 카드</string>
+    <string name="onextbox_feature_quick_app_services_title">퀵 앱 서비스</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="agreement_accept">내용을 읽고 동의합니다</string>
+    <string name="agreement_updated">%1$s 업데이트</string>
+    <string name="agreement_lead">OruviaX는 기기 정보를 확인하고 화면을 맞춤 설정할 수 있는 광고 없는 무료 도구입니다\n관리 권한이 있는 기기에서만 사용하세요</string>
+    <string name="agreement_access_title">활성화 및 권한</string>
+    <string name="agreement_access">처음 활성화할 때는 루트 권한을 확인하고 호환되는 Xposed 프레임워크(API 102 이상)에 연결해야 합니다\n선택한 적용 범위에 따라 런처, 시스템 앱, 시스템 UI 및 Android 프레임워크에서 모듈이 작동합니다\n기능은 기본적으로 꺼져 있으며 설정은 프레임워크가 기기에 저장합니다\n활성화 후에는 앱을 시작하거나 포그라운드로 돌아올 때 상태를 다시 확인합니다</string>
+    <string name="agreement_risk">루트 권한을 사용하면 시스템과 데이터에 영향을 줄 수 있습니다. 권한을 부여하기 전에 중요한 데이터를 백업하세요\n각 관리 앱에서 언제든지 권한을 취소하거나 모듈을 비활성화할 수 있습니다</string>
+    <string name="agreement_local_title">기기에 저장된 데이터</string>
+    <string name="agreement_local">기기 세부 정보와 각 기능의 아이콘을 표시하기 위해 기기에 있는 하드웨어, 시스템 및 앱 아이콘 정보를 읽습니다\n배터리 세부 정보에는 배터리와 배터리 IC의 일련번호가 표시될 수 있습니다. 스크린샷을 공유하기 전에 해당 번호를 가려 주세요\n복사를 확인한 경우에만 선택한 내용이 시스템 클립보드에 복사됩니다</string>
+    <string name="agreement_storage">화면 스타일, 레이아웃, 활성화 진행 상황과 검색 이력은 기기에 저장됩니다\n검색 화면에서 이력을 삭제할 수 있습니다\n기기에 저장된 설정을 초기화하려면 시스템 설정에서 앱 데이터를 삭제하세요</string>
+    <string name="agreement_network_title">네트워크 연결 및 업데이트</string>
+    <string name="agreement_network">업데이트를 확인하거나 다운로드할 때, 기여자 프로필 사진이나 후원자 목록을 불러올 때 GitHub에 연결합니다. 서비스 제공업체는 IP 주소 등 요청 정보를 받을 수 있습니다\n시작 시 업데이트 확인은 기본적으로 꺼져 있으며 설치하려면 시스템 화면에서 확인해야 합니다\n외부 링크를 열면 해당 서비스의 개인정보 처리방침이 적용됩니다</string>
+    <string name="agreement_rights_title">라이선스 및 저작자 표시</string>
+    <string name="agreement_rights">OruviaX가 자체 개발한 코드에는 GNU AGPL v3가 적용됩니다. 디자인과 구현의 일부는 ONextBox에서 가져왔습니다\n제3자 코드와 자료에는 각각의 저작자 표시와 라이선스가 유지됩니다\n저작자, 출처 및 라이선스에 관한 자세한 내용은 ‘앱 정보’의 ‘계약 및 참조’에서 확인하세요</string>
+    <string name="agreement_source">프로젝트 홈페이지</string>
+    <string name="agreement_license">라이선스 전문</string>
+    <string name="agreement_group_module">모듈 및 프레임워크</string>
+    <string name="agreement_group_indirect">간접 종속 항목</string>
+</resources>

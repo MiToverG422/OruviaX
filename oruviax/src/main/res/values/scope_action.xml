@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_restart_all_scope_title">Restart all scopes</string>
+    <string name="feature_restart_all_scope_confirm_title">Restart all scopes?</string>
+    <string name="launcher_restart_title">Restart scoped apps?</string>
+    <string name="launcher_restart_summary">The following app will stop and reload the module settings when it next starts.\n\n%1$s</string>
+    <string name="restart_scope_entry">%1$s (%2$s)</string>
+    <string name="launcher_restart_accept">Restart</string>
+    <string name="launcher_restart_requested">Restart requested</string>
+    <string name="launcher_restart_failed">Restart failed. Check root access and module scope.</string>
+    <string name="desk_reoptimize_scope">Re-optimize</string>
+    <string name="feature_reoptimize_all_scope_title">Re-optimize all scopes</string>
+    <string name="feature_reoptimize_all_scope_confirm_title">Re-optimize all scopes?</string>
+    <string name="scope_reoptimize_title">Re-optimize scoped apps?</string>
+    <string name="scope_reoptimize_summary">Local compilation profiles will be cleared and the following apps will be re-optimized.\n\n%1$s</string>
+    <string name="scope_reoptimize_running">Re-optimizing…</string>
+    <string name="scope_reoptimize_done">Re-optimization complete</string>
+    <string name="scope_reoptimize_partial">Re-optimized %1$d, failed %2$d</string>
+    <string name="scope_reoptimize_failed">Re-optimization failed. Check root access and module scope.</string>
+</resources>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="theme_store_vip_title">Mở khóa một số tính năng VIP</string>
+    <string name="theme_store_vip_summary">Mở khóa một số tính năng VIP phía ứng dụng</string>
+    <string name="phone_manager_skip_countdown_title">Xóa mọi bộ đếm ngược trong hộp thoại</string>
+    <string name="phone_manager_skip_countdown_summary">Bỏ qua đếm ngược khi thêm vào danh sách cho phép</string>
+    <string name="phone_manager_risk_cloud_title">Ẩn cảnh báo ứng dụng rủi ro trên Fluid Cloud</string>
+    <string name="phone_manager_risk_cloud_summary">Dùng thông báo rủi ro thông thường thay cho Fluid Cloud</string>
+    <string name="secure_pay_hide_risk_cloud_title">Ẩn Live Alerts về rủi ro thanh toán</string>
+    <string name="secure_pay_hide_risk_cloud_summary">Ẩn Live Alerts về rủi ro thanh toán</string>
+    <string name="theme_store_ads_title">Loại bỏ quảng cáo</string>
+    <string name="theme_store_ads_summary">Chặn quảng cáo khởi động, biểu ngữ nổi, cửa sổ quảng cáo và các thẻ quảng cáo đã nhận diện</string>
+    <string name="theme_store_night_title">Chủ đề ở chế độ tối</string>
+    <string name="theme_store_night_summary">Các ứng dụng trong phạm vi mô-đun sẽ dùng biểu tượng và tài nguyên của chủ đề đã chọn. Hãy mở lại ứng dụng sau khi thay đổi.</string>
+    <string name="oshare_unlimited_title">Bỏ giới hạn 10 phút</string>
+    <string name="oshare_unlimited_summary">Đặt phạm vi hiển thị thành mọi người</string>
+    <string name="photopicker_group">Chọn ảnh</string>
+    <string name="photopicker_native">Sử dụng trình chọn ảnh gốc</string>
+    <string name="photopicker_native_summary">Sử dụng trình chọn ảnh và video gốc của Android</string>
+    <string name="capture_group_screenshot_options">Tùy chọn ảnh chụp màn hình</string>
+    <string name="hide_screenshot_floating_title">Ẩn cửa sổ nổi trong ảnh chụp màn hình</string>
+    <string name="hide_screenshot_floating_summary">Loại cửa sổ nổi, hình trong hình và lớp phủ ứng dụng được hỗ trợ khỏi ảnh chụp hệ thống</string>
+    <string name="keyguard_aod_screenshot_title">Chụp màn hình AOD</string>
+    <string name="keyguard_aod_screenshot_summary">Nhấn nguồn và giảm âm lượng trên màn hình luôn bật để chụp, cần khởi động lại hệ thống</string>
+    <string name="keyguard_screen_off_recording_title">Quay màn hình khóa</string>
+    <string name="keyguard_screen_off_recording_summary">Tiếp tục ghi màn hình đã bắt đầu khi tắt màn hình</string>
+    <string name="sidebar_allow_apps_title">Bỏ giới hạn thêm ứng dụng</string>
+    <string name="sidebar_allow_apps_summary">Hiển thị ứng dụng bị hệ thống lọc trong danh sách thêm vào thanh bên</string>
+    <string name="sidebar_allow_in_apps_title">Bỏ giới hạn hiển thị trong ứng dụng</string>
+    <string name="sidebar_allow_in_apps_summary">Cho phép mở thanh bên trong các ứng dụng và màn hình bị hạn chế</string>
+    <string name="feature_group_aod_brightness">Độ sáng AOD</string>
+    <string name="feature_aod_enhance_toggle_title">Tùy chỉnh độ sáng AOD</string>
+    <string name="feature_aod_dark_brightness_label">Độ sáng AOD trước khi tắt màn hình (môi trường tối)</string>
+    <string name="feature_aod_bright_brightness_label">Độ sáng AOD trước khi tắt màn hình (môi trường sáng)</string>
+    <string name="feature_aod_multiplier_label">Hệ số độ sáng tự động khi AOD đang hoạt động</string>
+    <string name="feature_group_aod_features">Tính năng AOD</string>
+    <string name="feature_aod_all_day_unlock_title">Mở khóa AOD toàn cảnh cả ngày</string>
+    <string name="feature_aod_single_click_block_title">Block AOD đánh thức một lần</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_system_entry">起動方法</string>
+    <string name="setting_settings_home_entry">設定アイコン</string>
+    <string name="setting_settings_home_entry_summary">システム設定内のモジュール入口の位置を設定します</string>
+    <string name="setting_settings_home_entry_save_failed">設定を保存できません。Xposed フレームワークの接続を確認して再試行してください</string>
+    <string name="setting_settings_home_entry_disabled">無効</string>
+    <string name="setting_settings_home_entry_top">上部</string>
+    <string name="setting_settings_home_entry_middle">中央</string>
+    <string name="setting_settings_home_entry_bottom">下部</string>
+    <string name="setting_settings_home_entry_style">アイコンスタイル</string>
+    <string name="setting_settings_home_entry_style_system">デフォルト</string>
+    <string name="setting_settings_home_entry_style_app">アプリアイコン</string>
+    <string name="setting_hide_module_icon">モジュールのアプリアイコンを非表示</string>
+    <string name="setting_hide_module_icon_failed">アイコンの表示状態を変更できません</string>
+</resources>

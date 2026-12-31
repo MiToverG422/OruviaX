@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desk_folder">Папка</string>
+    <string name="desk_rename">Переименовать</string>
+    <string name="desk_done">Готово</string>
+    <string name="desk_multi">Выбрать</string>
+    <string name="desk_all">Выбрать всё</string>
+    <string name="desk_none">Снять выбор</string>
+    <string name="desk_group">В папку</string>
+    <string name="desk_larger">Увеличить</string>
+    <string name="desk_smaller">Уменьшить</string>
+    <string name="desk_folder_larger">Увеличить папку</string>
+    <string name="desk_folder_smaller">Уменьшить папку</string>
+    <string name="desk_folder_open">Открыть папку</string>
+    <string name="desk_four">Кнопка папки в виде сетки 2 × 2</string>
+    <string name="desk_nine">Кнопка папки в виде сетки 3 × 3</string>
+    <string name="desk_featured">Кнопка папки с вложенной сеткой</string>
+    <string name="desk_dissolve">Разгруппировать</string>
+    <string name="desk_customise">Значки и макет</string>
+    <string name="desk_reset_layout">Сбросить макет рабочего стола</string>
+    <string name="desk_reset_layout_detail">Восстановить исходный макет страницы «Функции»? Все папки будут разгруппированы, а значки снова займут по одной ячейке и вернутся в исходный порядок</string>
+    <string name="desk_reset_confirm">Сбросить</string>
+    <string name="desk_width">Ширина холста</string>
+    <string name="desk_columns">%1$d столб.</string>
+    <string name="desk_icon_size">Размер значков</string>
+    <string name="desk_radius">Радиус скругления</string>
+    <string name="desk_label_size">Размер подписей</string>
+    <string name="desk_hide_labels">Скрыть подписи</string>
+    <string name="desk_open">Открыть</string>
+    <string name="desk_open_app">Открыть приложение</string>
+    <string name="desk_restart_scope">Перезапустить выбранные приложения</string>
+    <string name="desk_app_info">О приложении</string>
+    <string name="desk_dissolve_detail">После разгруппировки значки переместятся на вкладку «Функции»</string>
+    <string name="desk_folder_style">Стиль папки</string>
+    <string name="desk_resize">Изменить размер</string>
+    <string name="desk_rect">Скруглённый квадрат</string>
+    <string name="desk_superellipse">Суперэллипс</string>
+    <string name="desk_circle">Круг</string>
+    <string name="desk_effects">Визуальные эффекты</string>
+    <string name="desk_folder_blur">Размытие папки</string>
+    <string name="desk_folder_light">Подсветка папки</string>
+    <string name="desk_icon_glow">Свечение значков</string>
+    <string-array name="desk_demo_labels">
+        <item>Камера</item>
+        <item>Погода</item>
+        <item>Часы</item>
+        <item>Сервис</item>
+        <item>Фото</item>
+        <item>Заметки</item>
+        <item>Сообщения</item>
+        <item>Почта</item>
+        <item>Календарь</item>
+        <item>Музыка</item>
+    </string-array>
+</resources>

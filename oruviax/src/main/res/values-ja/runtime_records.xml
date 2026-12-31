@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="runtime_system_files">システムファイルの更新</string>
+    <string name="runtime_reloading">再読み込み中</string>
+    <string name="runtime_scope_count">許可済みのスコープ %1$d 件</string>
+    <string name="runtime_process_info">バージョン %1$d · PID %2$d</string>
+    <string name="runtime_selected">選択したタグ %1$d 件</string>
+    <string name="runtime_cache_hit">キャッシュを使用</string>
+    <string name="runtime_cache_miss">再解析済み</string>
+    <string name="runtime_history">履歴</string>
+</resources>

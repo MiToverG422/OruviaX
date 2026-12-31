@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ONextBox ee2d691, values-vi/strings.xml. Feature grid labels in launcher order. -->
+<resources>
+    <string name="onextbox_section_system_desktop">Trình khởi chạy hệ thống</string>
+    <string name="onextbox_section_lsp">Giao diện hệ thống</string>
+    <string name="onextbox_tab_settings">Cài đặt</string>
+    <string name="onextbox_feature_permission_manager_title">Quản lý quyền</string>
+    <string name="onextbox_phone_manager_title">Trình quản lý điện thoại</string>
+    <string name="onextbox_secure_pay_title">Thanh toán an toàn</string>
+    <string name="onextbox_game_assistant_title">Trợ lý trò chơi</string>
+    <string name="onextbox_theme_store_title">Cửa hàng chủ đề</string>
+    <string name="onextbox_camera_page_title">Máy ảnh</string>
+    <string name="onextbox_gallery_page_title">Ảnh</string>
+    <string name="onextbox_multiapp_page_title">Nhân bản ứng dụng</string>
+    <string name="onextbox_oshare_title">Share</string>
+    <string name="onextbox_ota_page_title">Cập nhật phần mềm</string>
+    <string name="onextbox_feature_file_manager_title">Trình quản lý tệp</string>
+    <string name="onextbox_battery_page_title">Pin</string>
+    <string name="onextbox_traffic_page_title">Quản lý dữ liệu</string>
+    <string name="onextbox_keyboard_page_title">Bàn phím Xiaobu</string>
+    <string name="onextbox_browser_page_title">Trình duyệt</string>
+    <string name="onextbox_weather_page_title">Thời tiết</string>
+    <string name="onextbox_photopicker_page_title">Ảnh và video</string>
+    <string name="onextbox_engineer_page_title">Chế độ kỹ sư</string>
+    <string name="onextbox_pictorial_page_title">Tạp chí màn hình khóa</string>
+    <string name="onextbox_feature_wallpapers_title">Hình nền và cá nhân hóa</string>
+    <string name="onextbox_feature_mobile_network_title">Mạng di động</string>
+    <string name="onextbox_feature_aod_enhance_title">AOD</string>
+    <string name="onextbox_feature_screenshot_title">Ảnh chụp màn hình</string>
+    <string name="onextbox_feature_screen_recording_title">Quay màn hình</string>
+    <string name="onextbox_feature_assistant_title">Trợ lý thông minh</string>
+    <string name="onextbox_feature_translation_title">Dịch</string>
+    <string name="onextbox_sidebar_page_title">Thanh bên thông minh</string>
+    <string name="onextbox_installer_cleanup_title">Trình cài đặt ứng dụng</string>
+    <string name="onextbox_package_installer_title">Trình cài đặt gói</string>
+    <string name="onextbox_feature_android_system_title">Hệ thống Android</string>
+    <string name="onextbox_feature_app_market_title">Chợ ứng dụng</string>
+    <string name="onextbox_feature_wallet_title">Ví và thẻ</string>
+    <string name="onextbox_feature_quick_app_services_title">Dịch vụ ứng dụng nhanh</string>
+</resources>

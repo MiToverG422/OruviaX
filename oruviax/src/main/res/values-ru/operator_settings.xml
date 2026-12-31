@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="network_identity_group">Страна и оператор</string>
+    <string name="network_identity_title">Подмена страны и оператора (экспериментально)</string>
+    <string name="network_identity_summary">Отдельная настройка страны, имени оператора и MCC/MNC для SIM 1 и SIM 2</string>
+    <string name="network_identity_preserve_call_region">Определять регион номера по реальным данным</string>
+    <string name="network_identity_preserve_call_region_summary">Для определения региона номера используются реальные данные SIM-карты и текущей сети</string>
+    <string name="network_identity_region">Страна / регион</string>
+    <string name="network_identity_list">Список операторов</string>
+    <string name="network_identity_popular">Основные операторы</string>
+    <string name="network_identity_all">Все включённые коды</string>
+    <string name="network_identity_operator">Оператор</string>
+    <string name="network_identity_original">Использовать исходные данные</string>
+    <string name="network_identity_notice">Перезапустите нужное приложение для обновления кэша</string>
+</resources>

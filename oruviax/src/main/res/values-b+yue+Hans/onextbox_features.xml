@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ONextBox ee2d691, values-b+yue+Hant/strings.xml. Feature grid labels in launcher order. -->
+<resources>
+    <string name="onextbox_section_system_desktop">系統桌面</string>
+    <string name="onextbox_section_lsp">系統介面</string>
+    <string name="onextbox_tab_settings">設定</string>
+    <string name="onextbox_feature_permission_manager_title">權限管理</string>
+    <string name="onextbox_phone_manager_title">手機管家</string>
+    <string name="onextbox_secure_pay_title">安全支付</string>
+    <string name="onextbox_game_assistant_title">遊戲助手</string>
+    <string name="onextbox_theme_store_title">主題商店</string>
+    <string name="onextbox_camera_page_title">相機</string>
+    <string name="onextbox_gallery_page_title">相簿</string>
+    <string name="onextbox_multiapp_page_title">應用程式分身</string>
+    <string name="onextbox_oshare_title">互傳</string>
+    <string name="onextbox_ota_page_title">軟件更新</string>
+    <string name="onextbox_feature_file_manager_title">檔案管理器</string>
+    <string name="onextbox_battery_page_title">電池</string>
+    <string name="onextbox_traffic_page_title">流量管理</string>
+    <string name="onextbox_keyboard_page_title">小布輸入法</string>
+    <string name="onextbox_browser_page_title">瀏覽器</string>
+    <string name="onextbox_weather_page_title">天氣</string>
+    <string name="onextbox_photopicker_page_title">相片同影片</string>
+    <string name="onextbox_engineer_page_title">工程模式</string>
+    <string name="onextbox_pictorial_page_title">樂劃鎖屏</string>
+    <string name="onextbox_feature_wallpapers_title">桌布同個人化</string>
+    <string name="onextbox_feature_mobile_network_title">流動網絡</string>
+    <string name="onextbox_feature_aod_enhance_title">息屏顯示</string>
+    <string name="onextbox_feature_screenshot_title">截圖</string>
+    <string name="onextbox_feature_screen_recording_title">錄屏</string>
+    <string name="onextbox_feature_assistant_title">智能助理</string>
+    <string name="onextbox_feature_translation_title">翻譯</string>
+    <string name="onextbox_sidebar_page_title">智能側邊欄</string>
+    <string name="onextbox_installer_cleanup_title">應用程式安裝程式</string>
+    <string name="onextbox_package_installer_title">套件安裝程式</string>
+    <string name="onextbox_feature_android_system_title">Android 系統</string>
+    <string name="onextbox_feature_app_market_title">應用程式商店</string>
+    <string name="onextbox_feature_wallet_title">銀包同卡片</string>
+    <string name="onextbox_feature_quick_app_services_title">快應用服務</string>
+</resources>

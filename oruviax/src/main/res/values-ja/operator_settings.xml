@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="network_identity_group">国・通信事業者</string>
+    <string name="network_identity_title">国・通信事業者を偽装（試験的）</string>
+    <string name="network_identity_summary">SIM 1 と SIM 2 の国コード・事業者名・MCC/MNC を個別に設定</string>
+    <string name="network_identity_preserve_call_region">実際の地域で電話番号を識別</string>
+    <string name="network_identity_preserve_call_region_summary">SIM と現在のネットワークの地域に基づいて番号を識別します</string>
+    <string name="network_identity_region">国・地域</string>
+    <string name="network_identity_list">事業者一覧</string>
+    <string name="network_identity_popular">主な事業者</string>
+    <string name="network_identity_all">収録済みコードすべて</string>
+    <string name="network_identity_operator">通信事業者</string>
+    <string name="network_identity_original">元の情報を使用</string>
+    <string name="network_identity_notice">対象アプリを開き直してキャッシュを更新してください</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dev_permissions">App permissions</string>
+    <string name="dev_permission_settings">App settings</string>
+    <string name="dev_notifications">Notification settings</string>
+    <string name="dev_permission_count">%1$d of %2$d granted</string>
+    <string name="dev_granted">Granted</string>
+    <string name="dev_denied">Denied</string>
+    <string name="dev_permission_error">Could not access permissions</string>
+    <string name="dev_bundle">Diagnostic bundle</string>
+    <string name="dev_bundle_notice">Includes device and framework data, settings, logs and crash reports. Review before sharing</string>
+    <string name="dev_export_zip">Export ZIP</string>
+    <string name="dev_bundle_busy">Exporting…</string>
+    <string name="dev_bundle_done">Bundle exported</string>
+    <string name="dev_bundle_error">Export failed</string>
+</resources>

@@ -1,0 +1,490 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Navigation -->
+    <string name="tab_features">機能</string>
+    <string name="tab_home">ホーム</string>
+    <string name="tab_about">このアプリについて</string>
+    <string name="app_settings">アプリの設定</string>
+    <string name="app_settings_general">一般</string>
+    <string name="setting_app_language">アプリ言語</string>
+    <string name="language_system">システム設定に従う</string>
+    <!-- Home -->
+    <string name="home_view_update">アップデートを表示</string>
+    <string name="home_card_show_hybrid">ハイブリッドカードに切り替える</string>
+    <string name="home_card_show_classic">クラシックカードに切り替える</string>
+    <string name="home_support_notice_title">対応システム変更のお知らせ</string>
+    <string name="home_support_notice_summary">現在は ColorOS 17 への対応を優先しています。</string>
+    <string name="home_support_notice_dismiss">閉じて今後表示しない</string>
+    <string name="home_info_root">ルートステータス</string>
+    <string name="home_status_lsp">LSPosed ステータス</string>
+    <string name="home_status_root_missing">ルートアクセスが許可されていません</string>
+    <string name="home_status_root_granted">ルートアクセスが許可されています</string>
+    <string name="lsp_status_checking">確認中…</string>
+    <string name="lsp_status_module_disabled">モジュールが LSPosed で有効になっていません</string>
+    <string name="lsp_status_ready">準備完了</string>
+    <string name="lsp_status_unknown">有効化状態を確認できません</string>
+    <string name="home_info_region">国/地域</string>
+    <string name="home_info_android_api">Android / API</string>
+    <string name="home_dash_android_api_format">アンドロイド %1$s / API %2$d</string>
+    <string name="home_android_easter_egg">Android %1$d イースターエッグ</string>
+    <string name="info_device_model">デバイスモデル</string>
+    <string name="home_info_system_version">システムバージョン</string>
+    <string name="home_info_system_architecture">システムアーキテクチャ</string>
+    <string name="home_info_system_fingerprint">システム フィンガープリント</string>
+    <string name="home_info_kernel_version">カーネルのバージョン</string>
+    <string name="home_info_unknown">不明</string>
+    <string name="home_copy_title">%1$sをコピーしますか？</string>
+    <string name="home_copy_action">コピー</string>
+    <string name="home_copy_failed">コピーできませんでした。もう一度お試しください</string>
+    <string name="feature_updates_device">端末の詳細情報</string>
+    <string name="device_details_summary">バッテリー、メモリ、ストレージ、画面</string>
+    <string name="home_region_europe">ヨーロッパ</string>
+    <string name="home_region_latam">ラテンアメリカ</string>
+    <string name="home_region_mea">中東・アフリカ</string>
+    <string name="home_region_global">グローバル</string>
+    <!-- Device -->
+    <string name="feature_esim_diag_yes">はい</string>
+    <string name="battery_health_status_label">健康状態</string>
+    <string name="battery_health_good">良好</string>
+    <string name="battery_health_overheat">過熱</string>
+    <string name="battery_health_dead">劣化</string>
+    <string name="battery_health_over_voltage">過電圧</string>
+    <string name="battery_health_failure">異常</string>
+    <string name="battery_health_cold">低温</string>
+    <string name="diagnostics_loading">読込中…</string>
+    <string name="device_missing_permission">未提供、または現在の権限では読み取れません</string>
+    <string name="device_unknown_hardware">不明（データ未提供またはアクセス権限なし）</string>
+    <string name="common_yes">はい</string>
+    <string name="common_no">いいえ</string>
+    <string name="device_raw_date">%1$s（生の値、日付形式未確認）</string>
+    <string name="device_raw_code">%1$s（ドライバーの生コード）</string>
+    <string name="device_source_ac">AC 充電器</string>
+    <string name="device_source_wireless">ワイヤレス</string>
+    <string name="device_source_dock">ドック</string>
+    <string name="device_source_none">未接続</string>
+    <string name="device_battery_serial">バッテリーのシリアル番号</string>
+    <string name="device_battery_ic_serial">バッテリー IC シリアル番号（ドライバー）</string>
+    <string name="device_battery_manufacture_date">バッテリー製造日</string>
+    <string name="device_battery_first_use">初回使用日</string>
+    <string name="device_cell_manufacturer">セルの製造元</string>
+    <string name="device_battery_system_model">システムが報告するバッテリー型番</string>
+    <string name="device_battery_type">バッテリー種類（ドライバー識別子）</string>
+    <string name="device_battery_chemistry">バッテリーの化学組成</string>
+    <string name="device_battery_chem_id">セル化学組成 ID</string>
+    <string name="device_gauge_model">残量計の型番</string>
+    <string name="device_gauge_vendor">残量計の製造元識別子</string>
+    <string name="device_gauge_type">残量計の種類コード</string>
+    <string name="device_battery_auth">バッテリー認証（ドライバー報告）</string>
+    <string name="device_auth_pass">合格</string>
+    <string name="device_auth_fail">不合格</string>
+    <string name="device_battery_part_status">バッテリー部品の状態（システム）</string>
+    <string name="device_part_original">出荷時の部品</string>
+    <string name="device_part_replaced">交換済みの部品</string>
+    <string name="device_battery_soh">健全度 SOH（システム／ドライバー）</string>
+    <string name="device_battery_ui_soh">表示用の健全度（ドライバー）</string>
+    <string name="device_battery_cycles">完全充電サイクル数</string>
+    <string name="device_battery_ui_cycles">表示用サイクル数（ドライバーフィールド）</string>
+    <string name="device_battery_fcc">現在の満充電容量 FCC</string>
+    <string name="device_battery_design">設計容量（ドライバー報告）</string>
+    <string name="device_battery_rated">定格容量（システム設定）</string>
+    <string name="device_battery_typical">標準容量（システム設定）</string>
+    <string name="device_battery_ratio">容量比の推定（FCC ÷ 設計容量）</string>
+    <string name="device_battery_system_fcc">システムの満充電容量</string>
+    <string name="device_battery_system_design">システムの設計容量</string>
+    <string name="device_battery_qmax">化学容量 Qmax（ドライバー報告）</string>
+    <string name="device_battery_rm">残容量（ドライバー RM）</string>
+    <string name="device_battery_charge_counter">残電荷量（システムカウンター）</string>
+    <string name="device_battery_used_flag">使用済みフラグ（ドライバー生値）</string>
+    <string name="device_battery_present">バッテリーの有無</string>
+    <string name="device_battery_level">現在の電池残量</string>
+    <string name="device_battery_status">充電状態</string>
+    <string name="device_status_charging">充電中</string>
+    <string name="device_status_discharging">放電中</string>
+    <string name="device_status_not_charging">充電していません</string>
+    <string name="device_status_full">満充電</string>
+    <string name="device_battery_power_source">電源</string>
+    <string name="device_battery_temperature">バッテリー温度</string>
+    <string name="device_battery_voltage">バッテリー電圧</string>
+    <string name="device_battery_ocv">開回路電圧（ドライバー推定）</string>
+    <string name="device_battery_current">瞬時電流</string>
+    <string name="device_battery_average_current">平均電流（システム報告）</string>
+    <string name="device_battery_power">バッテリー瞬時電力（電圧 × 電流の推定）</string>
+    <string name="device_battery_energy">残エネルギー（システムカウンター）</string>
+    <string name="device_battery_min_voltage">設計最低電圧</string>
+    <string name="device_battery_undervoltage">低電圧しきい値（ドライバー報告）</string>
+    <string name="device_battery_gauge_voltage">残量計の電圧</string>
+    <string name="device_usb_online">USB 給電の接続状態</string>
+    <string name="device_usb_type">USB 給電の種類</string>
+    <string name="device_usb_voltage">USB 入力電圧</string>
+    <string name="device_usb_current">USB 入力電流</string>
+    <string name="device_usb_power">USB 入力電力（電圧 × 電流の推定）</string>
+    <string name="device_input_current_max">入力電流の上限</string>
+    <string name="device_input_voltage_max">入力電圧の上限</string>
+    <string name="device_input_power_max">入力電力の上限（電圧 × 電流）</string>
+    <string name="device_usb_current_limit">入力電流制限（USB ドライバー）</string>
+    <string name="device_fast_charging">急速充電状態（ドライバー）</string>
+    <string name="device_vooc_active">VOOC 充電中</string>
+    <string name="device_pps_active">PPS 充電中</string>
+    <string name="device_adapter_power">充電器の電力（ドライバー報告）</string>
+    <string name="device_charging_capability">端末の充電電力能力（ドライバー報告）</string>
+    <string name="device_charging_technology">充電技術コード</string>
+    <string name="device_charging_protocol">充電プロトコルコード</string>
+    <string name="device_wireless_online">ワイヤレス給電の接続状態</string>
+    <string name="device_time_to_full">満充電までの時間（システム推定）</string>
+    <string name="device_minutes_estimate">約 %1$d 分</string>
+    <string name="device_battery">バッテリー</string>
+    <string name="device_battery_summary">電池残量、健康状態、充電、製造情報</string>
+    <string name="device_memory">メモリとストレージ</string>
+    <string name="device_memory_summary">メモリ、ストレージの仕様と空き容量</string>
+    <string name="device_screen">画面</string>
+    <string name="device_screen_summary">パネル、解像度、リフレッシュレート、色彩</string>
+    <string name="device_refresh">端末情報を更新</string>
+    <string name="device_updated">更新 %1$s</string>
+    <string name="device_battery_updated">更新 %1$s · このページでは電池データを 30 秒ごとに更新</string>
+    <string name="device_ram_section">メモリ（RAM）</string>
+    <string name="device_storage_section">ストレージ</string>
+    <string name="device_driver_type">種類（ドライバー報告）</string>
+    <string name="device_manufacturer">製造元</string>
+    <string name="device_ram_chip">メモリチップ情報（ドライバー報告）</string>
+    <string name="device_ram_total">システムが認識する総容量</string>
+    <string name="device_ram_usage">使用可能／使用済み</string>
+    <string name="device_type">種類</string>
+    <string name="device_vendor_id">製造元 ID：%1$s</string>
+    <string name="device_model">型番</string>
+    <string name="device_ufs_version">UFS 規格バージョン</string>
+    <string name="device_firmware">ファームウェアのバージョン</string>
+    <string name="device_storage_capacity">メインストレージの論理ユニット容量</string>
+    <string name="device_data_partition">データ領域の総容量／空き容量</string>
+    <string name="device_panel_vendor">画面の製造元</string>
+    <string name="device_touch_vendor_value">%1$s（タッチモジュール報告）</string>
+    <string name="device_panel_vendor_raw">パネル製造元の生識別子</string>
+    <string name="device_panel_model">パネルの型番／リビジョン</string>
+    <string name="device_panel_name">パネル名（ドライバー報告）</string>
+    <string name="device_panel_material">パネルシリーズ／発光材料</string>
+    <string name="device_driver_name_value">%1$s（ドライバー名）</string>
+    <string name="device_panel_material_unknown">非公開のため内部部品番号からは確認できません</string>
+    <string name="device_display_mode">現在の表示モード</string>
+    <string name="device_display_supported_modes">対応する解像度とリフレッシュレート</string>
+    <string name="device_display_render_rates">システム対応の描画リフレッシュレート</string>
+    <string name="device_display_density">表示密度</string>
+    <string name="device_physical_dpi">物理 DPI（システム報告）</string>
+    <string name="device_dpi_axes">横 %1$.1f／縦 %2$.1f</string>
+    <string name="device_wide_color">広色域</string>
+    <string name="device_support_not_reported">システムから対応の報告なし</string>
+    <string name="device_color_modes">対応する色モード</string>
+    <string name="device_panel_depth">色域カバー率／パネルのビット深度</string>
+    <string name="device_precision_unavailable">システム非公開のため正確に読み取れません</string>
+    <string name="device_hdr_formats">HDR 形式（現在のモード）</string>
+    <string name="device_type_value">種類 %1$d</string>
+    <string name="device_hdr_luminance">HDR 輝度（システム報告）</string>
+    <string name="device_hdr_luminance_values">ピーク %1$s\n最大平均 %2$s\n最低 %3$s</string>
+    <string name="device_display_capability">画面の機能</string>
+    <string name="device_native_color_mode">ネイティブモード</string>
+    <string name="device_color_mode_value">モード %1$d</string>
+    <string name="device_vendor_boe">BOE</string>
+    <string name="device_vendor_tianma">Tianma</string>
+    <string name="device_vendor_samsung">Samsung</string>
+    <string name="device_vendor_csot">CSOT</string>
+    <string name="device_vendor_visionox">Visionox</string>
+    <string name="device_vendor_sharp">Sharp</string>
+    <string name="device_vendor_auo">AUO</string>
+    <plurals name="device_cycles_count">
+        <item quantity="other">%1$d 回</item>
+    </plurals>
+    <!-- Features -->
+    <string name="feature_search_hint">機能を検索</string>
+    <string name="feature_search_empty">一致する機能がありません</string>
+    <string name="feature_clear">検索をクリア</string>
+    <string name="feature_history">検索履歴</string>
+    <string name="feature_history_clear">検索履歴を消去</string>
+    <string name="feature_history_remove">検索履歴から「%1$s」を削除</string>
+    <string name="feature_history_expand">検索履歴を展開</string>
+    <string name="feature_history_collapse">検索履歴を折りたたむ</string>
+    <string name="main_feature_results">検索結果（%1$d）</string>
+    <string name="feature_smart_search">スマート検索（%1$d）</string>
+    <!-- Appearance -->
+    <string name="display_theme">ディスプレイとテーマ</string>
+    <string name="holidays_and_seasons">祝日と季節</string>
+    <string name="season_effects_enabled">祝日と季節の演出を有効にする</string>
+    <string name="season_holidays">祝日</string>
+    <string name="season_new_year">元日</string>
+    <string name="season_new_year_dates">12月31日～翌年1月3日</string>
+    <string name="season_spring_festival">春節</string>
+    <string name="season_spring_festival_dates">旧暦の大みそか～正月15日</string>
+    <string name="season_lantern">元宵節</string>
+    <string name="season_lantern_dates">旧暦の正月15日</string>
+    <string name="season_valentine">バレンタインデー</string>
+    <string name="season_valentine_dates">2月14日</string>
+    <string name="season_arbor">植樹祭</string>
+    <string name="season_arbor_dates">3月12日</string>
+    <string name="season_children">国際子どもの日</string>
+    <string name="season_children_dates">6月1日</string>
+    <string name="season_dragon_boat">端午節</string>
+    <string name="season_dragon_boat_dates">旧暦5月5日</string>
+    <string name="season_qixi">七夕</string>
+    <string name="season_qixi_dates">旧暦7月7日</string>
+    <string name="season_mid_autumn">中秋節</string>
+    <string name="season_mid_autumn_dates">旧暦8月13日～17日</string>
+    <string name="season_double_ninth">重陽の節句</string>
+    <string name="season_double_ninth_dates">旧暦9月9日</string>
+    <string name="season_halloween">ハロウィン</string>
+    <string name="season_halloween_dates">10月28日～11月1日</string>
+    <string name="season_solstice">冬至</string>
+    <string name="season_solstice_dates">毎年の冬至当日</string>
+    <string name="season_christmas">クリスマス</string>
+    <string name="season_christmas_dates">12月24日～12月26日</string>
+    <string name="season_seasons">季節</string>
+    <string name="season_division">季節の区分</string>
+    <string name="season_north">北半球</string>
+    <string name="season_south">南半球</string>
+    <string name="season_solar_terms">二十四節気</string>
+    <string name="season_now">現在の季節：%1$s</string>
+    <string name="season_spring">春</string>
+    <string name="season_summer">夏</string>
+    <string name="season_autumn">秋</string>
+    <string name="season_solar_dates">%1$s～翌年%2$s</string>
+    <string name="season_dates">%1$s～%2$s</string>
+    <string name="season_solar_hint">節気の日付は北京時間に基づき、立春・立夏・立秋・立冬の当日から季節が切り替わります</string>
+    <string name="season_none">季節を区別しない</string>
+    <string name="season_current">現在の設定は「%1$s」です</string>
+    <string name="season_auto_current">現在の区分：%1$s · %2$s</string>
+    <string name="season_winter">冬</string>
+    <string name="season_effect_amount">エフェクトの数</string>
+    <string name="season_effect_light">少なめ</string>
+    <string name="season_effect_default">デフォルト</string>
+    <string name="season_effect_heavy">多め</string>
+    <string name="season_north_dates">12月1日～翌年2月末</string>
+    <string name="season_south_dates">6月1日～8月31日</string>
+    <string name="season_no_seasons">季節の演出は自動で表示されません</string>
+    <string name="season_auto">自動</string>
+    <string name="season_always_on">常にオン</string>
+    <string name="season_always_off">常にオフ</string>
+    <string name="season_automatic_hint">自動モードでは、祝日の演出は現地の日付に合わせて、季節の演出は選択した区分に合わせて表示されます</string>
+    <string name="season_manual_hint">同じ種類の演出では、最後に「常にオン」にした項目が前の選択に代わります</string>
+    <string name="season_restore">初期設定に戻す</string>
+    <string name="appearance_preview">ディスプレイとテーマのプレビュー</string>
+    <string name="classic_icon_style">クラシックなアイコン</string>
+    <string name="classic_icon_switch_failed">アイコンを切り替えられませんでした。しばらくしてからもう一度お試しください。</string>
+    <string name="theme_colors">テーマと配色</string>
+    <string name="ui_style">インターフェーススタイル</string>
+    <string name="trial_color">テーマカラーのカスタマイズ</string>
+    <string name="use_theme">テーマの配色を使用</string>
+    <string name="smoother_corners">より滑らかな角丸</string>
+    <string name="theme_mode">テーマモード</string>
+    <string name="coui_accent">テーマの色調</string>
+    <string name="theme_seed">キーカラー</string>
+    <string name="palette_style">パレット スタイル</string>
+    <string name="color_spec">カラースペック</string>
+    <string name="feature_page">機能ページ</string>
+    <string name="feature_background">機能ページの背景効果</string>
+    <string name="bottom_bar">ボトムバー</string>
+    <string name="bottom_bar_collapse">下部バーの自動格納</string>
+    <string name="bar_hide_labels">ボトムバーのラベルを非表示</string>
+    <string name="gestures">ジェスチャー</string>
+    <string name="main_swipe">メインページをスワイプで切り替え</string>
+    <string name="main_swipe_hint">左右にスワイプしてタブを切り替えます</string>
+    <string name="sub_swipe">サブページでスワイプして戻る</string>
+    <string name="switch_haptics">スイッチの触覚フィードバック</string>
+    <string name="switch_haptics_hint">ボトムバーの操作は対象外</string>
+    <string name="predictive_back_gesture">予測型「戻る」ジェスチャー</string>
+    <string name="predictive_back_gesture_desc">スワイプして戻るときに、指の動きに合わせて前の画面をプレビューします</string>
+    <string name="visual_effects">質感エフェクト</string>
+    <string name="visual_blur">背景ぼかし</string>
+    <string name="visual_outline">光沢のある輪郭</string>
+    <string name="animation_blur">アニメーションのぼかし</string>
+    <string-array name="theme_modes">
+        <item>システム設定に従う</item>
+        <item>ライト</item>
+        <item>ダーク</item>
+        <item>Monet（システム）</item>
+        <item>Monet（ライト）</item>
+        <item>Monet（ダーク）</item>
+    </string-array>
+    <string-array name="coui_colors">
+        <item>システム設定に従う</item>
+        <item>ブルー</item>
+        <item>グリーン</item>
+        <item>パープル</item>
+        <item>レッド</item>
+        <item>オレンジ</item>
+        <item>イエロー</item>
+    </string-array>
+    <string-array name="theme_seeds">
+        <item>デフォルト</item>
+        <item>ブルー</item>
+        <item>グリーン</item>
+        <item>パープル</item>
+        <item>イエロー</item>
+        <item>オレンジ</item>
+        <item>ピンク</item>
+        <item>ティール</item>
+    </string-array>
+    <string-array name="feature_backgrounds">
+        <item>オフ</item>
+        <item>流れるグロー</item>
+    </string-array>
+    <string-array name="bar_modes">
+        <item>COUI</item>
+        <item>LiquidGlass</item>
+        <item>標準ボトムバー</item>
+        <item>オフ</item>
+    </string-array>
+    <string-array name="collapse_modes">
+        <item>左に格納</item>
+        <item>右に格納</item>
+        <item>下に格納</item>
+        <item>オフ</item>
+    </string-array>
+    <string-array name="visual_effect_modes">
+        <item>システム設定に従う</item>
+        <item>オフ</item>
+        <item>オン</item>
+    </string-array>
+    <string name="material_color_spec">カラースペック</string>
+    <string name="material_palette_style">カラーパレット</string>
+    <string name="material_dynamic">ダイナミックカラー</string>
+    <string name="material_dynamic_on">システムの壁紙の色を使用します</string>
+    <string name="material_dynamic_off">カスタム テーマ カラーを使用する</string>
+    <string name="material_palette">テーマカラー</string>
+    <string name="material_floating_bar">フローティング下部バー</string>
+    <string name="material_floating_bar_summary">画面下部のナビゲーションバーをフローティング表示します</string>
+    <string name="material_haptics">触覚フィードバック</string>
+    <string name="material_haptics_summary">下部バーでタブを切り替えるときに振動します</string>
+    <string name="material_switch_icons">スイッチにアイコンを表示</string>
+    <string name="material_switch_icons_summary">スイッチのつまみにオン・オフを示すアイコンを表示します</string>
+    <!-- Updates -->
+    <string name="update_options">その他のオプション</string>
+    <string name="update_settings">設定の更新</string>
+    <string name="version_label">ソフトウェアバージョン</string>
+    <string name="version_format">%1$s(%2$s)</string>
+    <string name="new_version">新しいバージョン</string>
+    <string name="release_version">%1$s · %2$s</string>
+    <string name="log_link">リリースノートを見る</string>
+    <string name="log_title">リリースノート</string>
+    <string name="loading_release_notes">リリースノートを取得しています</string>
+    <string name="release_notes_failed">リリースノートを取得できません。前の画面に戻り、もう一度アップデートを確認してください。</string>
+    <string name="no_release_notes">このバージョンにはリリース ノートがありません</string>
+    <string name="expanded">展開中</string>
+    <string name="collapsed">折りたたみ中</string>
+    <string name="notices">注意事項</string>
+    <string name="notice_body">1. ダウンロードが完了したら「アップデートのインストール」をタップし、システムのインストール画面で確定します。\n2. 権限を求められた場合は、OruviaX にアプリのインストールを許可し、戻ってもう一度「アップデートのインストール」をタップしてください。</string>
+    <string name="no_updates">すでに最新です</string>
+    <string name="no_matching_release">現在のチャンネルに該当するバージョンはありません</string>
+    <string name="check">アップデートを確認しています</string>
+    <string name="check_again">再確認</string>
+    <string name="check_failed">アップデートの取得に失敗しました</string>
+    <string name="version_available">新しいバージョンが利用可能になりました</string>
+    <string name="download">ダウンロードパッケージ</string>
+    <string name="download_size">アップデートをダウンロード（%1$s）</string>
+    <string name="downloading">アップデートをダウンロードしています</string>
+    <string name="download_percent">ダウンロード中 %1$d%%</string>
+    <string name="cancel_download">ダウンロードをキャンセル</string>
+    <string name="downloaded">更新パッケージをダウンロードしました</string>
+    <string name="download_failed">ダウンロードに失敗しました</string>
+    <string name="download_again">再ダウンロード</string>
+    <string name="install">アップデートのインストール</string>
+    <string name="startup_summary">アプリの起動時に選択したチャンネルで新しいバージョンを確認します</string>
+    <string name="startup_prompt">起動時にアップデートを確認</string>
+    <string name="channel">更新チャンネル</string>
+    <string name="build_type">ビルドタイプ</string>
+    <string name="update_rate_limit">GitHub のリクエスト上限に達しました。しばらくしてからもう一度確認してください。</string>
+    <string name="update_http_failure">GitHub へのリクエストに失敗しました（HTTP %1$d）。しばらくしてからもう一度お試しください。</string>
+    <string name="update_network_failure">GitHub に接続できません。ネットワーク接続を確認して、もう一度お試しください。</string>
+    <string name="update_invalid_response">GitHub のリリース情報を読み取れません。しばらくしてからもう一度お試しください。</string>
+    <string name="update_incomplete_list">リリースが多すぎるため、現在のチャンネルのバージョンを確認できません。</string>
+    <string name="update_download_error">ダウンロードが完了しませんでした。ネットワーク接続と空き容量を確認して、もう一度お試しください。</string>
+    <string name="update_storage_unavailable">更新用フォルダを作成できません。空き容量を確認してください。</string>
+    <string name="update_size_mismatch">パッケージのサイズが一致しません。もう一度ダウンロードしてください。</string>
+    <string name="update_digest_mismatch">パッケージの SHA-256 検証に失敗しました。もう一度ダウンロードしてください。</string>
+    <string name="update_invalid_apk">パッケージを検証できません。もう一度ダウンロードしてください。</string>
+    <string name="update_wrong_package">パッケージ名がインストール済みアプリと一致しません。</string>
+    <string name="update_version_mismatch">パッケージのバージョンがリリース情報と一致しません。</string>
+    <string name="update_version_not_newer">パッケージのバージョンは現在のバージョンと同じか、それより古いものです。</string>
+    <string name="update_signer_mismatch">パッケージに署名がないか、インストール済みアプリの署名と一致しません。</string>
+    <string name="update_source_permission">この提供元からのアプリのインストールを許可し、戻ってもう一度インストールをタップしてください。</string>
+    <string name="update_source_unavailable">権限の設定画面を開けません。システム設定でこの提供元からのアプリのインストールを許可してください。</string>
+    <string name="update_installer_unavailable">システムのインストーラを開けません。</string>
+    <!-- About -->
+    <string name="about_version">バージョン: %1$s</string>
+    <string name="about_description">OPlus システムカスタマイズ用ツールボックス</string>
+    <string name="info_version">バージョン</string>
+    <string name="info_package_name">パッケージ名</string>
+    <string name="about_detail_build_time">ビルド時間</string>
+    <string name="about_detail_build_timestamp">ビルドのタイムスタンプ</string>
+    <string name="about_author">作成者</string>
+    <string name="about_contributors">の貢献者</string>
+    <string name="about_contributors_onextbox">ONextBox の貢献者</string>
+    <string name="about_contributor_accounts">GitHub@%1$s\nCoolapk@%1$s</string>
+    <string name="about_agreements">同意事項と通知</string>
+    <string name="onextbox_snapshot_entry">ONextBox の規約と引用内容のスナップショット</string>
+    <string name="about_credits">契約書および参考資料</string>
+    <string name="about_credits_hint">プロジェクトで使用しているオープンソースライブラリ、リソース、ツールを表示</string>
+    <string name="about_repository">GitHub リポジトリ</string>
+    <string name="about_repository_hint">OruviaX のソースコードと開発状況を表示</string>
+    <string name="about_channels_and_groups">チャンネルとグループ</string>
+    <string name="about_news_hint">正式リリースとお知らせ</string>
+    <string name="about_ci_hint">テスト版</string>
+    <string name="about_chat_hint">ユーザー交流とサポート</string>
+    <string name="about_link_unavailable">リンクを開けません。ブラウザの設定を確認してください。</string>
+    <string name="project_references_ui">UI およびインタラクション フレームワーク</string>
+    <string name="project_references_features">使用したライブラリと素材</string>
+    <string name="project_references_libraries">ライブラリとフレームワーク</string>
+    <string name="project_references_tools">開発およびテストツール</string>
+    <!-- Common -->
+    <string name="system">システム設定に従う</string>
+    <string name="light">ライト</string>
+    <string name="dark">ダーク</string>
+    <string name="default_accent">デフォルト</string>
+    <string name="mint">ターコイズグリーン</string>
+    <string name="violet">アイリスパープル</string>
+    <string name="orange">コーラルオレンジ</string>
+    <string name="cancel">キャンセル</string>
+    <string name="confirm">OK</string>
+    <string name="close">閉じる</string>
+    <string name="back">戻る</string>
+    <string name="update">ソフトウェアアップデート</string>
+    <string name="intro_greeting">こんにちは</string>
+    <string name="intro_fresh">新しくなりました</string>
+    <string name="intro_skip">アニメーションをスキップ</string>
+    <string name="intro_start">始める</string>
+    <string name="intro_language_title">言語を選択</string>
+    <string name="intro_language_summary">OruviaX で使う言語を選択します</string>
+    <string name="intro_appearance_title">画面とテーマ</string>
+    <string name="intro_appearance_summary">OruviaX のインターフェーススタイルとテーマモードを選択します</string>
+    <string name="intro_unavailable">選択不可</string>
+    <string name="intro_colors_summary">テーマカラーを選ぶか、壁紙の色を使います</string>
+    <string name="intro_oruvia_colors_summary">Oruvia UI のテーマカラーは赤で固定されています。下のスライダーとスイッチをお試しください。</string>
+    <string name="intro_icons_title">アイコンと背景</string>
+    <string name="intro_icons_summary">アプリアイコンと機能ページの背景を選びます</string>
+    <string name="intro_icon_only_title">アプリアイコン</string>
+    <string name="intro_icon_only_summary">アイコンのスタイルを選びます</string>
+    <string name="intro_navigation_title">下部バーとジェスチャー</string>
+    <string name="intro_navigation_summary">下部バーのスタイルとスワイプ操作を設定します</string>
+    <string name="intro_monet">Monet カラー</string>
+    <string name="intro_permissions_title">権限の付与</string>
+    <string name="intro_permissions_summary">続行するには、ルート権限を確認し、有効にしたモジュールをフレームワークのサービスに接続してください</string>
+    <string name="intro_root_title">ルート権限</string>
+    <string name="intro_root_summary">このアプリがルート権限を取得できるかどうかのみ確認します。許可を求める画面が表示されることがあります</string>
+    <string name="intro_lsp_title">LSPosed モジュール</string>
+    <string name="intro_lsp_summary">LSPosed で OruviaX を有効にし、ここに戻って更新してください。ホーム画面の機能を使用するにはシステムランチャーを選択してください。接続できない場合は OruviaX を再起動してください</string>
+    <string name="access_root_unchecked">タップして権限を確認</string>
+    <string name="access_root_denied">権限なし</string>
+    <string name="access_root_unavailable">su を使用できません</string>
+    <string name="access_root_timeout">確認がタイムアウトしました</string>
+    <string name="access_root_unknown">権限を確認できません</string>
+    <string name="access_root_check">ルート権限を確認</string>
+    <string name="access_verify">確認</string>
+    <string name="access_refresh">更新</string>
+    <string name="access_lsp_unbound">フレームワークのサービスに未接続</string>
+    <string name="access_lsp_old">フレームワークの API が古すぎます</string>
+    <string name="access_lsp_connected">接続済み · API %1$d</string>
+    <string name="access_lsp_detail">%1$s %2$s · API %3$d</string>
+    <string name="access_lsp_explain">ここで確認できるのはフレームワークの接続状態のみです。システムランチャー（com.android.launcher）がモジュールを読み込んだかどうかは確認できません</string>
+    <string name="access_required">ルート権限の確認とフレームワークのサービスへの接続が必要です</string>
+    <string name="access_recheck">再確認</string>
+    <string name="access_starting">アクセス権を確認中…</string>
+    <string name="access_module_description">システムランチャー専用の OruviaX Xposed モジュール。フォルダ解消時のアニメーション修正は初期設定ではオフです</string>
+    <string name="intro_finish">完了</string>
+    <string name="intro_next">次へ</string>
+    <string name="intro_back">戻る</string>
+</resources>

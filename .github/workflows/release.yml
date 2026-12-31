@@ -1,0 +1,124 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "[oO]ruvia[xX]-[vV][0-9]*"
+      - "[oO]ruvia[xX]-stable-[vV][0-9]*"
+      - "[oO]ruvia[xX]-pre-[vV][0-9]*"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    permissions:
+      actions: read
+      contents: write
+    uses: ./.github/workflows/android-build.yml
+    with:
+      channel: release
+    secrets: inherit
+
+  publish:
+    if: github.repository == 'MiToverG422/OruviaX'
+    needs: build
+    runs-on: ubuntu-24.04
+    environment: telegram_bot
+
+    steps:
+      - name: Checkout release sources
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Download tagged release metadata
+        uses: actions/download-artifact@v8
+        with:
+          name: apk-metadata.json
+          path: dist
+          skip-decompress: true
+
+      - name: Read release APK version
+        id: apks
+        shell: bash
+        run: |
+          set -euo pipefail
+          version_name=$(jq -er '.versionName' dist/apk-metadata.json)
+          version_code=$(jq -er '.versionCode' dist/apk-metadata.json)
+          version_slug=${version_name// /-}
+          tag="${GITHUB_REF_NAME,,}"
+          if [[ ! "$tag" =~ ^oruviax-(pre-|stable-)?v[0-9.]+$ || "${tag##*v}" != "$version_slug" || ! "$version_code" =~ ^[0-9]+$ ]]; then
+            echo "::error::The APK metadata does not match the release tag."
+            exit 1
+          fi
+          if [[ "$tag" == oruviax-pre-v* ]]; then
+            echo 'channel=pre-release' >> "$GITHUB_OUTPUT"
+          else
+            echo 'channel=release' >> "$GITHUB_OUTPUT"
+          fi
+          printf 'version_name=%s\nversion_slug=%s\nversion_code=%s\n' "$version_name" "$version_slug" "$version_code" >> "$GITHUB_OUTPUT"
+
+      - name: Download verified APKs
+        uses: actions/download-artifact@v8
+        with:
+          pattern: oruviax-${{ steps.apks.outputs.version_slug }}-EX01-*.apk
+          path: dist
+          merge-multiple: true
+          skip-decompress: true
+
+      - name: Download APK checksums
+        uses: actions/download-artifact@v8
+        with:
+          name: SHA256SUMS
+          path: dist
+          skip-decompress: true
+
+      - name: Publish tagged release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION_SLUG: ${{ steps.apks.outputs.version_slug }}
+          BUILD_CHANNEL: ${{ steps.apks.outputs.channel }}
+        run: |
+          set -euo pipefail
+          (cd dist && sha256sum --check SHA256SUMS)
+          apks=(
+            "dist/oruviax-$VERSION_SLUG-EX01-release.apk"
+            "dist/oruviax-$VERSION_SLUG-EX01-debug.apk"
+          )
+          for apk in "${apks[@]}"; do
+            test -s "$apk"
+          done
+
+          if assets=$(gh release view "$GITHUB_REF_NAME" --json assets --jq '.assets[].name'); then
+            missing_apks=()
+            for apk in "${apks[@]}"; do
+              if ! grep -Fxq -- "$(basename "$apk")" <<<"$assets"; then
+                missing_apks+=("$apk")
+              fi
+            done
+            if (( ${#missing_apks[@]} )); then
+              gh release upload "$GITHUB_REF_NAME" "${missing_apks[@]}"
+            fi
+          else
+            options=(--verify-tag --notes-from-tag)
+            if [[ "$BUILD_CHANNEL" == pre-release ]]; then
+              options+=(--prerelease --latest=false)
+            fi
+            gh release create "$GITHUB_REF_NAME" "${apks[@]}" "${options[@]}"
+          fi
+
+      - name: Send Release APK to Telegram
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TG_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TG_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TG_RELEASE_CHAT_ID: ${{ secrets.TELEGRAM_RELEASE_CHAT_ID }}
+          TG_RELEASE_THREAD_ID: ${{ secrets.TELEGRAM_RELEASE_THREAD_ID }}
+          BUILD_CHANNEL: ${{ steps.apks.outputs.channel }}
+          VERSION_NAME: ${{ steps.apks.outputs.version_name }}
+          VERSION_SLUG: ${{ steps.apks.outputs.version_slug }}
+          VERSION_CODE: ${{ steps.apks.outputs.version_code }}
+        run: bash .github/scripts/send-telegram-apks.sh

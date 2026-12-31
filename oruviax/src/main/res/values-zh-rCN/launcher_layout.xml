@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desktop_category_layout">布局与小组件</string>
+    <string name="feature_group_layout">布局</string>
+    <string name="feature_launcher_layout_unlock_title">解锁桌面布局</string>
+    <string name="feature_launcher_layout_unlock_summary">解除桌面布局限制</string>
+    <string name="launcher_custom_grid_title">自定义桌面布局</string>
+    <string name="launcher_custom_grid_columns">列数</string>
+    <string name="launcher_custom_grid_rows">行数</string>
+    <string name="launcher_custom_grid_columns_value">%1$d 列</string>
+    <string name="launcher_custom_grid_rows_value">%1$d 行</string>
+    <string name="launcher_custom_grid_apply_failed">自定义布局应用失败，请稍后重试</string>
+    <string name="launcher_group_widgets">小组件</string>
+    <string name="feature_launcher_hide_widget_labels_title">小组件无字</string>
+    <string name="feature_launcher_hide_widget_labels_summary">隐藏桌面小组件和卡片下方的名称</string>
+    <string name="desktop_category_search">搜索框</string>
+    <string name="feature_launcher_taskbar_search_box_title">任务栏搜索框</string>
+    <string name="feature_launcher_taskbar_search_box_summary">恢复对应版本桌面中隐藏的搜索框入口与开关</string>
+    <string name="feature_launcher_search_bar_mode_china">中国版</string>
+    <string name="feature_launcher_search_bar_mode_international">国际版</string>
+    <string name="feature_launcher_search_bar_mode_off">关闭</string>
+    <string name="launcher_search_width_china">国行搜索框宽度</string>
+    <string name="launcher_search_width_google">Google 搜索框宽度</string>
+    <string name="feature_launcher_search_compatibility_title">折叠屏 / Pad 搜索框修复</string>
+    <string name="feature_launcher_search_compatibility_summary">修复折叠屏切屏、Pad 横竖屏切换后搜索框消失的问题</string>
+    <string name="launcher_group_page_indicator">页面指示器</string>
+    <string name="page_indicator_tap_title">点击页面指示器</string>
+    <string name="page_indicator_tap_summary">点击桌面页面指示器时打开的应用，需在桌面页面指示器设置中保持小布开关开启</string>
+    <string name="page_indicator_tap_breeno">小布</string>
+    <string name="page_indicator_tap_google_search">Google 搜索</string>
+    <string name="launcher_group_dock">Dock 栏</string>
+    <string name="launcher_dock">启用桌面 Dock 栏</string>
+    <string name="launcher_dock_summary">显示桌面底部 Dock 栏的背景</string>
+    <string name="launcher_dock_blur">桌面 Dock 栏模糊</string>
+    <string name="launcher_dock_blur_summary">使用系统背景模糊</string>
+    <string name="launcher_dock_corners">Dock 圆角</string>
+    <string name="custom_system_default">系统默认</string>
+    <string name="launcher_dock_follow_icon_radius">跟随桌面图标圆角</string>
+    <string name="launcher_dock_custom_radius">自定义圆角</string>
+    <string name="launcher_group_effects">视觉效果</string>
+    <string name="launcher_force_blur_title">强制开启桌面模糊动效</string>
+</resources>

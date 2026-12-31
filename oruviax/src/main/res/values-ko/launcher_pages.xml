@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desktop_category_pages">왼쪽 화면 및 홈 페이지</string>
+    <string name="feature_group_minus_one">마이너스 한 페이지</string>
+    <string name="event_page_tool_title">마이너스 한 페이지 사용자 정의 도구</string>
+    <string name="event_page_tool_summary">스위치 실행기 왼쪽 페이지 동작, OxygenOS 및 ColorOS Global에만 해당</string>
+    <string name="event_shelf_option">선반</string>
+    <string name="event_disable_option">비활성화</string>
+    <string name="event_default_option">기본값</string>
+    <string name="launcher_group_pages">홈 화면 페이지</string>
+    <string name="launcher_rightmost_categories">iOS 스타일 앱 보관함 (실험적)</string>
+    <string name="launcher_rightmost_categories_summary">마지막 홈 화면 페이지에서 왼쪽으로 더 스와이프하여 앱 보관함을 엽니다. 표준 모드와 앱 서랍 모드를 지원합니다. 이 기능은 아직 완성되지 않았습니다</string>
+</resources>

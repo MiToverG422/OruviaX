@@ -1,0 +1,318 @@
+name: Build
+run-name: OruviaX ${{ inputs.channel == 'ci' && 'CI' || inputs.channel == 'pre-release' && 'Pre-Release' || 'Release' }} build
+
+on:
+  workflow_dispatch:
+    inputs:
+      channel:
+        description: "Build channel"
+        required: true
+        default: "ci"
+        type: choice
+        options:
+          - ci
+          - pre-release
+          - release
+  workflow_call:
+    inputs:
+      channel:
+        required: true
+        type: string
+
+permissions:
+  actions: read
+  contents: write
+
+concurrency:
+  group: oruviax-${{ github.ref_type == 'tag' && github.ref || inputs.channel || 'ci' }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    environment: telegram_bot
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Setup JDK 21
+        uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: "21"
+          cache: gradle
+
+      - name: Prepare Android SDK 37.2
+        shell: bash
+        run: |
+          set -euo pipefail
+          sdk="${ANDROID_SDK_ROOT:-${ANDROID_HOME:?Missing Android SDK root}}"
+          platform=android-37.2
+          tools=37.0.0
+          android_jar="$sdk/platforms/$platform/android.jar"
+          apksigner="$sdk/build-tools/$tools/apksigner"
+
+          packages=()
+          if [[ ! -s "$android_jar" ]]; then packages+=("platforms;$platform"); fi
+          if [[ ! -x "$apksigner" ]]; then packages+=("build-tools;$tools"); fi
+          if (( ${#packages[@]} )); then
+            "$sdk/cmdline-tools/latest/bin/sdkmanager" --sdk_root="$sdk" "${packages[@]}"
+          fi
+          test -s "$android_jar"
+          test -x "$apksigner"
+          echo "APKSIGNER=$apksigner" >> "$GITHUB_ENV"
+
+      - name: Grant execute permission for gradlew
+        run: chmod +x gradlew
+
+      - name: Resolve build channel
+        id: channel
+        shell: bash
+        env:
+          INPUT_CHANNEL: ${{ inputs.channel }}
+        run: |
+          set -euo pipefail
+          channel="${INPUT_CHANNEL:-ci}"
+          if [[ "$GITHUB_REF_TYPE" == tag ]]; then
+            case "${GITHUB_REF_NAME,,}" in
+              oruviax-pre-v*) channel=pre-release ;;
+              oruviax-v*|oruviax-stable-v*) channel=release ;;
+              *) echo "::error::Unexpected OruviaX tag."; exit 1 ;;
+            esac
+          fi
+          [[ "$channel" == ci || "$channel" == release || "$channel" == pre-release ]]
+          echo "name=$channel" >> "$GITHUB_OUTPUT"
+
+      - name: Prepare signing config
+        id: signing
+        shell: bash
+        env:
+          BUILD_CHANNEL: ${{ steps.channel.outputs.name }}
+          ORUVIAX_RELEASE_KEYSTORE_B64: ${{ secrets.ORUVIAX_RELEASE_KEYSTORE_B64 }}
+          ORUVIAX_RELEASE_STORE_PASSWORD: ${{ secrets.ORUVIAX_RELEASE_STORE_PASSWORD }}
+          ORUVIAX_RELEASE_KEY_ALIAS: ${{ secrets.ORUVIAX_RELEASE_KEY_ALIAS }}
+          ORUVIAX_RELEASE_KEY_PASSWORD: ${{ secrets.ORUVIAX_RELEASE_KEY_PASSWORD }}
+        run: |
+          set -euo pipefail
+
+          HAS_RELEASE_SIGNING=false
+          KEYSTORE_PATH=""
+
+          if [[ -n "${ORUVIAX_RELEASE_KEYSTORE_B64}" && -n "${ORUVIAX_RELEASE_STORE_PASSWORD}" && -n "${ORUVIAX_RELEASE_KEY_ALIAS}" && -n "${ORUVIAX_RELEASE_KEY_PASSWORD}" ]]; then
+            KEYSTORE_PATH="${RUNNER_TEMP}/oruviax-release.jks"
+            umask 077
+            printf '%s' "${ORUVIAX_RELEASE_KEYSTORE_B64}" | base64 --decode > "${KEYSTORE_PATH}"
+            if ! keytool -list -keystore "${KEYSTORE_PATH}" -storepass:env ORUVIAX_RELEASE_STORE_PASSWORD -alias "${ORUVIAX_RELEASE_KEY_ALIAS}" >/dev/null 2>&1; then
+              echo "::error::Signing keystore, store password or key alias is invalid. No certificate will be replaced."
+              exit 1
+            fi
+            fingerprint=$(keytool -exportcert -keystore "$KEYSTORE_PATH" -storepass:env ORUVIAX_RELEASE_STORE_PASSWORD -alias "$ORUVIAX_RELEASE_KEY_ALIAS" | sha256sum)
+            echo "certificate=${fingerprint%% *}" >> "$GITHUB_OUTPUT"
+            HAS_RELEASE_SIGNING=true
+            echo "Release signing keystore prepared"
+          else
+            if [[ "${BUILD_CHANNEL}" == "ci" ]]; then
+              echo "::warning::Release signing secrets are incomplete. CI will use debug signing for this test build."
+            else
+              echo "::error::Release signing secrets are incomplete. Release builds must use one unified signing certificate."
+              exit 1
+            fi
+          fi
+
+          echo "has_release_signing=${HAS_RELEASE_SIGNING}" >> "${GITHUB_OUTPUT}"
+          echo "keystore_path=${KEYSTORE_PATH}" >> "${GITHUB_OUTPUT}"
+
+      - name: Validate and build APKs
+        shell: bash
+        env:
+          ORG_GRADLE_PROJECT_ORUVIAX_RELEASE_STORE_PASSWORD: ${{ secrets.ORUVIAX_RELEASE_STORE_PASSWORD }}
+          ORG_GRADLE_PROJECT_ORUVIAX_RELEASE_KEY_ALIAS: ${{ secrets.ORUVIAX_RELEASE_KEY_ALIAS }}
+          ORG_GRADLE_PROJECT_ORUVIAX_RELEASE_KEY_PASSWORD: ${{ secrets.ORUVIAX_RELEASE_KEY_PASSWORD }}
+          ORG_GRADLE_PROJECT_ORUVIAX_RELEASE_STORE_FILE: ${{ steps.signing.outputs.keystore_path }}
+        run: |
+          set -euo pipefail
+          if [ "${{ steps.signing.outputs.has_release_signing }}" != "true" ] && [ "${{ steps.channel.outputs.name }}" != "ci" ]; then
+            echo "::error::Release signing is required for release channel."
+            exit 1
+          fi
+
+          SIGN_RELEASE_WITH_DEBUG=false
+          if [ "${{ steps.signing.outputs.has_release_signing }}" != "true" ]; then
+            SIGN_RELEASE_WITH_DEBUG=true
+            unset ORG_GRADLE_PROJECT_ORUVIAX_RELEASE_STORE_FILE ORG_GRADLE_PROJECT_ORUVIAX_RELEASE_STORE_PASSWORD
+            unset ORG_GRADLE_PROJECT_ORUVIAX_RELEASE_KEY_ALIAS ORG_GRADLE_PROJECT_ORUVIAX_RELEASE_KEY_PASSWORD
+          fi
+
+          GRADLE_ARGS=(
+            "-PORUVIAX_BUILD_CHANNEL=${{ steps.channel.outputs.name }}"
+            "-PORUVIAX_BUILD_TIMESTAMP=$(date +%s000)"
+            "-PORUVIAX_CI_SIGN_RELEASE_WITH_DEBUG=${SIGN_RELEASE_WITH_DEBUG}"
+          )
+
+          ./gradlew :oruviax:testDebugSlimUnitTest :oruviax:lintDebug :oruviax:assembleDebug :oruviax:assembleRelease \
+            "${GRADLE_ARGS[@]}" --max-workers=1 --no-daemon --console=plain
+
+      - name: Upload validation reports
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: validation-reports
+          path: |
+            oruviax/build/reports/tests/testDebugSlimUnitTest/
+            oruviax/build/test-results/testDebugSlimUnitTest/*.xml
+            oruviax/build/reports/lint-results-debug.*
+            build/reports/problems/problems-report.html
+          if-no-files-found: ignore
+          retention-days: 7
+
+      - name: Remove temporary signing material
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          rm -f -- "${RUNNER_TEMP}/oruviax-release.jks"
+
+      - name: Read APK versions and prepare files
+        id: apks
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json
+          import os
+          import re
+          import shutil
+          from pathlib import Path
+
+          dist = Path("dist")
+          dist.mkdir(exist_ok=True)
+          entries = {}
+          for variant in ("debug", "release"):
+              directory = Path("oruviax/build/outputs/apk") / variant
+              data = json.loads((directory / "output-metadata.json").read_text())
+              if data["applicationId"] != "com.mi.oruviax" or data["variantName"] != variant:
+                  raise SystemExit(f"Unexpected APK in {directory}")
+              entry, = data["elements"]
+              entries[variant] = entry
+          version = entries["release"]["versionName"]
+          version_slug = version.replace(" ", "-")
+          code = entries["release"]["versionCode"]
+          debug = entries["debug"]
+          if (debug["versionName"], debug["versionCode"]) != (version, code):
+              raise SystemExit("Debug and Release APK version metadata differ.")
+          if not re.fullmatch(r"\d{1,5}\.\d{1,5}\.\d{1,5}\.[1-9]\d{0,3}(?:-CI-[a-f0-9]{7,40})?", version_slug):
+              raise SystemExit("Version name cannot be read by the OruviaX updater.")
+          if code != 10000 + int(version_slug.split("-")[0].split(".")[-1]):
+              raise SystemExit("Unexpected APK version code.")
+          if os.environ["GITHUB_REF_TYPE"] == "tag":
+              tag = os.environ["GITHUB_REF_NAME"].lower()
+              if tag not in {f"oruviax-{prefix}v{version_slug}" for prefix in ("", "stable-", "pre-")}:
+                  raise SystemExit(f"Expected OruviaX tag for {version_slug}.")
+              (dist / "apk-metadata.json").write_text(
+                  json.dumps({"versionName": version, "versionCode": code}) + "\n",
+                  encoding="utf-8",
+              )
+          for variant, entry in entries.items():
+              source = Path("oruviax/build/outputs/apk") / variant / entry["outputFile"]
+              shutil.copy2(source, dist / f"oruviax-{version_slug}-EX01-{variant}.apk")
+          with open(os.environ["GITHUB_OUTPUT"], "a") as output:
+              print(f"version_name={version}", f"version_slug={version_slug}", f"version_code={code}", sep="\n", file=output)
+          PY
+
+      - name: Verify module, signing certificate and checksums
+        shell: bash
+        env:
+          CERTIFICATE: ${{ steps.signing.outputs.certificate }}
+        run: |
+          set -euo pipefail
+          for apk in dist/*.apk; do
+            python3 tools/verify_modern_module.py "$apk"
+            # Build Tools 37 prints "V2 Signer:" where earlier releases printed "Signer #1:".
+            certificate=$("$APKSIGNER" verify --print-certs "$apk" |
+              awk '/^(V[0-9.]+ )?Signer( #[0-9]+)?: certificate SHA-256 digest:/ {print tolower($NF)}' | sort -u)
+            [[ "$certificate" =~ ^[0-9a-f]{64}$ && "$certificate" == "${CERTIFICATE:-$certificate}" ]] || {
+              echo "::error::Unexpected signing certificate for $apk"
+              exit 1
+            }
+            CERTIFICATE="$certificate"
+          done
+          (cd dist && sha256sum -- *.apk > SHA256SUMS)
+
+      - name: Upload Release APK
+        uses: actions/upload-artifact@v7
+        with:
+          path: dist/oruviax-${{ steps.apks.outputs.version_slug }}-EX01-release.apk
+          archive: false
+          if-no-files-found: error
+
+      - name: Upload Debug APK
+        uses: actions/upload-artifact@v7
+        with:
+          path: dist/oruviax-${{ steps.apks.outputs.version_slug }}-EX01-debug.apk
+          archive: false
+          if-no-files-found: error
+
+      - name: Upload APK checksums
+        uses: actions/upload-artifact@v7
+        with:
+          path: dist/SHA256SUMS
+          archive: false
+          if-no-files-found: error
+
+      - name: Upload tagged release metadata
+        if: github.ref_type == 'tag'
+        uses: actions/upload-artifact@v7
+        with:
+          path: dist/apk-metadata.json
+          archive: false
+          if-no-files-found: error
+
+      - name: Publish signed CI APKs for in-app updates
+        if: ${{ github.repository == 'MiToverG422/OruviaX' && github.ref_type == 'branch' && github.ref_name == github.event.repository.default_branch && steps.channel.outputs.name == 'ci' && steps.signing.outputs.has_release_signing == 'true' }}
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION_NAME: ${{ steps.apks.outputs.version_name }}
+          VERSION_CODE: ${{ steps.apks.outputs.version_code }}
+        run: |
+          set -euo pipefail
+          tag=oruviax-ci-latest
+          title="OruviaX $VERSION_NAME"
+          notes="$(printf 'CI build from %s.\n\n<!-- oruviax-version-code: %s -->\n' "$GITHUB_SHA" "$VERSION_CODE")"
+          if existing=$(gh release view "$tag" --json body --jq .body 2>/dev/null); then
+            current_code=$(sed -n 's/^<!-- oruviax-version-code: \([0-9][0-9]*\) -->$/\1/p' <<<"$existing" | head -n 1)
+            if [[ -n "$current_code" ]] && (( current_code > VERSION_CODE )); then
+              echo "oruviax-ci-latest already points to a newer build."
+              exit 0
+            fi
+            gh release upload "$tag" dist/*.apk --clobber
+            gh release edit "$tag" --title "$title" --notes "$notes" --prerelease --latest=false
+            while IFS= read -r asset; do
+              if [[ "$asset" =~ ^oruviax-[0-9.]+-CI-[0-9a-fA-F]+-EX01-(debug|release)\.apk$ && ! -f "dist/$asset" ]]; then
+                gh release delete-asset "$tag" "$asset" --yes
+              fi
+            done < <(gh release view "$tag" --json assets --jq '.assets[].name')
+          else
+            gh release create "$tag" dist/*.apk --target "$GITHUB_SHA" --title "$title" --notes "$notes" --prerelease --latest=false
+          fi
+
+      - name: Send Release APK to Telegram
+        if: ${{ success() && steps.signing.outputs.has_release_signing == 'true' && github.ref_type != 'tag' && github.repository == 'MiToverG422/OruviaX' }}
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TG_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TG_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TG_CI_CHAT_ID: ${{ secrets.TELEGRAM_CI_CHAT_ID }}
+          TG_RELEASE_CHAT_ID: ${{ secrets.TELEGRAM_RELEASE_CHAT_ID }}
+          TG_CI_THREAD_ID: ${{ secrets.TELEGRAM_CI_THREAD_ID }}
+          TG_RELEASE_THREAD_ID: ${{ secrets.TELEGRAM_RELEASE_THREAD_ID }}
+          BUILD_CHANNEL: ${{ steps.channel.outputs.name }}
+          VERSION_NAME: ${{ steps.apks.outputs.version_name }}
+          VERSION_SLUG: ${{ steps.apks.outputs.version_slug }}
+          VERSION_CODE: ${{ steps.apks.outputs.version_code }}
+        run: bash .github/scripts/send-telegram-apks.sh

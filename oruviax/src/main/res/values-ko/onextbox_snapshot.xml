@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ONextBox ee2d691, values-ko/strings.xml. Preserve the original wording. -->
+<resources>
+    <string name="onextbox_references_title">계약 및 참조</string>
+    <string name="onextbox_agreements_activation_section">활성화 계약 및 주의사항</string>
+    <string name="onextbox_agreement_terms_title">약관 및 고위험 기능 공지</string>
+    <string name="onextbox_agreement_terms_summary">시스템 설정 및 앱 동작 변경의 위험을 이해합니다</string>
+    <string name="onextbox_agreement_privacy_title">개인정보 보호 및 데이터 처리 고지</string>
+    <string name="onextbox_agreement_privacy_summary">요청 시 어떤 장치 데이터를 읽고, 저장하고, 전송하는지 알아보세요</string>
+    <string name="onextbox_agreement_privileged_title">루트 및 LSPosed 권한 공지</string>
+    <string name="onextbox_agreement_privileged_summary">높은 권한은 시스템 데이터를 수정하고 범위가 지정된 프로세스에 삽입할 수 있습니다</string>
+    <string name="onextbox_agreement_esim_title">eSIM 및 네트워크 보안 계약</string>
+    <string name="onextbox_agreement_esim_summary">사기, 신원 오용 또는 무단 액세스에는 이러한 기능을 사용하지 마십시오</string>
+    <string name="onextbox_agreement_licenses_title">오픈 소스 소프트웨어 및 라이선스</string>
+    <string name="onextbox_agreement_licenses_summary">ONextBox 및 해당 타사 구성 요소는 자체 라이선스에 따라 유지됩니다</string>
+    <string name="onextbox_agreement_authorization_title">장치 소유권 및 자격</string>
+    <string name="onextbox_agreement_authorization_summary">이는 장치 및 해당 계정을 사용할 수 있는 권리만 확인합니다. 추가 권한을 부여하지 않습니다</string>
+    <string name="onextbox_references_ui_section">UI 및 상호 작용 프레임워크</string>
+    <string name="onextbox_reference_onextbox_coui_title">COUI 17.0.1 플러그인</string>
+    <string name="onextbox_references_feature_section">선택된 기능 참조</string>
+    <string name="onextbox_references_library_section">라이브러리 및 프레임워크</string>
+    <string name="onextbox_reference_androidx_summary">Android 오픈 소스 프로젝트 · Apache-2.0</string>
+    <string name="onextbox_reference_androidx_palette_summary">AndroidX · Apache-2.0</string>
+    <string name="onextbox_references_development_section">개발 및 테스트 도구</string>
+    <string name="onextbox_reference_junit_summary">JUnit 팀 · EPL-1.0</string>
+    <string name="onextbox_reference_espresso_summary">AndroidX · Apache-2.0</string>
+</resources>

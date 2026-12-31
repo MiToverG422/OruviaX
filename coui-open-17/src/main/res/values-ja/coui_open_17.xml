@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="coui_open_17_bottom_bar_expand">ナビゲーションバーを展開</string>
+    <string name="coui_open_17_switch_loading">読み込み中</string>
+    <string name="coui_open_17_restore">元に戻す</string>
+    <string name="coui_open_17_default">デフォルト</string>
+</resources>

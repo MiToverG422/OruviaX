@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="launcher_folder_dissolve">Fix missing folder dissolution animation</string>
+    <string name="launcher_framework_unavailable">This feature is temporarily unavailable</string>
+    <string name="launcher_unsupported">This version of the system launcher is unsupported.</string>
+    <string name="launcher_sync_failed">Could not save changes. Reopen this page and try again.</string>
+</resources>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desktop_category_icons">图标与文件夹</string>
+    <string name="custom_icon_size">图标大小</string>
+    <string name="custom_desktop_icon_size">自定义桌面图标大小</string>
+    <string name="custom_desktop_icon_size_restart_summary">调整桌面应用图标大小，重启桌面后生效</string>
+    <string name="launcher_icon_interaction_group">图标交互</string>
+    <string name="launcher_disable_icon_menu_title">禁用二级菜单</string>
+    <string name="launcher_disable_icon_menu_summary">隐藏应用图标的二级菜单</string>
+    <string name="launcher_widgets_menu_title">长按菜单显示小组件</string>
+    <string name="launcher_widgets_menu_summary">在提供小组件的应用图标长按菜单中显示原生小组件入口</string>
+    <string name="launcher_icon_label_spacing_title">图标与文字间距</string>
+    <string name="launcher_icon_label_spacing_summary">调节应用图标与文字之间的间距</string>
+    <string name="launcher_icon_label_spacing_offset">间距偏移</string>
+    <string name="launcher_group_badges">图标角标</string>
+    <string name="launcher_group_folder">文件夹</string>
+    <string name="custom_folder_layout">自定义文件夹展开布局</string>
+    <string name="custom_folder_layout_restart_summary">调整展开后的文件夹行列，重启桌面后生效</string>
+    <string name="custom_folder_columns">列数</string>
+    <string name="custom_folder_rows">行数</string>
+    <string name="launcher_folder_icon_size">文件夹内图标大小</string>
+    <string name="launcher_folder_return_home">退出文件夹内应用后返回桌面</string>
+    <string name="launcher_hide_folder_background">隐藏文件夹背景</string>
+    <string name="launcher_hide_folder_indicator">隐藏文件夹分页指示器</string>
+    <string name="launcher_block_folder_indicator_touch">停用指示器触控</string>
+    <string name="launcher_block_folder_indicator_touch_summary">让文件夹接管隐藏指示器所在区域的触控</string>
+    <string name="launcher_hide_shortcut_badge">隐藏应用快捷方式角标</string>
+    <string name="launcher_hide_shortcut_badge_summary">隐藏快捷方式图标上的应用角标</string>
+    <string name="launcher_hide_work_badge">隐藏应用工作空间角标</string>
+    <string name="launcher_hide_work_badge_summary">隐藏工作空间应用图标上的公文包角标</string>
+    <string name="launcher_hide_clone_badge">隐藏应用分身角标</string>
+    <string name="launcher_hide_clone_badge_summary">隐藏分身应用图标上的角标</string>
+    <string name="launcher_hide_update_dot">隐藏 App 安装/更新圆点</string>
+    <string name="launcher_hide_update_dot_summary">隐藏新安装或更新应用名称旁的圆点</string>
+    <string name="launcher_colorful_notification_dot">彩色通知圆点</string>
+    <string name="launcher_colorful_notification_dot_summary">让通知圆点和数字角标跟随每个应用图标的主色调显示</string>
+    <string name="launcher_notification_dot_shadow">通知圆点阴影</string>
+    <string name="launcher_notification_dot_shadow_summary">恢复 AOSP 在通知圆点下方绘制的投影阴影</string>
+    <string name="launcher_unlimited_folder_input">移除文件夹输入限制</string>
+    <string name="launcher_unlimited_folder_input_summary">移除文件夹名称的输入长度限制</string>
+</resources>

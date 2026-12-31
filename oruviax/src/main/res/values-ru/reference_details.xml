@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reference_detail_title">Сведения о проекте</string>
+    <string name="reference_info">Основные сведения</string>
+    <string name="reference_author">Авторы и организации</string>
+    <string name="reference_version">Версия</string>
+    <string name="reference_artifact">Координаты зависимости</string>
+    <string name="reference_identifier">Идентификатор проекта</string>
+    <string name="reference_license">Лицензия</string>
+    <string name="reference_license_text">Полный текст лицензии</string>
+    <string name="reference_website">Страница проекта</string>
+    <string name="reference_source">Исходный код</string>
+    <string name="reference_links">Ссылки</string>
+    <string name="reference_revision">Ревизия исходного кода</string>
+    <string name="reference_module">Локальный модуль</string>
+</resources>

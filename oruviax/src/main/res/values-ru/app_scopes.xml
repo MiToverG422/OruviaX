@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="theme_store_vip_title">Разблокировать часть функций VIP</string>
+    <string name="theme_store_vip_summary">Разблокировать часть клиентских функций VIP</string>
+    <string name="phone_manager_skip_countdown_title">Убрать все таймеры в диалогах</string>
+    <string name="phone_manager_skip_countdown_summary">Пропускать обратный отсчёт при добавлении в белый список</string>
+    <string name="phone_manager_risk_cloud_title">Скрывать оповещения Fluid Cloud об опасных приложениях</string>
+    <string name="phone_manager_risk_cloud_summary">Использовать обычные уведомления о рисках вместо Fluid Cloud</string>
+    <string name="secure_pay_hide_risk_cloud_title">Скрыть Live Alerts о рисках платежей</string>
+    <string name="secure_pay_hide_risk_cloud_summary">Скрывать Live Alerts о рисках платежей</string>
+    <string name="theme_store_ads_title">Убрать рекламу</string>
+    <string name="theme_store_ads_summary">Блокировать рекламу при запуске, плавающие баннеры, рекламные всплывающие окна и распознанные рекламные карточки</string>
+    <string name="theme_store_night_title">Тема тёмного режима</string>
+    <string name="theme_store_night_summary">Приложения в области действия модуля будут использовать значки и другие ресурсы выбранной темы. После изменения откройте приложения заново.</string>
+    <string name="oshare_unlimited_title">Снять ограничение в 10 минут</string>
+    <string name="oshare_unlimited_summary">Установить видимость для всех</string>
+    <string name="photopicker_group">Выбор фото</string>
+    <string name="photopicker_native">Использовать системный выбор фото</string>
+    <string name="photopicker_native_summary">Использовать стандартный выбор фото и видео Android</string>
+    <string name="capture_group_screenshot_options">Параметры снимков экрана</string>
+    <string name="hide_screenshot_floating_title">Не показывать плавающие окна на снимках</string>
+    <string name="hide_screenshot_floating_summary">Исключает поддерживаемые плавающие окна, картинку в картинке и наложения приложений из системных снимков</string>
+    <string name="keyguard_aod_screenshot_title">Снимки AOD</string>
+    <string name="keyguard_aod_screenshot_summary">Снимок экрана AOD кнопками питания и уменьшения громкости, требуется перезагрузка системы</string>
+    <string name="keyguard_screen_off_recording_title">Запись экрана блокировки</string>
+    <string name="keyguard_screen_off_recording_summary">Продолжать начатую вручную запись при выключении экрана</string>
+    <string name="sidebar_allow_apps_title">Снять ограничения выбора приложений</string>
+    <string name="sidebar_allow_apps_summary">Показывать отфильтрованные системой приложения в списке добавления</string>
+    <string name="sidebar_allow_in_apps_title">Снять ограничения показа в приложениях</string>
+    <string name="sidebar_allow_in_apps_summary">Разрешить боковую панель в ограниченных приложениях и на экранах</string>
+    <string name="feature_group_aod_brightness">Яркость AOD</string>
+    <string name="feature_aod_enhance_toggle_title">Настройка яркости AOD</string>
+    <string name="feature_aod_dark_brightness_label">Яркость AOD перед выключением экрана (темное окружение)</string>
+    <string name="feature_aod_bright_brightness_label">Яркость AOD перед выключением экрана (яркое освещение)</string>
+    <string name="feature_aod_multiplier_label">Множитель автоматической яркости AOD во время работы</string>
+    <string name="feature_group_aod_features">Функции AOD</string>
+    <string name="feature_aod_all_day_unlock_title">Разблокировать круглосуточный панорамный AOD</string>
+    <string name="feature_aod_single_click_block_title">Блокировка пробуждения AOD одним касанием</string>
+</resources>

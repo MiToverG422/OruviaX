@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_restart_all_scope_title">Khởi động lại tất cả phạm vi</string>
+    <string name="feature_restart_all_scope_confirm_title">Khởi động lại tất cả phạm vi?</string>
+    <string name="launcher_restart_title">Khởi động lại ứng dụng trong phạm vi?</string>
+    <string name="launcher_restart_summary">Ứng dụng sau sẽ dừng và tải lại cài đặt mô-đun khi khởi động lại.\n\n%1$s</string>
+    <string name="restart_scope_entry">%1$s (%2$s)</string>
+    <string name="launcher_restart_accept">Khởi động lại</string>
+    <string name="launcher_restart_requested">Đã yêu cầu khởi động lại</string>
+    <string name="launcher_restart_failed">Không thể khởi động lại. Hãy kiểm tra quyền root và phạm vi áp dụng của mô-đun.</string>
+    <string name="desk_reoptimize_scope">Tối ưu hóa lại</string>
+    <string name="feature_reoptimize_all_scope_title">Tối ưu hóa lại tất cả phạm vi</string>
+    <string name="feature_reoptimize_all_scope_confirm_title">Tối ưu hóa lại tất cả phạm vi?</string>
+    <string name="scope_reoptimize_title">Tối ưu hóa lại ứng dụng trong phạm vi?</string>
+    <string name="scope_reoptimize_summary">Hệ thống sẽ xóa hồ sơ biên dịch cục bộ rồi tối ưu hóa lại các ứng dụng sau.\n\n%1$s</string>
+    <string name="scope_reoptimize_running">Đang tối ưu hóa lại…</string>
+    <string name="scope_reoptimize_done">Đã tối ưu hóa lại xong</string>
+    <string name="scope_reoptimize_partial">Đã tối ưu hóa lại %1$d ứng dụng, %2$d ứng dụng thất bại</string>
+    <string name="scope_reoptimize_failed">Không thể tối ưu hóa lại. Hãy kiểm tra quyền root và phạm vi áp dụng của mô-đun.</string>
+</resources>

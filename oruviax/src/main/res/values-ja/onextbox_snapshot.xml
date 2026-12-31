@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ONextBox ee2d691, values-ja/strings.xml. Preserve the original wording. -->
+<resources>
+    <string name="onextbox_references_title">契約書および参考資料</string>
+    <string name="onextbox_agreements_activation_section">アクティベーション契約と通知</string>
+    <string name="onextbox_agreement_terms_title">規約と高リスク機能に関する通知</string>
+    <string name="onextbox_agreement_terms_summary">システム設定とアプリの動作を変更するリスクを理解します</string>
+    <string name="onextbox_agreement_privacy_title">プライバシーとデータ処理に関する通知</string>
+    <string name="onextbox_agreement_privacy_summary">要求されたときにどのデバイス データが読み取られ、保存され、送信されるかを把握します</string>
+    <string name="onextbox_agreement_privileged_title">ルートおよび LSPosed 権限に関する注意事項</string>
+    <string name="onextbox_agreement_privileged_summary">高い権限により、システム データを変更し、スコープ指定されたプロセスに挿入できます</string>
+    <string name="onextbox_agreement_esim_title">eSIM およびネットワーク セキュリティ契約</string>
+    <string name="onextbox_agreement_esim_summary">これらの機能を詐欺、ID の悪用、または不正アクセスには決して使用しないでください</string>
+    <string name="onextbox_agreement_licenses_title">オープンソース ソフトウェアとライセンス</string>
+    <string name="onextbox_agreement_licenses_summary">ONextBox およびそのサードパーティ コンポーネントは、独自のライセンスの下に残ります</string>
+    <string name="onextbox_agreement_authorization_title">デバイスの所有権と資格</string>
+    <string name="onextbox_agreement_authorization_summary">これは、デバイスとそのアカウントを使用する権利を確認するだけです。追加の許可は与えられません</string>
+    <string name="onextbox_references_ui_section">UI およびインタラクション フレームワーク</string>
+    <string name="onextbox_reference_onextbox_coui_title">COUI 17.0.1 プラグイン</string>
+    <string name="onextbox_references_feature_section">選択されたフィーチャー参照</string>
+    <string name="onextbox_references_library_section">ライブラリとフレームワーク</string>
+    <string name="onextbox_reference_androidx_summary">Android オープンソース プロジェクト · Apache-2.0</string>
+    <string name="onextbox_reference_androidx_palette_summary">AndroidX・Apache-2.0</string>
+    <string name="onextbox_references_development_section">開発およびテストツール</string>
+    <string name="onextbox_reference_junit_summary">JUnit チーム · EPL-1.0</string>
+    <string name="onextbox_reference_espresso_summary">AndroidX・Apache-2.0</string>
+</resources>

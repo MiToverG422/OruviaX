@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desktop_category_layout">Layout and widgets</string>
+    <string name="feature_group_layout">Layout</string>
+    <string name="feature_launcher_layout_unlock_title">Unlock launcher layout</string>
+    <string name="feature_launcher_layout_unlock_summary">Unlock launcher layout editing restrictions</string>
+    <string name="launcher_custom_grid_title">Custom home screen grid</string>
+    <string name="launcher_custom_grid_columns">Columns</string>
+    <string name="launcher_custom_grid_rows">Rows</string>
+    <string name="launcher_custom_grid_columns_value">%1$d columns</string>
+    <string name="launcher_custom_grid_rows_value">%1$d rows</string>
+    <string name="launcher_custom_grid_apply_failed">Could not apply the custom grid, please try again later</string>
+    <string name="launcher_group_widgets">Widgets</string>
+    <string name="feature_launcher_hide_widget_labels_title">Hide widget labels</string>
+    <string name="feature_launcher_hide_widget_labels_summary">Hide names below home-screen widgets and cards</string>
+    <string name="desktop_category_search">Search bar</string>
+    <string name="feature_launcher_taskbar_search_box_title">Taskbar search box</string>
+    <string name="feature_launcher_taskbar_search_box_summary">Restore the hidden search-box entry and switch for the selected launcher edition</string>
+    <string name="feature_launcher_search_bar_mode_china">China</string>
+    <string name="feature_launcher_search_bar_mode_international">Global</string>
+    <string name="feature_launcher_search_bar_mode_off">Off</string>
+    <string name="launcher_search_width_china">China search bar width</string>
+    <string name="launcher_search_width_google">Google search bar width</string>
+    <string name="feature_launcher_search_compatibility_title">Foldable / Pad search-box fix</string>
+    <string name="feature_launcher_search_compatibility_summary">Restore the search box after switching foldable screens or rotating a Pad</string>
+    <string name="launcher_group_page_indicator">Page indicator</string>
+    <string name="page_indicator_tap_title">Page indicator tap</string>
+    <string name="page_indicator_tap_summary">App opened by tapping the home page indicator. Keep the native Breeno switch on in Page indicator settings</string>
+    <string name="page_indicator_tap_breeno">Breeno</string>
+    <string name="page_indicator_tap_google_search">Google Search</string>
+    <string name="launcher_group_dock">Dock</string>
+    <string name="launcher_dock">Enable desktop Dock</string>
+    <string name="launcher_dock_summary">Show the background behind desktop Dock icons</string>
+    <string name="launcher_dock_blur">Desktop Dock blur</string>
+    <string name="launcher_dock_blur_summary">Use system background blur</string>
+    <string name="launcher_dock_corners">Dock corners</string>
+    <string name="custom_system_default">System default</string>
+    <string name="launcher_dock_follow_icon_radius">Match home screen icon corners</string>
+    <string name="launcher_dock_custom_radius">Custom corner radius</string>
+    <string name="launcher_group_effects">Visual effects</string>
+    <string name="launcher_force_blur_title">Force launcher blur effects</string>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="diagnostics_refresh">Làm mới</string>
+    <string name="about_donate_title">Ủng hộ</string>
+    <string name="about_donation_greeting_title">Đã nhận được tấm lòng của bạn</string>
+    <string name="about_donation_greeting_body">Bạn ghé vào đây thôi là mình đã vui rồi. Mình làm hộp công cụ này vì thích mày mò, rồi tiện chia sẻ để mọi người cùng dùng, nên thật sự không cần tốn tiền đâu. Hãy dùng tiền đó mua món nước yêu thích, ăn một bữa ngon, hoặc đi ngủ sớm và ngủ thật ngon. Nếu dùng thấy tiện, thỉnh thoảng cho mình một Star hay góp vài ý kiến là quý hơn bất cứ điều gì. Mình không nhận tiền đâu, để mình tặng bạn một màn pháo hoa nhỏ nhé.\n\n—— GitHub@MiToverG422</string>
+    <string name="about_donation_keep_money">Nhận nhé</string>
+    <string name="about_donation_continue">Vẫn muốn ủng hộ</string>
+    <string name="about_donation_fireworks">Pháo hoa dành cho bạn</string>
+    <string name="about_donation_responsible">Hãy ủng hộ trong khả năng của bạn</string>
+    <string name="about_donation_wechat_code">Mã ủng hộ qua WeChat</string>
+    <string name="about_donation_wechat_note">Quét mã bằng WeChat. Trong phần ghi chú thanh toán, hãy ghi tên hoặc biệt danh bạn muốn hiển thị trong danh sách người ủng hộ.</string>
+    <string name="about_donation_instructions">Với Alipay (Trung Quốc), chỉ nhận lì xì bằng mật khẩu. Hãy nhắn riêng cho tác giả mật khẩu và tên bạn muốn hiển thị.</string>
+    <string name="about_donation_leaderboard">Danh sách ủng hộ</string>
+    <string name="about_donation_leaderboard_loading">Đang tải danh sách ủng hộ…</string>
+    <string name="about_donation_leaderboard_empty">Chưa có khoản ủng hộ nào</string>
+    <string name="about_donation_leaderboard_load_failed">Không tải được danh sách. Nhấn Làm mới để thử lại</string>
+    <string name="about_donation_leaderboard_cached">Không thể làm mới. Đang hiển thị danh sách đã lưu gần nhất</string>
+    <string name="about_donation_sort">Sắp xếp theo</string>
+    <string name="about_donation_sort_amount_desc">Số tiền: cao đến thấp</string>
+    <string name="about_donation_sort_amount_asc">Số tiền: thấp đến cao</string>
+    <string name="about_donation_sort_time_desc">Ngày: mới nhất trước</string>
+    <string name="about_donation_sort_time_asc">Ngày: cũ nhất trước</string>
+</resources>

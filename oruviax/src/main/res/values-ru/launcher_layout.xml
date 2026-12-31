@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desktop_category_layout">Макет и виджеты</string>
+    <string name="feature_group_layout">Макет</string>
+    <string name="feature_launcher_layout_unlock_title">Разблокировка макета лаунчера</string>
+    <string name="feature_launcher_layout_unlock_summary">Разблокировать ограничения на редактирование макета панели запуска</string>
+    <string name="launcher_custom_grid_title">Своя сетка рабочего стола</string>
+    <string name="launcher_custom_grid_columns">Столбцы</string>
+    <string name="launcher_custom_grid_rows">Строки</string>
+    <string name="launcher_custom_grid_columns_value">Столбцов: %1$d</string>
+    <string name="launcher_custom_grid_rows_value">Строк: %1$d</string>
+    <string name="launcher_custom_grid_apply_failed">Не удалось применить свою сетку, повторите попытку позже</string>
+    <string name="launcher_group_widgets">Виджеты</string>
+    <string name="feature_launcher_hide_widget_labels_title">Скрыть ярлыки виджетов</string>
+    <string name="feature_launcher_hide_widget_labels_summary">Скрыть имена под виджетами и карточками на главном экране</string>
+    <string name="desktop_category_search">Строка поиска</string>
+    <string name="feature_launcher_taskbar_search_box_title">Поле поиска на панели задач</string>
+    <string name="feature_launcher_taskbar_search_box_summary">Восстановить скрытую запись в поле поиска и переключиться на выбранную версию программы запуска</string>
+    <string name="feature_launcher_search_bar_mode_china">Китай</string>
+    <string name="feature_launcher_search_bar_mode_international">Глобальный</string>
+    <string name="feature_launcher_search_bar_mode_off">Выкл</string>
+    <string name="launcher_search_width_china">Ширина китайской строки поиска</string>
+    <string name="launcher_search_width_google">Ширина строки поиска Google</string>
+    <string name="feature_launcher_search_compatibility_title">Поиск на складных устройствах / Pad</string>
+    <string name="feature_launcher_search_compatibility_summary">Восстановить строку поиска после смены экрана складного устройства или поворота Pad</string>
+    <string name="launcher_group_page_indicator">Индикатор страниц</string>
+    <string name="page_indicator_tap_title">Нажатие на индикатор страниц</string>
+    <string name="page_indicator_tap_summary">Приложение, открываемое при нажатии на индикатор страниц главного экрана. Оставьте системный переключатель Breeno включённым в настройках индикатора страниц</string>
+    <string name="page_indicator_tap_breeno">Breeno</string>
+    <string name="page_indicator_tap_google_search">Google Поиск</string>
+    <string name="launcher_group_dock">Dock</string>
+    <string name="launcher_dock">Включить Dock рабочего стола</string>
+    <string name="launcher_dock_summary">Показать фон за иконками Dock внизу рабочего стола</string>
+    <string name="launcher_dock_blur">Размытие Dock рабочего стола</string>
+    <string name="launcher_dock_blur_summary">Использовать системное размытие фона</string>
+    <string name="launcher_dock_corners">Скругление Dock</string>
+    <string name="custom_system_default">Системное значение</string>
+    <string name="launcher_dock_follow_icon_radius">Как у значков рабочего стола</string>
+    <string name="launcher_dock_custom_radius">Свой радиус скругления</string>
+    <string name="launcher_group_effects">Визуальные эффекты</string>
+    <string name="launcher_force_blur_title">Принудительное размытие рабочего стола</string>
+</resources>

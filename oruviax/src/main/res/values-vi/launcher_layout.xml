@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desktop_category_layout">Bố cục và tiện ích</string>
+    <string name="feature_group_layout">Bố cục</string>
+    <string name="feature_launcher_layout_unlock_title">Mở khóa bố cục trình khởi chạy</string>
+    <string name="feature_launcher_layout_unlock_summary">Mở khóa các hạn chế chỉnh sửa bố cục trình khởi chạy</string>
+    <string name="launcher_custom_grid_title">Tùy chỉnh lưới màn hình chính</string>
+    <string name="launcher_custom_grid_columns">Số cột</string>
+    <string name="launcher_custom_grid_rows">Số hàng</string>
+    <string name="launcher_custom_grid_columns_value">%1$d cột</string>
+    <string name="launcher_custom_grid_rows_value">%1$d hàng</string>
+    <string name="launcher_custom_grid_apply_failed">Không thể áp dụng lưới tùy chỉnh, hãy thử lại sau</string>
+    <string name="launcher_group_widgets">Tiện ích</string>
+    <string name="feature_launcher_hide_widget_labels_title">Ẩn nhãn tiện ích</string>
+    <string name="feature_launcher_hide_widget_labels_summary">Ẩn tên bên dưới các widget và thẻ trên màn hình chính</string>
+    <string name="desktop_category_search">Thanh tìm kiếm</string>
+    <string name="feature_launcher_taskbar_search_box_title">Hộp tìm kiếm trên thanh tác vụ</string>
+    <string name="feature_launcher_taskbar_search_box_summary">Khôi phục mục nhập hộp tìm kiếm ẩn và chuyển đổi cho phiên bản trình khởi chạy đã chọn</string>
+    <string name="feature_launcher_search_bar_mode_china">Trung Quốc</string>
+    <string name="feature_launcher_search_bar_mode_international">Toàn cầu</string>
+    <string name="feature_launcher_search_bar_mode_off">Tắt</string>
+    <string name="launcher_search_width_china">Chiều rộng thanh tìm kiếm bản Trung Quốc</string>
+    <string name="launcher_search_width_google">Chiều rộng thanh tìm kiếm Google</string>
+    <string name="feature_launcher_search_compatibility_title">Sửa ô tìm kiếm máy gập / Pad</string>
+    <string name="feature_launcher_search_compatibility_summary">Khôi phục ô tìm kiếm sau khi chuyển màn hình máy gập hoặc xoay Pad</string>
+    <string name="launcher_group_page_indicator">Chỉ báo trang</string>
+    <string name="page_indicator_tap_title">Chạm vào chỉ báo trang</string>
+    <string name="page_indicator_tap_summary">Ứng dụng được mở khi chạm vào chỉ báo trang màn hình chính. Giữ công tắc Breeno gốc luôn bật trong cài đặt Chỉ báo trang</string>
+    <string name="page_indicator_tap_breeno">Breeno</string>
+    <string name="page_indicator_tap_google_search">Google Tìm kiếm</string>
+    <string name="launcher_group_dock">Dock</string>
+    <string name="launcher_dock">Bật Dock màn hình chính</string>
+    <string name="launcher_dock_summary">Hiển thị nền phía sau biểu tượng Dock ở cuối màn hình chính</string>
+    <string name="launcher_dock_blur">Làm mờ Dock màn hình chính</string>
+    <string name="launcher_dock_blur_summary">Dùng hiệu ứng làm mờ nền hệ thống</string>
+    <string name="launcher_dock_corners">Góc bo của Dock</string>
+    <string name="custom_system_default">Mặc định hệ thống</string>
+    <string name="launcher_dock_follow_icon_radius">Theo góc bo của biểu tượng màn hình chính</string>
+    <string name="launcher_dock_custom_radius">Bán kính góc tùy chỉnh</string>
+    <string name="launcher_group_effects">Hiệu ứng hình ảnh</string>
+    <string name="launcher_force_blur_title">Buộc bật hiệu ứng làm mờ màn hình chính</string>
+</resources>

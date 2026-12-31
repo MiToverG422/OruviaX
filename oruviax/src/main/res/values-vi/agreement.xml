@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="agreement_accept">Tôi đã đọc và đồng ý</string>
+    <string name="agreement_updated">Cập nhật %1$s</string>
+    <string name="agreement_lead">OruviaX là công cụ miễn phí, không có quảng cáo, giúp bạn xem thông tin thiết bị và tùy chỉnh giao diện\nChỉ sử dụng ứng dụng trên những thiết bị mà bạn có quyền quản lý</string>
+    <string name="agreement_access_title">Kích hoạt và cấp quyền</string>
+    <string name="agreement_access">Khi kích hoạt lần đầu, bạn cần xác minh quyền root và kết nối với framework Xposed tương thích (API 102 trở lên)\nTùy vào phạm vi bạn chọn, mô-đun hoạt động trong trình khởi chạy, ứng dụng hệ thống, giao diện hệ thống và khung Android\nCác tính năng mặc định tắt. Framework lưu các tùy chọn trên thiết bị\nSau khi kích hoạt, ứng dụng sẽ kiểm tra lại trạng thái khi khởi động hoặc khi bạn mở lại ứng dụng đang chạy nền</string>
+    <string name="agreement_risk">Quyền root có thể ảnh hưởng đến hệ thống và dữ liệu. Hãy sao lưu dữ liệu quan trọng trước khi cấp quyền\nBạn có thể thu hồi quyền hoặc tắt mô-đun bất cứ lúc nào trong ứng dụng quản lý tương ứng</string>
+    <string name="agreement_local_title">Dữ liệu trên thiết bị</string>
+    <string name="agreement_local">Ứng dụng đọc thông tin thiết bị, hệ thống và biểu tượng ứng dụng ngay trên thiết bị để hiển thị thông tin chi tiết và lối tắt đến các tính năng\nMục thông tin pin có thể hiển thị số sê-ri của pin và chip. Hãy che các số này trước khi chia sẻ ảnh chụp màn hình\nỨng dụng chỉ đưa nội dung đã chọn vào bộ nhớ tạm của hệ thống sau khi bạn xác nhận sao chép</string>
+    <string name="agreement_storage">Tùy chọn giao diện, bố cục, tiến trình kích hoạt và lịch sử tìm kiếm được lưu trên thiết bị\nBạn có thể xóa lịch sử trên trang tìm kiếm hoặc xóa dữ liệu ứng dụng trong phần cài đặt hệ thống để đặt lại các tùy chọn trên thiết bị</string>
+    <string name="agreement_network_title">Kết nối mạng và cập nhật</string>
+    <string name="agreement_network">Ứng dụng truy cập GitHub khi kiểm tra hoặc tải bản cập nhật, tải ảnh đại diện của người đóng góp và danh sách người ủng hộ\nNhà cung cấp dịch vụ có thể nhận thông tin trong yêu cầu, chẳng hạn như địa chỉ IP\nTheo mặc định, ứng dụng không kiểm tra bản cập nhật khi khởi động. Bạn cần xác nhận cài đặt trong trình cài đặt hệ thống\nKhi mở liên kết bên ngoài, chính sách quyền riêng tư của dịch vụ tương ứng sẽ được áp dụng</string>
+    <string name="agreement_rights_title">Giấy phép và ghi công</string>
+    <string name="agreement_rights">Mã nguồn riêng của OruviaX được phát hành theo giấy phép GNU AGPL v3. Dự án kế thừa một phần thiết kế và mã nguồn của ONextBox\nMã nguồn và tài nguyên của bên thứ ba giữ nguyên thông tin ghi công và giấy phép tương ứng\nĐể xem tác giả, nguồn và giấy phép, hãy mở mục “Thỏa thuận và tài liệu tham khảo” trong phần “Giới thiệu”</string>
+    <string name="agreement_source">Trang chủ dự án</string>
+    <string name="agreement_license">Toàn văn giấy phép</string>
+    <string name="agreement_group_module">Mô-đun và framework</string>
+    <string name="agreement_group_indirect">Thư viện phụ thuộc gián tiếp</string>
+</resources>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="launcher_ios_motion_enable">启用应用转场</string>
+    <string name="launcher_ios_motion_title">iOS 27 风格应用转场</string>
+    <string name="launcher_ios_motion_summary">打开应用时从图标展开，退出时让窗口收回图标</string>
+    <string name="launcher_ios_shape_group">窗口轮廓</string>
+    <string name="launcher_ios_genie">跟随图标形变</string>
+    <string name="launcher_ios_genie_summary">窗口轮廓随图标位置变化，图标和窗口在转场中连贯交接</string>
+    <string name="launcher_ios_opening_apps">启动时形变</string>
+    <string name="launcher_ios_closing_apps">退出时形变</string>
+    <string name="launcher_ios_bend">弯曲幅度</string>
+    <string name="launcher_ios_droplet_corners">动态窗口圆角</string>
+    <string name="launcher_ios_droplet_corners_summary">窗口在展开和收回时平滑改变圆角大小</string>
+    <string name="launcher_ios_widgets">小组件转场形变</string>
+    <string name="launcher_ios_widgets_summary">从桌面小组件打开或返回时也应用曲面转场与对应弹性</string>
+    <string name="launcher_ios_static_wallpaper">保持壁纸静止</string>
+    <string name="launcher_ios_static_wallpaper_summary">打开和退出应用时不放大或缩小桌面壁纸</string>
+    <string name="launcher_ios_motion_apps">转场速度与弹性</string>
+    <string name="launcher_ios_open_speed">启动转场速度</string>
+    <string name="launcher_ios_close_speed">退出转场速度</string>
+    <string name="launcher_ios_bounce">回桌面时回弹</string>
+    <string name="launcher_ios_bounce_summary">上滑返回桌面时，让窗口在收进图标的位置轻弹一下</string>
+    <string name="launcher_ios_bounce_strength">回弹力度</string>
+    <string name="launcher_ios_timing_group">播放倍率</string>
+    <string name="launcher_ios_slow_motion">转场时长倍率</string>
+</resources>

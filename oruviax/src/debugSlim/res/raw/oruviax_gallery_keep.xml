@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- GalleryHost runs in the target process. These app resources are referenced only by androidTest. -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@drawable/ic_day_night,@string/confirm,@string/close" />

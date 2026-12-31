@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="coui_open_17_bottom_bar_expand">Mở rộng thanh điều hướng</string>
+    <string name="coui_open_17_switch_loading">Đang tải</string>
+    <string name="coui_open_17_restore">Khôi phục</string>
+    <string name="coui_open_17_default">Mặc định</string>
+</resources>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desk_folder">폴더</string>
+    <string name="desk_rename">이름 변경</string>
+    <string name="desk_done">완료</string>
+    <string name="desk_multi">다중 선택</string>
+    <string name="desk_all">모두 선택</string>
+    <string name="desk_none">선택 해제</string>
+    <string name="desk_group">폴더 만들기</string>
+    <string name="desk_larger">확대</string>
+    <string name="desk_smaller">축소</string>
+    <string name="desk_folder_larger">폴더 확대</string>
+    <string name="desk_folder_smaller">폴더 축소</string>
+    <string name="desk_folder_open">폴더 열기</string>
+    <string name="desk_four">2×2 격자 폴더 버튼</string>
+    <string name="desk_nine">3×3 격자 폴더 버튼</string>
+    <string name="desk_featured">계층적 격자 폴더 버튼</string>
+    <string name="desk_dissolve">폴더 해제</string>
+    <string name="desk_customise">아이콘 및 레이아웃</string>
+    <string name="desk_reset_layout">홈 화면 레이아웃 초기화</string>
+    <string name="desk_reset_layout_detail">기능 페이지를 기본 레이아웃으로 되돌릴까요? 모든 폴더가 해제되고 아이콘은 한 칸 크기로 돌아가 기본 순서로 정렬됩니다</string>
+    <string name="desk_reset_confirm">초기화</string>
+    <string name="desk_width">캔버스 너비</string>
+    <string name="desk_columns">%1$d열</string>
+    <string name="desk_icon_size">아이콘 크기</string>
+    <string name="desk_radius">모서리 둥글기</string>
+    <string name="desk_label_size">아이콘 이름 글자 크기</string>
+    <string name="desk_hide_labels">아이콘 이름 숨기기</string>
+    <string name="desk_open">열기</string>
+    <string name="desk_open_app">앱 열기</string>
+    <string name="desk_restart_scope">적용 대상 앱 다시 시작</string>
+    <string name="desk_app_info">앱 정보</string>
+    <string name="desk_dissolve_detail">폴더를 해제하면 폴더 안의 아이콘이 기능 탭으로 이동합니다</string>
+    <string name="desk_folder_style">폴더 스타일</string>
+    <string name="desk_resize">크기 조절</string>
+    <string name="desk_rect">둥근 사각형</string>
+    <string name="desk_superellipse">초타원</string>
+    <string name="desk_circle">원형</string>
+    <string name="desk_effects">시각 효과</string>
+    <string name="desk_folder_blur">폴더 흐림 효과</string>
+    <string name="desk_folder_light">폴더 조명 효과</string>
+    <string name="desk_icon_glow">아이콘 광채</string>
+    <string-array name="desk_demo_labels">
+        <item>카메라</item>
+        <item>날씨</item>
+        <item>시계</item>
+        <item>도구</item>
+        <item>사진</item>
+        <item>메모</item>
+        <item>메시지</item>
+        <item>메일</item>
+        <item>달력</item>
+        <item>음악</item>
+    </string-array>
+</resources>

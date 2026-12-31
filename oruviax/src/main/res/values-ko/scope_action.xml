@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_restart_all_scope_title">모든 범위 다시 시작</string>
+    <string name="feature_restart_all_scope_confirm_title">모든 범위를 다시 시작하시겠습니까?</string>
+    <string name="launcher_restart_title">적용 대상 앱을 다시 시작할까요?</string>
+    <string name="launcher_restart_summary">다음 앱을 종료합니다. 다시 시작할 때 모듈 설정을 불러옵니다.\n\n%1$s</string>
+    <string name="restart_scope_entry">%1$s (%2$s)</string>
+    <string name="launcher_restart_accept">다시 시작</string>
+    <string name="launcher_restart_requested">다시 시작을 요청했습니다</string>
+    <string name="launcher_restart_failed">다시 시작할 수 없습니다. 루트 권한과 모듈 적용 범위를 확인하세요.</string>
+    <string name="desk_reoptimize_scope">다시 최적화</string>
+    <string name="feature_reoptimize_all_scope_title">모든 적용 범위 다시 최적화</string>
+    <string name="feature_reoptimize_all_scope_confirm_title">모든 적용 범위를 다시 최적화할까요?</string>
+    <string name="scope_reoptimize_title">적용 대상 앱을 다시 최적화할까요?</string>
+    <string name="scope_reoptimize_summary">다음 앱의 로컬 컴파일 프로필을 삭제한 후 앱을 다시 최적화합니다.\n\n%1$s</string>
+    <string name="scope_reoptimize_running">다시 최적화하는 중…</string>
+    <string name="scope_reoptimize_done">다시 최적화했습니다</string>
+    <string name="scope_reoptimize_partial">앱 %1$d개를 다시 최적화했고 %2$d개는 실패했습니다</string>
+    <string name="scope_reoptimize_failed">다시 최적화할 수 없습니다. 루트 권한과 모듈 적용 범위를 확인하세요.</string>
+</resources>

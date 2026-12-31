@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dev_permissions">Разрешения приложения</string>
+    <string name="dev_permission_settings">Настройки разрешений</string>
+    <string name="dev_notifications">Настройки уведомлений</string>
+    <string name="dev_permission_count">Разрешено %1$d из %2$d</string>
+    <string name="dev_granted">Разрешено</string>
+    <string name="dev_denied">Запрещено</string>
+    <string name="dev_permission_error">Разрешения недоступны</string>
+    <string name="dev_bundle">Экспорт диагностики</string>
+    <string name="dev_bundle_notice">Сведения об устройстве и фреймворке, настройки, журналы и отчёты о сбоях. Проверьте перед отправкой</string>
+    <string name="dev_export_zip">Экспорт ZIP</string>
+    <string name="dev_bundle_busy">Экспорт…</string>
+    <string name="dev_bundle_done">Архив сохранён</string>
+    <string name="dev_bundle_error">Ошибка экспорта</string>
+</resources>

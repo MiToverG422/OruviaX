@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="agreement_accept">内容を読み、同意します</string>
+    <string name="agreement_updated">最終更新 %1$s</string>
+    <string name="agreement_lead">OruviaX は、端末情報の確認や画面のカスタマイズができる、広告のない無料のツールです\nご自身に管理権限がある端末でのみご利用ください</string>
+    <string name="agreement_access_title">有効化と権限</string>
+    <string name="agreement_access">初めて有効化する際は、ルート権限の確認と、対応する Xposed フレームワーク（API 102 以上）への接続が必要です\n選択したスコープに応じて、モジュールはランチャー、システムアプリ、システム UI、Android フレームワークで動作します\n各機能は初期設定ではオフです。設定はフレームワークが端末に保存します\n有効化後はアプリの起動時やフォアグラウンドに戻ったときに状態を再確認します</string>
+    <string name="agreement_risk">ルート権限を使用すると、システムやデータに影響が及ぶ可能性があります。権限を付与する前に重要なデータをバックアップしてください\n権限の取り消しやモジュールの無効化は、それぞれの管理アプリからいつでも行えます</string>
+    <string name="agreement_local_title">端末内のデータ</string>
+    <string name="agreement_local">端末の詳細や各機能のアイコンを表示するため、端末上で機種やシステム、アプリのアイコンに関する情報を読み取ります\nバッテリーの詳細には、バッテリーとバッテリー IC のシリアル番号が表示されることがあります。スクリーンショットを共有する前に、これらの番号を隠してください\n選択した内容は、コピーを確定した場合にのみシステムのクリップボードに書き込まれます</string>
+    <string name="agreement_storage">外観、レイアウト、有効化の進捗状況、検索履歴は端末内に保存されます\n検索画面で履歴を削除できます\n端末内の設定をリセットするには、システム設定からアプリのデータを消去してください</string>
+    <string name="agreement_network_title">通信とアップデート</string>
+    <string name="agreement_network">アップデートの確認やダウンロード、貢献者のプロフィール画像や寄付者一覧の読み込みの際に GitHub に接続します\nサービス提供者には IP アドレスなどのリクエスト情報が送信される場合があります\n起動時のアップデート確認は初期設定でオフになっています。インストールにはシステム画面での確認が必要です\n外部リンクを開いた後は、リンク先のサービスのプライバシーポリシーが適用されます</string>
+    <string name="agreement_rights_title">ライセンスとクレジット</string>
+    <string name="agreement_rights">OruviaX 独自のコードには GNU AGPL v3 が適用されます。デザインと実装の一部は ONextBox から引き継いでいます\n第三者のコードや素材には、それぞれの著作権表示とライセンスが適用されます\n作者、出典、ライセンスの詳細は「このアプリについて」の「契約書および参考資料」をご覧ください</string>
+    <string name="agreement_source">プロジェクトのホームページ</string>
+    <string name="agreement_license">ライセンス全文</string>
+    <string name="agreement_group_module">モジュールとフレームワーク</string>
+    <string name="agreement_group_indirect">間接的な依存関係</string>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="coui_blur_enable">true</bool>
+    <bool name="is_immersive_theme">false</bool>
+</resources>

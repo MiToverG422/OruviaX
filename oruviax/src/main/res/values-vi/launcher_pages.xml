@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desktop_category_pages">Màn hình bên trái và các trang</string>
+    <string name="feature_group_minus_one">Trừ một trang</string>
+    <string name="event_page_tool_title">Trừ công cụ tùy chỉnh một trang</string>
+    <string name="event_page_tool_summary">Thay đổi hành vi của trang bên trái màn hình chính trên OxygenOS và ColorOS bản quốc tế</string>
+    <string name="event_shelf_option">Kệ</string>
+    <string name="event_disable_option">Vô hiệu hóa</string>
+    <string name="event_default_option">Mặc định</string>
+    <string name="launcher_group_pages">Trang màn hình chính</string>
+    <string name="launcher_rightmost_categories">Thư viện ứng dụng kiểu iOS (thử nghiệm)</string>
+    <string name="launcher_rightmost_categories_summary">Vuốt tiếp sang trái từ trang màn hình chính cuối cùng để mở Thư viện ứng dụng. Hỗ trợ chế độ tiêu chuẩn và ngăn kéo. Tính năng này hiện chưa hoàn thiện</string>
+</resources>

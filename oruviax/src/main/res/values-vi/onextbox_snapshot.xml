@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ONextBox ee2d691, values-vi/strings.xml. Preserve the original wording. -->
+<resources>
+    <string name="onextbox_references_title">Thỏa thuận và tài liệu tham khảo</string>
+    <string name="onextbox_agreements_activation_section">Thỏa thuận và thông báo kích hoạt</string>
+    <string name="onextbox_agreement_terms_title">Điều khoản và thông báo tính năng có rủi ro cao</string>
+    <string name="onextbox_agreement_terms_summary">Hiểu các rủi ro khi thay đổi cài đặt hệ thống và hành vi ứng dụng</string>
+    <string name="onextbox_agreement_privacy_title">Thông báo về quyền riêng tư và xử lý dữ liệu</string>
+    <string name="onextbox_agreement_privacy_summary">Biết dữ liệu thiết bị nào được đọc, lưu trữ và gửi khi được yêu cầu</string>
+    <string name="onextbox_agreement_privileged_title">Thông báo đặc quyền Root và LSPosed</string>
+    <string name="onextbox_agreement_privileged_summary">Đặc quyền cao có thể sửa đổi dữ liệu hệ thống và đưa vào các quy trình có phạm vi</string>
+    <string name="onextbox_agreement_esim_title">eSIM và thỏa thuận bảo mật mạng</string>
+    <string name="onextbox_agreement_esim_summary">Không bao giờ sử dụng các tính năng này để lừa đảo, lạm dụng danh tính hoặc truy cập trái phép</string>
+    <string name="onextbox_agreement_licenses_title">Phần mềm và giấy phép nguồn mở</string>
+    <string name="onextbox_agreement_licenses_summary">ONextBox và các thành phần bên thứ ba vẫn có giấy phép riêng của họ</string>
+    <string name="onextbox_agreement_authorization_title">Quyền sở hữu và tính đủ điều kiện của thiết bị</string>
+    <string name="onextbox_agreement_authorization_summary">Điều này chỉ xác nhận quyền sử dụng thiết bị và tài khoản của bạn; nó không cấp thêm quyền</string>
+    <string name="onextbox_references_ui_section">Giao diện người dùng và khung tương tác</string>
+    <string name="onextbox_reference_onextbox_coui_title">Trình bổ trợ COUI 17.0.1</string>
+    <string name="onextbox_references_feature_section">Tài liệu tham khảo tính năng được chọn</string>
+    <string name="onextbox_references_library_section">Thư viện và khung</string>
+    <string name="onextbox_reference_androidx_summary">Dự án mã nguồn mở Android · Apache-2.0</string>
+    <string name="onextbox_reference_androidx_palette_summary">AndroidX · Apache-2.0</string>
+    <string name="onextbox_references_development_section">Công cụ phát triển và thử nghiệm</string>
+    <string name="onextbox_reference_junit_summary">Nhóm JUnit · EPL-1.0</string>
+    <string name="onextbox_reference_espresso_summary">AndroidX · Apache-2.0</string>
+</resources>

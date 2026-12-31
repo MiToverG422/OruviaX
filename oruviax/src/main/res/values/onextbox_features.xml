@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ONextBox ee2d691, values/strings.xml. Feature grid labels in launcher order. -->
+<resources>
+    <string name="onextbox_section_system_desktop">System desktop</string>
+    <string name="onextbox_section_lsp">System interface</string>
+    <string name="onextbox_tab_settings">Settings</string>
+    <string name="onextbox_feature_permission_manager_title">Permission Manager</string>
+    <string name="onextbox_phone_manager_title">Phone Manager</string>
+    <string name="onextbox_secure_pay_title">Secure Payment</string>
+    <string name="onextbox_game_assistant_title">Game Assistant</string>
+    <string name="onextbox_theme_store_title">Theme Store</string>
+    <string name="onextbox_camera_page_title">Camera</string>
+    <string name="onextbox_gallery_page_title">Photos</string>
+    <string name="onextbox_multiapp_page_title">App cloning</string>
+    <string name="onextbox_oshare_title">Share</string>
+    <string name="onextbox_ota_page_title">Software update</string>
+    <string name="onextbox_feature_file_manager_title">File Manager</string>
+    <string name="onextbox_battery_page_title">Battery</string>
+    <string name="onextbox_traffic_page_title">Traffic management</string>
+    <string name="onextbox_keyboard_page_title">Xiaobu Keyboard</string>
+    <string name="onextbox_browser_page_title">Browser</string>
+    <string name="onextbox_weather_page_title">Weather</string>
+    <string name="onextbox_photopicker_page_title">Photos and videos</string>
+    <string name="onextbox_engineer_page_title">Engineer mode</string>
+    <string name="onextbox_pictorial_page_title">Lock Screen Magazine</string>
+    <string name="onextbox_feature_wallpapers_title">Wallpapers &amp; personalization</string>
+    <string name="onextbox_feature_mobile_network_title">Mobile network</string>
+    <string name="onextbox_feature_aod_enhance_title">AOD</string>
+    <string name="onextbox_feature_screenshot_title">Screenshots</string>
+    <string name="onextbox_feature_screen_recording_title">Screen recording</string>
+    <string name="onextbox_feature_assistant_title">Smart assistant</string>
+    <string name="onextbox_feature_translation_title">Translation</string>
+    <string name="onextbox_sidebar_page_title">Smart Sidebar</string>
+    <string name="onextbox_installer_cleanup_title">App installer</string>
+    <string name="onextbox_package_installer_title">Package installer</string>
+    <string name="onextbox_feature_android_system_title">Android System</string>
+    <string name="onextbox_feature_esim_title" translatable="false">eSIM</string>
+    <string name="onextbox_feature_app_market_title">App Market</string>
+    <string name="onextbox_feature_wallet_title">Wallet and cards</string>
+    <string name="onextbox_feature_quick_app_services_title">Quick App Services</string>
+    <string name="onextbox_feature_group_athena" translatable="false">Athena</string>
+    <string name="onextbox_stdsp_core" translatable="false">StdSP Core</string>
+</resources>

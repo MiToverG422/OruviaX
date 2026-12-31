@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desktop_category_icons">アイコンとフォルダー</string>
+    <string name="custom_icon_size">アイコンサイズ</string>
+    <string name="custom_desktop_icon_size">ホーム画面のアイコンサイズ</string>
+    <string name="custom_desktop_icon_size_restart_summary">ホーム画面のアプリアイコンの大きさを調整します。変更後はランチャーを再起動してください</string>
+    <string name="launcher_icon_interaction_group">アイコン操作</string>
+    <string name="launcher_disable_icon_menu_title">サブメニューを無効化</string>
+    <string name="launcher_disable_icon_menu_summary">アプリアイコンのサブメニューを非表示</string>
+    <string name="launcher_widgets_menu_title">長押しメニューにウィジェットを表示</string>
+    <string name="launcher_widgets_menu_summary">ウィジェットを提供するアプリのアイコン長押しメニューに標準の選択画面への入口を表示</string>
+    <string name="launcher_icon_label_spacing_title">アイコンとラベルの間隔</string>
+    <string name="launcher_icon_label_spacing_summary">アプリアイコンとラベルの間隔を調整します</string>
+    <string name="launcher_icon_label_spacing_offset">間隔オフセット</string>
+    <string name="launcher_group_badges">アイコンバッジ</string>
+    <string name="launcher_group_folder">フォルダ</string>
+    <string name="custom_folder_layout">展開したフォルダーのレイアウト</string>
+    <string name="custom_folder_layout_restart_summary">展開時の列数と行数を調整します。変更後はランチャーを再起動してください</string>
+    <string name="custom_folder_columns">列数</string>
+    <string name="custom_folder_rows">行数</string>
+    <string name="launcher_folder_icon_size">フォルダ内のアイコンサイズ</string>
+    <string name="launcher_folder_return_home">フォルダ内のアプリを閉じたらホームに戻る</string>
+    <string name="launcher_hide_folder_background">フォルダの背景を非表示</string>
+    <string name="launcher_hide_folder_indicator">フォルダのページインジケーターを非表示</string>
+    <string name="launcher_block_folder_indicator_touch">インジケーターのタッチ操作を無効化</string>
+    <string name="launcher_block_folder_indicator_touch_summary">非表示のインジケーター領域へのタッチをフォルダで処理</string>
+    <string name="launcher_hide_shortcut_badge">ショートカットのバッジを非表示</string>
+    <string name="launcher_hide_shortcut_badge_summary">ショートカットアイコンのアプリバッジを隠す</string>
+    <string name="launcher_hide_work_badge">仕事用アプリのバッジを非表示</string>
+    <string name="launcher_hide_work_badge_summary">仕事用アプリのブリーフケースバッジを隠す</string>
+    <string name="launcher_hide_clone_badge">複製アプリのバッジを非表示</string>
+    <string name="launcher_hide_clone_badge_summary">複製アプリのアイコンバッジを隠す</string>
+    <string name="launcher_hide_update_dot">アプリのインストール／更新ドットを非表示</string>
+    <string name="launcher_hide_update_dot_summary">新規インストール・更新後のアプリ名の横のドットを隠す</string>
+    <string name="launcher_colorful_notification_dot">カラフルな通知ドット</string>
+    <string name="launcher_colorful_notification_dot_summary">通知ドットと数字バッジを各アプリのアイコンのメインカラーで表示する</string>
+    <string name="launcher_notification_dot_shadow">通知ドットの影</string>
+    <string name="launcher_notification_dot_shadow_summary">AOSP が通知ドットの下に描く影を復元する</string>
+    <string name="launcher_unlimited_folder_input">フォルダの入力制限を解除</string>
+    <string name="launcher_unlimited_folder_input_summary">フォルダ名の文字数制限を解除</string>
+</resources>

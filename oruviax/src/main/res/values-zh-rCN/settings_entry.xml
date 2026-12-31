@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_system_entry">入口</string>
+    <string name="setting_settings_home_entry">设置图示</string>
+    <string name="setting_settings_home_entry_summary">设置模块入口在系统设置中的位置</string>
+    <string name="setting_settings_home_entry_save_failed">无法保存设置，请检查 Xposed 框架连接后重试</string>
+    <string name="setting_settings_home_entry_disabled">禁用</string>
+    <string name="setting_settings_home_entry_top">顶部</string>
+    <string name="setting_settings_home_entry_middle">中部</string>
+    <string name="setting_settings_home_entry_bottom">底部</string>
+    <string name="setting_settings_home_entry_style">图示样式</string>
+    <string name="setting_settings_home_entry_style_system">默认</string>
+    <string name="setting_settings_home_entry_style_app">App 图标</string>
+    <string name="setting_hide_module_icon">隐藏模块 App 图标</string>
+    <string name="setting_hide_module_icon_failed">无法修改桌面图标显示状态</string>
+</resources>

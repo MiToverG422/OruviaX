@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_group_recent_tasks">Recent tasks</string>
+    <string name="launcher_group_app_management">App management</string>
+    <string name="hide_recent_apps_title">Hide App from Recent Task List</string>
+    <string name="hide_recent_apps_summary">Hide recent-task cards for selected apps; split-screen groups are hidden together</string>
+    <string name="launcher_swipe_gesture_group">Swipe-up gestures</string>
+    <string name="launcher_swipe_top_title">Simplify the swipe-up top area</string>
+    <string name="launcher_swipe_top_summary">Remove the split-screen entry and hide controls in the top gesture area, with a wider floating-window trigger area</string>
+    <string name="launcher_float_trigger_width">Floating-window trigger width</string>
+    <string name="launcher_group_recent_interaction">Display and interaction</string>
+    <string name="launcher_recent_memory">Unlock recent-task memory display</string>
+    <string name="launcher_disable_previous_task_auto_focus">Disable auto-switch to the previous task</string>
+    <string name="launcher_recent_icon_app_details">Long-press app icons to open app details</string>
+    <string name="launcher_old_clear_button">Old recent-task clear button</string>
+    <string name="launcher_hide_clear_button">Hide recent-task clear button</string>
+    <string name="feature_recent_task_radius_title">Recent task card corner radius</string>
+    <string name="feature_recent_task_radius_label">Corner radius</string>
+    <string name="feature_slider_current_default">System default</string>
+    <string name="feature_slider_reset">Restore system default</string>
+</resources>

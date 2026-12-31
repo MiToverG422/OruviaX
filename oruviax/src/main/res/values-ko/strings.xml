@@ -1,0 +1,490 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Navigation -->
+    <string name="tab_features">기능</string>
+    <string name="tab_home">홈</string>
+    <string name="tab_about">앱 정보</string>
+    <string name="app_settings">앱 설정</string>
+    <string name="app_settings_general">일반</string>
+    <string name="setting_app_language">앱 언어</string>
+    <string name="language_system">시스템 설정 따르기</string>
+    <!-- Home -->
+    <string name="home_view_update">업데이트 보기</string>
+    <string name="home_card_show_hybrid">혼합형 카드로 전환</string>
+    <string name="home_card_show_classic">클래식 카드로 전환</string>
+    <string name="home_support_notice_title">지원 시스템 변경 안내</string>
+    <string name="home_support_notice_summary">현재 ColorOS 17 지원을 우선합니다.</string>
+    <string name="home_support_notice_dismiss">닫고 다시 표시하지 않기</string>
+    <string name="home_info_root">루트 상태</string>
+    <string name="home_status_lsp">LSPosed 상태</string>
+    <string name="home_status_root_missing">루트 액세스 권한이 부여되지 않았습니다</string>
+    <string name="home_status_root_granted">루트 액세스 권한이 부여되었습니다</string>
+    <string name="lsp_status_checking">확인 중…</string>
+    <string name="lsp_status_module_disabled">모듈은 LSPosed에서 활성화되지 않습니다</string>
+    <string name="lsp_status_ready">준비됨</string>
+    <string name="lsp_status_unknown">활성화 상태를 확인할 수 없음</string>
+    <string name="home_info_region">국가/지역</string>
+    <string name="home_info_android_api">안드로이드 / API</string>
+    <string name="home_dash_android_api_format">안드로이드 %1$s / API %2$d</string>
+    <string name="home_android_easter_egg">Android %1$d 이스터 에그</string>
+    <string name="info_device_model">장치 모델</string>
+    <string name="home_info_system_version">시스템 버전</string>
+    <string name="home_info_system_architecture">시스템 아키텍처</string>
+    <string name="home_info_system_fingerprint">시스템 지문</string>
+    <string name="home_info_kernel_version">커널 버전</string>
+    <string name="home_info_unknown">알 수 없음</string>
+    <string name="home_copy_title">%1$s 항목을 복사할까요?</string>
+    <string name="home_copy_action">복사</string>
+    <string name="home_copy_failed">복사하지 못했습니다. 다시 시도하세요</string>
+    <string name="feature_updates_device">기기 상세 정보</string>
+    <string name="device_details_summary">배터리, 메모리, 저장 장치 및 디스플레이</string>
+    <string name="home_region_europe">유럽</string>
+    <string name="home_region_latam">라틴 아메리카</string>
+    <string name="home_region_mea">중동 및 아프리카</string>
+    <string name="home_region_global">글로벌</string>
+    <!-- Device -->
+    <string name="feature_esim_diag_yes">예</string>
+    <string name="battery_health_status_label">건강 상태</string>
+    <string name="battery_health_good">양호</string>
+    <string name="battery_health_overheat">과열</string>
+    <string name="battery_health_dead">손상</string>
+    <string name="battery_health_over_voltage">과전압</string>
+    <string name="battery_health_failure">오류</string>
+    <string name="battery_health_cold">저온</string>
+    <string name="diagnostics_loading">불러오는 중…</string>
+    <string name="device_missing_permission">제공되지 않거나 현재 권한으로 읽을 수 없음</string>
+    <string name="device_unknown_hardware">알 수 없음 (데이터 없음 또는 접근 권한 없음)</string>
+    <string name="common_yes">예</string>
+    <string name="common_no">아니요</string>
+    <string name="device_raw_date">%1$s (원시 값, 날짜 형식 확인 안 됨)</string>
+    <string name="device_raw_code">%1$s (드라이버 원시 코드)</string>
+    <string name="device_source_ac">AC 충전기</string>
+    <string name="device_source_wireless">무선</string>
+    <string name="device_source_dock">도크</string>
+    <string name="device_source_none">연결되지 않음</string>
+    <string name="device_battery_serial">배터리 일련번호</string>
+    <string name="device_battery_ic_serial">배터리 IC 일련번호 (드라이버)</string>
+    <string name="device_battery_manufacture_date">배터리 제조일</string>
+    <string name="device_battery_first_use">최초 사용일</string>
+    <string name="device_cell_manufacturer">배터리 셀 제조사</string>
+    <string name="device_battery_system_model">시스템이 보고한 배터리 모델</string>
+    <string name="device_battery_type">배터리 종류 (드라이버 식별자)</string>
+    <string name="device_battery_chemistry">배터리 화학 종류</string>
+    <string name="device_battery_chem_id">배터리 셀 화학 ID</string>
+    <string name="device_gauge_model">배터리 잔량 측정 칩 모델</string>
+    <string name="device_gauge_vendor">잔량 측정 칩 제조사 ID</string>
+    <string name="device_gauge_type">잔량 측정 칩 종류 코드</string>
+    <string name="device_battery_auth">배터리 인증 (드라이버 보고)</string>
+    <string name="device_auth_pass">통과</string>
+    <string name="device_auth_fail">실패</string>
+    <string name="device_battery_part_status">배터리 부품 상태 (시스템)</string>
+    <string name="device_part_original">출고 시 부품</string>
+    <string name="device_part_replaced">교체된 부품</string>
+    <string name="device_battery_soh">배터리 성능 SOH (시스템 / 드라이버)</string>
+    <string name="device_battery_ui_soh">화면 표시 성능 (드라이버)</string>
+    <string name="device_battery_cycles">완전 충전 사이클 수</string>
+    <string name="device_battery_ui_cycles">화면 표시 사이클 수 (드라이버 필드)</string>
+    <string name="device_battery_fcc">현재 완전 충전 용량 FCC</string>
+    <string name="device_battery_design">설계 용량 (드라이버 보고)</string>
+    <string name="device_battery_rated">정격 용량 (시스템 설정)</string>
+    <string name="device_battery_typical">일반 용량 (시스템 설정)</string>
+    <string name="device_battery_ratio">추정 용량 비율 (FCC ÷ 설계 용량)</string>
+    <string name="device_battery_system_fcc">시스템 완전 충전 용량</string>
+    <string name="device_battery_system_design">시스템 설계 용량</string>
+    <string name="device_battery_qmax">화학 용량 Qmax (드라이버 보고)</string>
+    <string name="device_battery_rm">남은 용량 (드라이버 RM)</string>
+    <string name="device_battery_charge_counter">남은 전하량 (시스템 카운터)</string>
+    <string name="device_battery_used_flag">사용 여부 플래그 (드라이버 원시 값)</string>
+    <string name="device_battery_present">배터리 존재 여부</string>
+    <string name="device_battery_level">현재 배터리 잔량</string>
+    <string name="device_battery_status">충전 상태</string>
+    <string name="device_status_charging">충전 중</string>
+    <string name="device_status_discharging">방전 중</string>
+    <string name="device_status_not_charging">충전하지 않음</string>
+    <string name="device_status_full">완전히 충전됨</string>
+    <string name="device_battery_power_source">전원 공급원</string>
+    <string name="device_battery_temperature">배터리 온도</string>
+    <string name="device_battery_voltage">배터리 전압</string>
+    <string name="device_battery_ocv">개방 회로 전압 (드라이버 추정)</string>
+    <string name="device_battery_current">순간 전류</string>
+    <string name="device_battery_average_current">평균 전류 (시스템 보고)</string>
+    <string name="device_battery_power">배터리 순간 전력 (전압 × 전류 추정)</string>
+    <string name="device_battery_energy">남은 에너지 (시스템 카운터)</string>
+    <string name="device_battery_min_voltage">최소 설계 전압</string>
+    <string name="device_battery_undervoltage">저전압 임계값 (드라이버 보고)</string>
+    <string name="device_battery_gauge_voltage">잔량 측정 칩 전압</string>
+    <string name="device_usb_online">USB 전원 연결됨</string>
+    <string name="device_usb_type">USB 전원 종류</string>
+    <string name="device_usb_voltage">USB 입력 전압</string>
+    <string name="device_usb_current">USB 입력 전류</string>
+    <string name="device_usb_power">USB 입력 전력 (전압 × 전류 추정)</string>
+    <string name="device_input_current_max">입력 전류 한도</string>
+    <string name="device_input_voltage_max">입력 전압 한도</string>
+    <string name="device_input_power_max">입력 전력 한도 (전압 × 전류)</string>
+    <string name="device_usb_current_limit">입력 전류 제한 (USB 드라이버)</string>
+    <string name="device_fast_charging">고속 충전 상태 (드라이버)</string>
+    <string name="device_vooc_active">VOOC 충전 중</string>
+    <string name="device_pps_active">PPS 충전 중</string>
+    <string name="device_adapter_power">충전기 전력 (드라이버 보고)</string>
+    <string name="device_charging_capability">기기가 지원하는 충전 전력 (드라이버 보고)</string>
+    <string name="device_charging_technology">충전 기술 코드</string>
+    <string name="device_charging_protocol">충전 프로토콜 코드</string>
+    <string name="device_wireless_online">무선 전원 연결됨</string>
+    <string name="device_time_to_full">완전 충전까지 남은 시간 (시스템 추정)</string>
+    <string name="device_minutes_estimate">약 %1$d분</string>
+    <string name="device_battery">배터리</string>
+    <string name="device_battery_summary">배터리 잔량, 상태, 충전 및 제조 정보</string>
+    <string name="device_memory">메모리 및 저장 장치</string>
+    <string name="device_memory_summary">RAM, 저장 장치 사양 및 사용 가능한 공간</string>
+    <string name="device_screen">화면</string>
+    <string name="device_screen_summary">패널, 해상도, 주사율 및 색상</string>
+    <string name="device_refresh">기기 정보 새로고침</string>
+    <string name="device_updated">%1$s 업데이트</string>
+    <string name="device_battery_updated">%1$s 업데이트 · 이 페이지에서 배터리 데이터를 30초마다 갱신</string>
+    <string name="device_ram_section">메모리 (RAM)</string>
+    <string name="device_storage_section">저장 장치</string>
+    <string name="device_driver_type">종류 (드라이버 보고)</string>
+    <string name="device_manufacturer">제조사</string>
+    <string name="device_ram_chip">메모리 칩 정보 (드라이버 보고)</string>
+    <string name="device_ram_total">시스템이 인식하는 총용량</string>
+    <string name="device_ram_usage">사용 가능 / 사용 중</string>
+    <string name="device_type">종류</string>
+    <string name="device_vendor_id">제조사 ID: %1$s</string>
+    <string name="device_model">모델</string>
+    <string name="device_ufs_version">UFS 규격 버전</string>
+    <string name="device_firmware">펌웨어 버전</string>
+    <string name="device_storage_capacity">주 저장 장치 논리 단위 용량</string>
+    <string name="device_data_partition">데이터 파티션 총용량 / 사용 가능</string>
+    <string name="device_panel_vendor">디스플레이 제조사</string>
+    <string name="device_touch_vendor_value">%1$s (터치 모듈 보고)</string>
+    <string name="device_panel_vendor_raw">패널 제조사 원시 ID</string>
+    <string name="device_panel_model">패널 모델 / 버전</string>
+    <string name="device_panel_name">패널 이름 (드라이버 보고)</string>
+    <string name="device_panel_material">패널 시리즈 / 발광 소재</string>
+    <string name="device_driver_name_value">%1$s (드라이버 이름)</string>
+    <string name="device_panel_material_unknown">비공개이므로 내부 부품 번호로 확인할 수 없음</string>
+    <string name="device_display_mode">현재 디스플레이 모드</string>
+    <string name="device_display_supported_modes">지원 해상도 및 주사율</string>
+    <string name="device_display_render_rates">시스템이 지원하는 렌더링 주사율</string>
+    <string name="device_display_density">디스플레이 밀도</string>
+    <string name="device_physical_dpi">물리 DPI (시스템 보고)</string>
+    <string name="device_dpi_axes">가로 %1$.1f / 세로 %2$.1f</string>
+    <string name="device_wide_color">넓은 색 영역</string>
+    <string name="device_support_not_reported">시스템에서 지원 여부를 보고하지 않음</string>
+    <string name="device_color_modes">지원 색상 모드</string>
+    <string name="device_panel_depth">색 영역 범위 / 패널 비트 심도</string>
+    <string name="device_precision_unavailable">시스템에서 공개하지 않아 정확하게 읽을 수 없음</string>
+    <string name="device_hdr_formats">HDR 형식 (현재 모드)</string>
+    <string name="device_type_value">종류 %1$d</string>
+    <string name="device_hdr_luminance">HDR 휘도 (시스템 보고)</string>
+    <string name="device_hdr_luminance_values">최대 %1$s\n최대 평균 %2$s\n최소 %3$s</string>
+    <string name="device_display_capability">디스플레이 기능</string>
+    <string name="device_native_color_mode">기본 모드</string>
+    <string name="device_color_mode_value">모드 %1$d</string>
+    <string name="device_vendor_boe">BOE</string>
+    <string name="device_vendor_tianma">Tianma</string>
+    <string name="device_vendor_samsung">Samsung</string>
+    <string name="device_vendor_csot">CSOT</string>
+    <string name="device_vendor_visionox">Visionox</string>
+    <string name="device_vendor_sharp">Sharp</string>
+    <string name="device_vendor_auo">AUO</string>
+    <plurals name="device_cycles_count">
+        <item quantity="other">%1$d회</item>
+    </plurals>
+    <!-- Features -->
+    <string name="feature_search_hint">기능 검색</string>
+    <string name="feature_search_empty">일치하는 기능 없음</string>
+    <string name="feature_clear">검색 지우기</string>
+    <string name="feature_history">검색 이력</string>
+    <string name="feature_history_clear">검색 이력 모두 지우기</string>
+    <string name="feature_history_remove">검색 이력에서 %1$s 삭제</string>
+    <string name="feature_history_expand">검색 이력 펼치기</string>
+    <string name="feature_history_collapse">검색 이력 접기</string>
+    <string name="main_feature_results">검색 결과 (%1$d)</string>
+    <string name="feature_smart_search">스마트 검색 (%1$d)</string>
+    <!-- Appearance -->
+    <string name="display_theme">디스플레이 및 테마</string>
+    <string name="holidays_and_seasons">기념일 및 계절</string>
+    <string name="season_effects_enabled">기념일 및 계절 효과 사용</string>
+    <string name="season_holidays">기념일</string>
+    <string name="season_new_year">새해</string>
+    <string name="season_new_year_dates">12월 31일~다음 해 1월 3일</string>
+    <string name="season_spring_festival">춘절</string>
+    <string name="season_spring_festival_dates">음력 섣달그믐부터 정월 대보름까지</string>
+    <string name="season_lantern">정월 대보름</string>
+    <string name="season_lantern_dates">음력 1월 15일</string>
+    <string name="season_valentine">밸런타인데이</string>
+    <string name="season_valentine_dates">2월 14일</string>
+    <string name="season_arbor">식목일</string>
+    <string name="season_arbor_dates">3월 12일</string>
+    <string name="season_children">어린이날</string>
+    <string name="season_children_dates">6월 1일</string>
+    <string name="season_dragon_boat">단오</string>
+    <string name="season_dragon_boat_dates">음력 5월 5일</string>
+    <string name="season_qixi">칠석</string>
+    <string name="season_qixi_dates">음력 7월 7일</string>
+    <string name="season_mid_autumn">중추절</string>
+    <string name="season_mid_autumn_dates">음력 8월 13일~17일</string>
+    <string name="season_double_ninth">중양절</string>
+    <string name="season_double_ninth_dates">음력 9월 9일</string>
+    <string name="season_halloween">핼러윈</string>
+    <string name="season_halloween_dates">10월 28일~11월 1일</string>
+    <string name="season_solstice">동지</string>
+    <string name="season_solstice_dates">매년 동지 당일</string>
+    <string name="season_christmas">크리스마스</string>
+    <string name="season_christmas_dates">12월 24일~12월 26일</string>
+    <string name="season_seasons">계절</string>
+    <string name="season_division">계절 구분</string>
+    <string name="season_north">북반구</string>
+    <string name="season_south">남반구</string>
+    <string name="season_solar_terms">24절기</string>
+    <string name="season_now">현재 계절: %1$s</string>
+    <string name="season_spring">봄</string>
+    <string name="season_summer">여름</string>
+    <string name="season_autumn">가을</string>
+    <string name="season_solar_dates">%1$s~다음 해 %2$s</string>
+    <string name="season_dates">%1$s~%2$s</string>
+    <string name="season_solar_hint">절기 날짜는 베이징 시간을 기준으로 하며 입춘, 입하, 입추, 입동 당일에 계절이 바뀝니다</string>
+    <string name="season_none">계절 구분 안 함</string>
+    <string name="season_current">현재 설정은 ‘%1$s’입니다</string>
+    <string name="season_auto_current">현재 구분: %1$s · %2$s</string>
+    <string name="season_winter">겨울</string>
+    <string name="season_effect_amount">효과 개수</string>
+    <string name="season_effect_light">적게</string>
+    <string name="season_effect_default">기본값</string>
+    <string name="season_effect_heavy">많이</string>
+    <string name="season_north_dates">12월 1일~다음 해 2월 말</string>
+    <string name="season_south_dates">6월 1일~8월 31일</string>
+    <string name="season_no_seasons">계절 효과가 자동으로 표시되지 않음</string>
+    <string name="season_auto">자동</string>
+    <string name="season_always_on">항상 켜기</string>
+    <string name="season_always_off">항상 끄기</string>
+    <string name="season_automatic_hint">자동 모드에서는 현지 날짜에 따라 기념일 효과가 표시되고, 선택한 계절 구분에 따라 계절 효과가 표시됩니다</string>
+    <string name="season_manual_hint">같은 종류의 효과에서는 마지막으로 ‘항상 켜기’를 선택한 항목이 이전 선택을 대체합니다</string>
+    <string name="season_restore">기본 설정 복원</string>
+    <string name="appearance_preview">디스플레이 및 테마 미리보기</string>
+    <string name="classic_icon_style">클래식 아이콘 스타일</string>
+    <string name="classic_icon_switch_failed">아이콘을 변경할 수 없습니다. 잠시 후 다시 시도해 주세요.</string>
+    <string name="theme_colors">테마 및 색상</string>
+    <string name="ui_style">인터페이스 스타일</string>
+    <string name="trial_color">맞춤 테마 색상</string>
+    <string name="use_theme">테마 색상 사용</string>
+    <string name="smoother_corners">더 부드러운 둥근 모서리</string>
+    <string name="theme_mode">테마 모드</string>
+    <string name="coui_accent">테마 색조</string>
+    <string name="theme_seed">키 컬러</string>
+    <string name="palette_style">팔레트 스타일</string>
+    <string name="color_spec">색상 사양</string>
+    <string name="feature_page">기능 페이지</string>
+    <string name="feature_background">기능 페이지 배경 효과</string>
+    <string name="bottom_bar">하단 바</string>
+    <string name="bottom_bar_collapse">하단 바 자동 숨기기</string>
+    <string name="bar_hide_labels">하단 바 텍스트 숨기기</string>
+    <string name="gestures">제스처</string>
+    <string name="main_swipe">스와이프로 메인 페이지 전환</string>
+    <string name="main_swipe_hint">좌우로 스와이프하여 탭을 전환하세요</string>
+    <string name="sub_swipe">하위 페이지에서 스와이프로 뒤로 가기</string>
+    <string name="switch_haptics">스위치 진동 피드백</string>
+    <string name="switch_haptics_hint">하단 바 조작에는 적용되지 않습니다</string>
+    <string name="predictive_back_gesture">예측 뒤로 가기 제스처</string>
+    <string name="predictive_back_gesture_desc">뒤로 스와이프할 때 손가락 움직임에 맞춰 이전 화면을 미리 봅니다</string>
+    <string name="visual_effects">질감 효과</string>
+    <string name="visual_blur">배경 흐림</string>
+    <string name="visual_outline">빛나는 윤곽선</string>
+    <string name="animation_blur">애니메이션 흐림</string>
+    <string-array name="theme_modes">
+        <item>시스템 설정 따르기</item>
+        <item>라이트 모드</item>
+        <item>다크 모드</item>
+        <item>Monet · 시스템</item>
+        <item>Monet · 라이트</item>
+        <item>Monet · 다크</item>
+    </string-array>
+    <string-array name="coui_colors">
+        <item>시스템 설정 따르기</item>
+        <item>블루</item>
+        <item>그린</item>
+        <item>퍼플</item>
+        <item>빨간색</item>
+        <item>오렌지</item>
+        <item>옐로우</item>
+    </string-array>
+    <string-array name="theme_seeds">
+        <item>기본값</item>
+        <item>블루</item>
+        <item>그린</item>
+        <item>퍼플</item>
+        <item>옐로우</item>
+        <item>오렌지</item>
+        <item>핑크</item>
+        <item>청록색</item>
+    </string-array>
+    <string-array name="feature_backgrounds">
+        <item>끄기</item>
+        <item>흐르는 글로우</item>
+    </string-array>
+    <string-array name="bar_modes">
+        <item>COUI</item>
+        <item>LiquidGlass</item>
+        <item>기본 하단 바</item>
+        <item>끄기</item>
+    </string-array>
+    <string-array name="collapse_modes">
+        <item>왼쪽으로 접기</item>
+        <item>오른쪽으로 접기</item>
+        <item>아래로 숨기기</item>
+        <item>끄기</item>
+    </string-array>
+    <string-array name="visual_effect_modes">
+        <item>시스템 설정 따르기</item>
+        <item>끄기</item>
+        <item>켜기</item>
+    </string-array>
+    <string name="material_color_spec">색상 사양</string>
+    <string name="material_palette_style">색상 팔레트</string>
+    <string name="material_dynamic">동적 색상</string>
+    <string name="material_dynamic_on">시스템 배경화면의 색상 사용</string>
+    <string name="material_dynamic_off">맞춤 테마 색상 사용</string>
+    <string name="material_palette">테마 색상</string>
+    <string name="material_floating_bar">플로팅 하단 바</string>
+    <string name="material_floating_bar_summary">화면 하단에 플로팅 내비게이션 바 사용</string>
+    <string name="material_haptics">진동 피드백</string>
+    <string name="material_haptics_summary">하단 바에서 탭을 전환할 때 진동</string>
+    <string name="material_switch_icons">스위치 아이콘 표시</string>
+    <string name="material_switch_icons_summary">스위치 손잡이에 켜짐 또는 꺼짐을 나타내는 아이콘 표시</string>
+    <!-- Updates -->
+    <string name="update_options">추가 옵션</string>
+    <string name="update_settings">업데이트 설정</string>
+    <string name="version_label">소프트웨어 버전</string>
+    <string name="version_format">%1$s(%2$s)</string>
+    <string name="new_version">새 버전</string>
+    <string name="release_version">%1$s · %2$s</string>
+    <string name="log_link">릴리스 노트 보기</string>
+    <string name="log_title">출시 노트</string>
+    <string name="loading_release_notes">출시 노트 가져오는 중</string>
+    <string name="release_notes_failed">출시 노트를 가져올 수 없습니다. 이전 화면으로 돌아가서 업데이트를 다시 확인하세요.</string>
+    <string name="no_release_notes">이 버전에 사용 가능한 릴리스 노트가 없습니다</string>
+    <string name="expanded">펼쳐짐</string>
+    <string name="collapsed">접힘</string>
+    <string name="notices">메모</string>
+    <string name="notice_body">1. 다운로드가 끝나면 ‘업데이트 설치’를 탭하고 시스템 설치 화면에서 확인하세요.\n2. 권한을 요청하면 OruviaX의 앱 설치를 허용한 후 돌아와서 ‘업데이트 설치’를 다시 탭하세요.</string>
+    <string name="no_updates">이미 최신 상태입니다</string>
+    <string name="no_matching_release">현재 채널에 일치하는 버전이 없습니다</string>
+    <string name="check">업데이트 확인 중</string>
+    <string name="check_again">다시 확인</string>
+    <string name="check_failed">업데이트를 가져오지 못했습니다</string>
+    <string name="version_available">새 버전 사용 가능</string>
+    <string name="download">다운로드 패키지</string>
+    <string name="download_size">업데이트 다운로드(%1$s)</string>
+    <string name="downloading">업데이트 다운로드 중</string>
+    <string name="download_percent">%1$d%% 다운로드 중</string>
+    <string name="cancel_download">다운로드 취소</string>
+    <string name="downloaded">업데이트 패키지 다운로드 완료</string>
+    <string name="download_failed">다운로드 실패</string>
+    <string name="download_again">다시 다운로드</string>
+    <string name="install">업데이트 설치</string>
+    <string name="startup_summary">앱을 시작할 때 선택한 채널에 새 버전이 있는지 확인합니다</string>
+    <string name="startup_prompt">시작할 때 업데이트 확인</string>
+    <string name="channel">업데이트 채널</string>
+    <string name="build_type">빌드 유형</string>
+    <string name="update_rate_limit">GitHub 요청 한도에 도달했습니다. 나중에 다시 확인하세요.</string>
+    <string name="update_http_failure">GitHub 요청에 실패했습니다(HTTP %1$d). 나중에 다시 시도하세요.</string>
+    <string name="update_network_failure">GitHub에 연결할 수 없습니다. 네트워크 연결을 확인한 후 다시 시도하세요.</string>
+    <string name="update_invalid_response">GitHub 릴리스 정보를 읽을 수 없습니다. 나중에 다시 시도하세요.</string>
+    <string name="update_incomplete_list">릴리스가 너무 많아 현재 채널의 버전을 확인할 수 없습니다.</string>
+    <string name="update_download_error">다운로드가 완료되지 않았습니다. 네트워크 연결과 남은 저장 공간을 확인한 후 다시 시도하세요.</string>
+    <string name="update_storage_unavailable">업데이트 폴더를 만들 수 없습니다. 남은 저장 공간을 확인하세요.</string>
+    <string name="update_size_mismatch">설치 패키지 크기가 일치하지 않습니다. 다시 다운로드하세요.</string>
+    <string name="update_digest_mismatch">설치 패키지의 SHA-256 검증에 실패했습니다. 다시 다운로드하세요.</string>
+    <string name="update_invalid_apk">설치 패키지를 확인할 수 없습니다. 다시 다운로드하세요.</string>
+    <string name="update_wrong_package">설치 패키지 이름이 현재 앱의 패키지 이름과 일치하지 않습니다.</string>
+    <string name="update_version_mismatch">설치 패키지 버전이 릴리스 정보와 일치하지 않습니다.</string>
+    <string name="update_version_not_newer">설치 패키지 버전이 현재 버전과 같거나 더 낮습니다.</string>
+    <string name="update_signer_mismatch">설치 패키지에 서명이 없거나 현재 앱의 서명과 일치하지 않습니다.</string>
+    <string name="update_source_permission">이 출처의 앱 설치를 허용한 후 돌아와서 설치를 다시 탭하세요.</string>
+    <string name="update_source_unavailable">권한 설정 화면을 열 수 없습니다. 시스템 설정에서 이 출처의 앱 설치를 허용하세요.</string>
+    <string name="update_installer_unavailable">시스템 설치 프로그램을 열 수 없습니다.</string>
+    <!-- About -->
+    <string name="about_version">버전: %1$s</string>
+    <string name="about_description">OPlus 시스템 사용자 정의를 위한 도구 상자</string>
+    <string name="info_version">버전</string>
+    <string name="info_package_name">패키지 이름</string>
+    <string name="about_detail_build_time">빌드 시간</string>
+    <string name="about_detail_build_timestamp">빌드 타임스탬프</string>
+    <string name="about_author">작가</string>
+    <string name="about_contributors">기여자</string>
+    <string name="about_contributors_onextbox">ONextBox 기여자</string>
+    <string name="about_contributor_accounts">GitHub@%1$s\nCoolapk@%1$s</string>
+    <string name="about_agreements">약관 및 안내</string>
+    <string name="onextbox_snapshot_entry">ONextBox 약관 및 인용 자료 스냅샷</string>
+    <string name="about_credits">계약 및 참조</string>
+    <string name="about_credits_hint">프로젝트에 사용된 오픈소스 라이브러리, 리소스 및 도구 보기</string>
+    <string name="about_repository">GitHub 저장소</string>
+    <string name="about_repository_hint">OruviaX 소스 코드 및 개발 현황 보기</string>
+    <string name="about_channels_and_groups">채널 및 그룹</string>
+    <string name="about_news_hint">정식 출시 및 공지 사항</string>
+    <string name="about_ci_hint">테스트 버전</string>
+    <string name="about_chat_hint">사용자 토론 및 지원</string>
+    <string name="about_link_unavailable">링크를 열 수 없습니다. 브라우저 설정을 확인하세요.</string>
+    <string name="project_references_ui">UI 및 상호 작용 프레임워크</string>
+    <string name="project_references_features">사용된 라이브러리 및 리소스</string>
+    <string name="project_references_libraries">라이브러리 및 프레임워크</string>
+    <string name="project_references_tools">개발 및 테스트 도구</string>
+    <!-- Common -->
+    <string name="system">시스템 설정 따르기</string>
+    <string name="light">라이트 모드</string>
+    <string name="dark">다크 모드</string>
+    <string name="default_accent">기본값</string>
+    <string name="mint">청록색</string>
+    <string name="violet">붓꽃 보라색</string>
+    <string name="orange">코랄 오렌지</string>
+    <string name="cancel">취소</string>
+    <string name="confirm">확인</string>
+    <string name="close">닫기</string>
+    <string name="back">뒤로</string>
+    <string name="update">소프트웨어 업데이트</string>
+    <string name="intro_greeting">안녕하세요</string>
+    <string name="intro_fresh">새로워졌어요</string>
+    <string name="intro_skip">애니메이션 건너뛰기</string>
+    <string name="intro_start">시작하기</string>
+    <string name="intro_language_title">언어 선택</string>
+    <string name="intro_language_summary">OruviaX에서 사용할 언어를 선택하세요</string>
+    <string name="intro_appearance_title">인터페이스 및 테마</string>
+    <string name="intro_appearance_summary">OruviaX의 인터페이스 스타일과 테마 모드를 선택하세요</string>
+    <string name="intro_unavailable">선택 불가</string>
+    <string name="intro_colors_summary">테마 색상을 선택하거나 배경화면 색상을 사용하세요</string>
+    <string name="intro_oruvia_colors_summary">Oruvia UI의 테마 색상은 빨간색으로 고정됩니다. 아래 슬라이더와 스위치를 사용해 보세요.</string>
+    <string name="intro_icons_title">아이콘 및 배경</string>
+    <string name="intro_icons_summary">앱 아이콘과 기능 페이지 배경을 선택하세요</string>
+    <string name="intro_icon_only_title">앱 아이콘</string>
+    <string name="intro_icon_only_summary">아이콘 스타일을 선택하세요</string>
+    <string name="intro_navigation_title">하단 바 및 제스처</string>
+    <string name="intro_navigation_summary">하단 바 스타일과 스와이프 동작을 설정하세요</string>
+    <string name="intro_monet">Monet 색상</string>
+    <string name="intro_permissions_title">권한 허용</string>
+    <string name="intro_permissions_summary">계속하려면 루트 권한을 확인하고 활성화된 모듈을 프레임워크 서비스에 연결하세요</string>
+    <string name="intro_root_title">루트 권한</string>
+    <string name="intro_root_summary">이 앱이 루트 권한을 얻을 수 있는지만 확인합니다. 권한 요청 창이 나타날 수 있습니다</string>
+    <string name="intro_lsp_title">LSPosed 모듈</string>
+    <string name="intro_lsp_summary">LSPosed에서 OruviaX를 활성화한 후 돌아와 새로고침하세요. 홈 화면 기능을 사용하려면 시스템 런처를 선택하세요. 연결되지 않으면 OruviaX를 다시 시작하세요</string>
+    <string name="access_root_unchecked">탭하여 권한 확인</string>
+    <string name="access_root_denied">권한 없음</string>
+    <string name="access_root_unavailable">su 사용 불가</string>
+    <string name="access_root_timeout">확인 시간 초과</string>
+    <string name="access_root_unknown">권한 확인 불가</string>
+    <string name="access_root_check">루트 권한 확인</string>
+    <string name="access_verify">확인</string>
+    <string name="access_refresh">새로고침</string>
+    <string name="access_lsp_unbound">프레임워크 서비스에 연결되지 않음</string>
+    <string name="access_lsp_old">프레임워크 API 버전이 너무 낮음</string>
+    <string name="access_lsp_connected">연결됨 · API %1$d</string>
+    <string name="access_lsp_detail">%1$s %2$s · API %3$d</string>
+    <string name="access_lsp_explain">여기에는 프레임워크 연결 상태만 표시됩니다. 시스템 런처(com.android.launcher)에서 모듈을 불러왔는지는 확인할 수 없습니다</string>
+    <string name="access_required">루트 권한 확인과 프레임워크 서비스 연결이 필요합니다</string>
+    <string name="access_recheck">다시 확인</string>
+    <string name="access_starting">접근 권한 확인 중…</string>
+    <string name="access_module_description">시스템 런처 전용 OruviaX Xposed 모듈입니다. 폴더 해제 애니메이션 수정 기능은 기본적으로 꺼져 있습니다</string>
+    <string name="intro_finish">완료</string>
+    <string name="intro_next">다음</string>
+    <string name="intro_back">뒤로</string>
+</resources>

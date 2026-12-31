@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_restart_all_scope_title">すべてのスコープを再起動します</string>
+    <string name="feature_restart_all_scope_confirm_title">すべてのスコープを再起動しますか?</string>
+    <string name="launcher_restart_title">対象アプリを再起動しますか？</string>
+    <string name="launcher_restart_summary">次のアプリを停止します。再起動時にモジュールの設定が読み込まれます。\n\n%1$s</string>
+    <string name="restart_scope_entry">%1$s（%2$s）</string>
+    <string name="launcher_restart_accept">再起動</string>
+    <string name="launcher_restart_requested">再起動をリクエストしました</string>
+    <string name="launcher_restart_failed">再起動できませんでした。ルート権限とモジュールのスコープを確認してください。</string>
+    <string name="desk_reoptimize_scope">再最適化</string>
+    <string name="feature_reoptimize_all_scope_title">すべてのスコープを再最適化</string>
+    <string name="feature_reoptimize_all_scope_confirm_title">すべてのスコープを再最適化しますか？</string>
+    <string name="scope_reoptimize_title">対象アプリを再最適化しますか？</string>
+    <string name="scope_reoptimize_summary">次のアプリのローカル コンパイル プロファイルを消去し、アプリを再最適化します。\n\n%1$s</string>
+    <string name="scope_reoptimize_running">再最適化しています…</string>
+    <string name="scope_reoptimize_done">再最適化が完了しました</string>
+    <string name="scope_reoptimize_partial">%1$d 件を再最適化し、%2$d 件に失敗しました</string>
+    <string name="scope_reoptimize_failed">再最適化できませんでした。ルート権限とモジュールのスコープを確認してください。</string>
+</resources>

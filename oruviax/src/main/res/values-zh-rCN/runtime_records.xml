@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="runtime_system_files">系统文件更新</string>
+    <string name="runtime_reloading">正在重新加载</string>
+    <string name="runtime_scope_count">已授权 %1$d 个作用域</string>
+    <string name="runtime_process_info">版本号 %1$d · PID %2$d</string>
+    <string name="runtime_selected">已选 %1$d 个标签</string>
+    <string name="runtime_cache_hit">命中缓存</string>
+    <string name="runtime_cache_miss">已重新解析</string>
+    <string name="runtime_history">历史记录</string>
+</resources>

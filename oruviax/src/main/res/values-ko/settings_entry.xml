@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_system_entry">실행 경로</string>
+    <string name="setting_settings_home_entry">설정 아이콘</string>
+    <string name="setting_settings_home_entry_summary">시스템 설정에서 모듈 바로가기의 위치를 설정합니다</string>
+    <string name="setting_settings_home_entry_save_failed">설정을 저장하지 못했습니다. Xposed 프레임워크 연결을 확인하고 다시 시도해 주세요</string>
+    <string name="setting_settings_home_entry_disabled">사용 안 함</string>
+    <string name="setting_settings_home_entry_top">상단</string>
+    <string name="setting_settings_home_entry_middle">중간</string>
+    <string name="setting_settings_home_entry_bottom">하단</string>
+    <string name="setting_settings_home_entry_style">아이콘 스타일</string>
+    <string name="setting_settings_home_entry_style_system">기본값</string>
+    <string name="setting_settings_home_entry_style_app">앱 아이콘</string>
+    <string name="setting_hide_module_icon">모듈 앱 아이콘 숨기기</string>
+    <string name="setting_hide_module_icon_failed">아이콘 표시 상태를 변경할 수 없습니다</string>
+</resources>

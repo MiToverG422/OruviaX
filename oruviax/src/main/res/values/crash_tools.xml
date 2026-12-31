@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="crash_no_report">No crash reports</string>
+    <string name="crash_report">Crash report</string>
+    <string name="crash_reports">Crash history</string>
+    <string name="crash_delete_reports">Clear crash history</string>
+    <string name="crash_copy">Copy full report</string>
+    <string name="crash_export">Export full report</string>
+    <string name="crash_restart">Reopen OruviaX</string>
+    <string name="crash_delete_confirm">Delete all locally saved crash reports?</string>
+    <string name="crash_section">Crash handling</string>
+    <string name="crash_intercept">App crash interception</string>
+    <string name="crash_intercept_summary">Save Java and Kotlin exceptions and open the report</string>
+    <string name="crash_collect">Collect crash diagnostics</string>
+    <string name="crash_collect_summary">Include system, access, logs and thread stacks</string>
+    <string name="crash_demo">Crash report preview</string>
+    <string name="crash_demo_summary">Create a sample report</string>
+    <string name="crash_test">Trigger a test crash</string>
+    <string name="crash_test_confirm">Trigger a real crash and close OruviaX?</string>
+    <string name="crash_failed">Could not complete the report operation</string>
+</resources>

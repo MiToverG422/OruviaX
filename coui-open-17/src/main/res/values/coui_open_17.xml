@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="coui_open_17_name" translatable="false">COUI 17</string>
+    <string name="coui_open_17_bottom_bar_expand">Expand navigation bar</string>
+    <string name="coui_open_17_switch_loading">Loading</string>
+    <string name="coui_open_17_restore">Restore</string>
+    <string name="coui_open_17_default">Default</string>
+</resources>

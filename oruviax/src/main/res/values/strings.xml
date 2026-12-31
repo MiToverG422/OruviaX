@@ -1,0 +1,500 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Navigation -->
+    <string name="tab_features">Features</string>
+    <string name="tab_home">Home</string>
+    <string name="tab_about">About</string>
+    <string name="app_settings">App settings</string>
+    <string name="app_settings_general">General</string>
+    <string name="setting_app_language">App language</string>
+    <string name="language_system">Follow system</string>
+    <!-- Home -->
+    <string name="home_view_update">View update</string>
+    <string name="home_card_show_hybrid">Switch to the hybrid card</string>
+    <string name="home_card_show_classic">Switch to the classic card</string>
+    <string name="home_support_notice_title">System Support Policy Update</string>
+    <string name="home_support_notice_summary">ColorOS 17 is currently our priority.</string>
+    <string name="home_support_notice_dismiss">Dismiss and do not show again</string>
+    <string name="home_info_root">Root status</string>
+    <string name="home_status_lsp">LSPosed status</string>
+    <string name="home_status_root_missing">Root access not granted</string>
+    <string name="home_status_root_granted">Root access granted</string>
+    <string name="lsp_status_checking">Checking…</string>
+    <string name="lsp_status_module_disabled">Module is not enabled in LSPosed</string>
+    <string name="lsp_status_ready">Ready</string>
+    <string name="lsp_status_unknown">Unable to confirm module status</string>
+    <string name="home_info_region">Country / Region</string>
+    <string name="home_info_android_api">Android / API</string>
+    <string name="home_dash_android_api_format">Android %1$s / API %2$d</string>
+    <!-- The number identifies an Android release, not a count of Easter eggs. -->
+    <string name="home_android_easter_egg" tools:ignore="PluralsCandidate">Android %1$d Easter egg</string>
+    <string name="info_device_model">Device model</string>
+    <string name="home_info_system_version">System version</string>
+    <string name="home_info_system_architecture">System architecture</string>
+    <string name="home_info_system_fingerprint">System fingerprint</string>
+    <string name="home_info_kernel_version">Kernel version</string>
+    <string name="home_info_unknown">Unknown</string>
+    <string name="home_copy_title">Copy %1$s?</string>
+    <string name="home_copy_action">Copy</string>
+    <string name="home_copy_failed">Could not copy. Try again</string>
+    <string name="feature_updates_device">Device details</string>
+    <string name="device_details_summary">Battery, memory, storage and display</string>
+    <string name="home_region_europe">Europe</string>
+    <string name="home_region_latam">Latin America</string>
+    <string name="home_region_mea">The Middle East and Africa</string>
+    <string name="home_region_global">Global</string>
+    <!-- Device -->
+    <string name="feature_esim_diag_yes">Yes</string>
+    <string name="battery_health_status_label">Health status</string>
+    <string name="battery_health_good">Good</string>
+    <string name="battery_health_overheat">Overheated</string>
+    <string name="battery_health_dead">Dead</string>
+    <string name="battery_health_over_voltage">Overvoltage</string>
+    <string name="battery_health_failure">Failure</string>
+    <string name="battery_health_cold">Cold</string>
+    <string name="diagnostics_loading">Loading…</string>
+    <string name="device_missing_permission">Unavailable or not readable with current permissions</string>
+    <string name="device_unknown_hardware">Unknown (unavailable or permission denied)</string>
+    <string name="common_yes">Yes</string>
+    <string name="common_no">No</string>
+    <string name="device_raw_date">%1$s (raw value; date format unconfirmed)</string>
+    <string name="device_raw_code">%1$s (raw driver code)</string>
+    <string name="device_source_ac">AC charger</string>
+    <string name="device_source_wireless">Wireless</string>
+    <string name="device_source_dock">Dock</string>
+    <string name="device_source_none">Not connected</string>
+    <string name="device_battery_serial">Battery serial number</string>
+    <string name="device_battery_ic_serial">Battery IC serial number (driver)</string>
+    <string name="device_battery_manufacture_date">Battery manufacture date</string>
+    <string name="device_battery_first_use">First use date</string>
+    <string name="device_cell_manufacturer">Cell manufacturer</string>
+    <string name="device_battery_system_model">Battery model reported by the system</string>
+    <string name="device_battery_type">Battery type (driver identifier)</string>
+    <string name="device_battery_chemistry">Battery chemistry</string>
+    <string name="device_battery_chem_id">Cell chemistry ID</string>
+    <string name="device_gauge_model">Fuel gauge model</string>
+    <string name="device_gauge_vendor">Fuel gauge manufacturer ID</string>
+    <string name="device_gauge_type">Fuel gauge type code</string>
+    <string name="device_battery_auth">Battery authentication (driver)</string>
+    <string name="device_auth_pass">Passed</string>
+    <string name="device_auth_fail">Failed</string>
+    <string name="device_battery_part_status">Battery part status (system)</string>
+    <string name="device_part_original">Original part</string>
+    <string name="device_part_replaced">Replacement part</string>
+    <string name="device_battery_soh">State of health (system / driver)</string>
+    <string name="device_battery_ui_soh">Displayed health (driver)</string>
+    <string name="device_battery_cycles">Complete charge cycles</string>
+    <string name="device_battery_ui_cycles">Displayed cycle count (driver field)</string>
+    <string name="device_battery_fcc">Current full charge capacity (FCC)</string>
+    <string name="device_battery_design">Design capacity (driver)</string>
+    <string name="device_battery_rated">Rated capacity (system configuration)</string>
+    <string name="device_battery_typical">Typical capacity (system configuration)</string>
+    <string name="device_battery_ratio">Estimated capacity ratio (FCC ÷ design)</string>
+    <string name="device_battery_system_fcc">System full charge capacity</string>
+    <string name="device_battery_system_design">System design capacity</string>
+    <string name="device_battery_qmax">Chemical capacity Qmax (driver)</string>
+    <string name="device_battery_rm">Remaining capacity (driver RM)</string>
+    <string name="device_battery_charge_counter">Remaining charge (system counter)</string>
+    <string name="device_battery_used_flag">Used flag (raw driver value)</string>
+    <string name="device_battery_present">Battery present</string>
+    <string name="device_battery_level">Battery level</string>
+    <string name="device_battery_status">Charging status</string>
+    <string name="device_status_charging">Charging</string>
+    <string name="device_status_discharging">Discharging</string>
+    <string name="device_status_not_charging">Not charging</string>
+    <string name="device_status_full">Fully charged</string>
+    <string name="device_battery_power_source">Power source</string>
+    <string name="device_battery_temperature">Battery temperature</string>
+    <string name="device_battery_voltage">Battery voltage</string>
+    <string name="device_battery_ocv">Open-circuit voltage (driver estimate)</string>
+    <string name="device_battery_current">Instantaneous current</string>
+    <string name="device_battery_average_current">Average current (system)</string>
+    <string name="device_battery_power">Battery power (voltage × current estimate)</string>
+    <string name="device_battery_energy">Remaining energy (system counter)</string>
+    <string name="device_battery_min_voltage">Minimum design voltage</string>
+    <string name="device_battery_undervoltage">Undervoltage threshold (driver)</string>
+    <string name="device_battery_gauge_voltage">Fuel gauge voltage</string>
+    <string name="device_usb_online">USB power connected</string>
+    <string name="device_usb_type">USB power type</string>
+    <string name="device_usb_voltage">USB input voltage</string>
+    <string name="device_usb_current">USB input current</string>
+    <string name="device_usb_power">USB input power (voltage × current estimate)</string>
+    <string name="device_input_current_max">Input current limit</string>
+    <string name="device_input_voltage_max">Input voltage limit</string>
+    <string name="device_input_power_max">Input power limit (voltage × current)</string>
+    <string name="device_usb_current_limit">Input current cap (USB driver)</string>
+    <string name="device_fast_charging">Fast charging (driver)</string>
+    <string name="device_vooc_active">VOOC charging active</string>
+    <string name="device_pps_active">PPS charging active</string>
+    <string name="device_adapter_power">Charger power (driver)</string>
+    <string name="device_charging_capability">Device charging power capability (driver)</string>
+    <string name="device_charging_technology">Charging technology code</string>
+    <string name="device_charging_protocol">Charging protocol code</string>
+    <string name="device_wireless_online">Wireless power connected</string>
+    <string name="device_time_to_full">Time to full charge (system estimate)</string>
+    <string name="device_minutes_estimate">About %1$d min</string>
+    <string name="device_battery">Battery</string>
+    <string name="device_battery_summary">Battery level, health, charging and manufacturing details</string>
+    <string name="device_memory">Memory and storage</string>
+    <string name="device_memory_summary">RAM, storage specifications and available space</string>
+    <string name="device_screen">Screen</string>
+    <string name="device_screen_summary">Panel, resolution, refresh rate and color</string>
+    <string name="device_refresh">Refresh device information</string>
+    <string name="device_updated">Updated %1$s</string>
+    <string name="device_battery_updated">Updated %1$s · Battery data refreshes here every 30 seconds</string>
+    <string name="device_ram_section">Memory (RAM)</string>
+    <string name="device_storage_section">Storage</string>
+    <string name="device_driver_type">Type (driver)</string>
+    <string name="device_manufacturer">Manufacturer</string>
+    <string name="device_ram_chip">Memory chip information (driver)</string>
+    <string name="device_ram_total">Total visible to the system</string>
+    <string name="device_ram_usage">Available / used</string>
+    <string name="device_type">Type</string>
+    <string name="device_vendor_id">Vendor ID: %1$s</string>
+    <string name="device_model">Model</string>
+    <string name="device_ufs_version">UFS specification version</string>
+    <string name="device_firmware">Firmware version</string>
+    <string name="device_storage_capacity">Main storage logical unit capacity</string>
+    <string name="device_data_partition">Data partition total / available</string>
+    <string name="device_panel_vendor">Display manufacturer</string>
+    <string name="device_touch_vendor_value">%1$s (touch module report)</string>
+    <string name="device_panel_vendor_raw">Raw panel manufacturer ID</string>
+    <string name="device_panel_model">Panel model / revision</string>
+    <string name="device_panel_name">Panel name (driver)</string>
+    <string name="device_panel_material">Panel series / emissive material</string>
+    <string name="device_driver_name_value">%1$s (driver name)</string>
+    <string name="device_panel_material_unknown">Not disclosed; internal part numbers cannot confirm it</string>
+    <string name="device_display_mode">Current display mode</string>
+    <string name="device_display_supported_modes">Supported resolutions and refresh rates</string>
+    <string name="device_display_render_rates">System-supported rendering refresh rates</string>
+    <string name="device_display_density">Display density</string>
+    <string name="device_physical_dpi">Physical DPI (system)</string>
+    <string name="device_dpi_axes">Horizontal %1$.1f / vertical %2$.1f</string>
+    <string name="device_wide_color">Wide color gamut</string>
+    <string name="device_support_not_reported">Support not reported by the system</string>
+    <string name="device_color_modes">Supported color modes</string>
+    <string name="device_panel_depth">Gamut coverage / panel bit depth</string>
+    <string name="device_precision_unavailable">Not exposed by the system; an accurate reading is unavailable</string>
+    <string name="device_hdr_formats">HDR formats (current mode)</string>
+    <string name="device_type_value">Type %1$d</string>
+    <string name="device_hdr_luminance">HDR luminance (system)</string>
+    <string name="device_hdr_luminance_values">Peak %1$s\nMaximum average %2$s\nMinimum %3$s</string>
+    <string name="device_display_capability">Display capabilities</string>
+    <string name="device_native_color_mode">Native mode</string>
+    <string name="device_color_mode_value">Mode %1$d</string>
+    <string name="device_vendor_boe">BOE</string>
+    <string name="device_vendor_tianma">Tianma</string>
+    <string name="device_vendor_samsung">Samsung</string>
+    <string name="device_vendor_csot">CSOT</string>
+    <string name="device_vendor_visionox">Visionox</string>
+    <string name="device_vendor_sharp">Sharp</string>
+    <string name="device_vendor_auo">AUO</string>
+    <plurals name="device_cycles_count">
+        <item quantity="one">%1$d cycle</item>
+        <item quantity="other">%1$d cycles</item>
+    </plurals>
+    <!-- Features -->
+    <string name="feature_search_hint">Search features</string>
+    <string name="feature_search_empty">No matching features</string>
+    <string name="feature_clear">Clear search</string>
+    <string name="feature_history">Search history</string>
+    <string name="feature_history_clear">Clear search history</string>
+    <string name="feature_history_remove">Remove %1$s from search history</string>
+    <string name="feature_history_expand">Expand search history</string>
+    <string name="feature_history_collapse">Collapse search history</string>
+    <string name="main_feature_results">Results (%1$d)</string>
+    <string name="feature_smart_search">Smart search (%1$d)</string>
+    <!-- Appearance -->
+    <string name="display_theme">Display &amp; theme</string>
+    <string name="holidays_and_seasons">Holidays and seasons</string>
+    <string name="season_effects_enabled">Enable holiday and seasonal effects</string>
+    <string name="season_holidays">Holidays</string>
+    <string name="season_new_year">New Year</string>
+    <string name="season_new_year_dates">December 31–January 3</string>
+    <string name="season_spring_festival">Spring Festival</string>
+    <string name="season_spring_festival_dates">Lunar New Year’s Eve through the 15th day of the first lunar month</string>
+    <string name="season_lantern">Lantern Festival</string>
+    <string name="season_lantern_dates">15th day of the first lunar month</string>
+    <string name="season_valentine">Valentine’s Day</string>
+    <string name="season_valentine_dates">February 14</string>
+    <string name="season_arbor">Arbor Day</string>
+    <string name="season_arbor_dates">March 12</string>
+    <string name="season_children">Children’s Day</string>
+    <string name="season_children_dates">June 1</string>
+    <string name="season_dragon_boat">Dragon Boat Festival</string>
+    <string name="season_dragon_boat_dates">5th day of the fifth lunar month</string>
+    <string name="season_qixi">Qixi Festival</string>
+    <string name="season_qixi_dates">7th day of the seventh lunar month</string>
+    <string name="season_mid_autumn">Mid-Autumn Festival</string>
+    <string name="season_mid_autumn_dates">13th–17th days of the eighth lunar month</string>
+    <string name="season_double_ninth">Double Ninth Festival</string>
+    <string name="season_double_ninth_dates">9th day of the ninth lunar month</string>
+    <string name="season_halloween">Halloween</string>
+    <string name="season_halloween_dates">October 28–November 1</string>
+    <string name="season_solstice">Winter Solstice</string>
+    <string name="season_solstice_dates">On the day of the winter solstice each year</string>
+    <string name="season_christmas">Christmas</string>
+    <string name="season_christmas_dates">December 24–26</string>
+    <string name="season_seasons">Seasons</string>
+    <string name="season_division">Season calendar</string>
+    <string name="season_north">Northern Hemisphere</string>
+    <string name="season_south">Southern Hemisphere</string>
+    <string name="season_solar_terms">24 solar terms</string>
+    <string name="season_now">Current season: %1$s</string>
+    <string name="season_spring">Spring</string>
+    <string name="season_summer">Summer</string>
+    <string name="season_autumn">Autumn</string>
+    <string name="season_solar_dates">%1$s – %2$s</string>
+    <string name="season_dates">%1$s – %2$s</string>
+    <string name="season_solar_hint">Solar term dates follow Beijing time. The seasons begin on the Start of Spring, Start of Summer, Start of Autumn and Start of Winter</string>
+    <string name="season_none">No seasons</string>
+    <string name="season_current">Currently set to %1$s</string>
+    <string name="season_auto_current">Currently set to %1$s · %2$s</string>
+    <string name="season_winter">Winter</string>
+    <string name="season_effect_amount">Particle count</string>
+    <string name="season_effect_light">Low</string>
+    <string name="season_effect_default">Default</string>
+    <string name="season_effect_heavy">High</string>
+    <string name="season_north_dates">December 1 through the end of February</string>
+    <string name="season_south_dates">June 1–August 31</string>
+    <string name="season_no_seasons">Seasonal effects won’t appear automatically</string>
+    <string name="season_auto">Automatic</string>
+    <string name="season_always_on">Always on</string>
+    <string name="season_always_off">Always off</string>
+    <string name="season_automatic_hint">In automatic mode, holiday effects follow the local date and seasonal effects follow the selected calendar</string>
+    <string name="season_manual_hint">Choosing “Always on” replaces the previous selection in the same category</string>
+    <string name="season_restore">Restore defaults</string>
+    <string name="appearance_preview">Display and theme preview</string>
+    <string name="classic_icon_style">Classic icon style</string>
+    <string name="classic_icon_switch_failed">Could not switch icons. Try again later.</string>
+    <string name="theme_colors">Theme &amp; color</string>
+    <string name="ui_style">Interface style</string>
+    <string name="trial_color">Custom theme color</string>
+    <string name="use_theme">Use theme colors</string>
+    <string name="smoother_corners">Smoother corners</string>
+    <string name="theme_mode">Theme mode</string>
+    <string name="coui_accent">Theme tone</string>
+    <string name="theme_seed">Key Color</string>
+    <string name="palette_style">Palette Style</string>
+    <string name="color_spec">Color Spec</string>
+    <string name="feature_page">Features page</string>
+    <string name="feature_background">Features page background</string>
+    <string name="bottom_bar">Bottom bar</string>
+    <string name="bottom_bar_collapse">Auto-hide bottom bar</string>
+    <string name="bar_hide_labels">Hide bottom bar labels</string>
+    <string name="gestures">Gestures</string>
+    <string name="main_swipe">Swipe between main pages</string>
+    <string name="main_swipe_hint">Swipe left or right to switch tabs</string>
+    <string name="sub_swipe">Swipe back from subpages</string>
+    <string name="switch_haptics">Switch haptics</string>
+    <string name="switch_haptics_hint">Excludes bottom bar gestures and taps</string>
+    <string name="predictive_back_gesture">Predictive back gesture</string>
+    <string name="predictive_back_gesture_desc">Preview the previous screen as you swipe back</string>
+    <string name="visual_effects">Material effects</string>
+    <string name="visual_blur">Visual blur</string>
+    <string name="visual_outline">Luminous outlines</string>
+    <string name="animation_blur">Animation blur</string>
+    <string-array name="theme_modes">
+        <item>Follow system</item>
+        <item>Light mode</item>
+        <item>Dark mode</item>
+        <item>Monet system</item>
+        <item>Monet light</item>
+        <item>Monet dark</item>
+    </string-array>
+    <string-array name="coui_colors">
+        <item>Follow system</item>
+        <item>Blue</item>
+        <item>Green</item>
+        <item>Purple</item>
+        <item>Red</item>
+        <item>Orange</item>
+        <item>Yellow</item>
+    </string-array>
+    <string-array name="theme_seeds">
+        <item>Default</item>
+        <item>Blue</item>
+        <item>Green</item>
+        <item>Purple</item>
+        <item>Yellow</item>
+        <item>Orange</item>
+        <item>Pink</item>
+        <item>Teal</item>
+    </string-array>
+    <string-array name="feature_backgrounds">
+        <item>Off</item>
+        <item>Flowing glow</item>
+    </string-array>
+    <string-array name="bar_modes">
+        <item>COUI</item>
+        <item>LiquidGlass</item>
+        <item>Standard bottom bar</item>
+        <item>Off</item>
+    </string-array>
+    <string-array name="collapse_modes">
+        <item>Collapse to the left</item>
+        <item>Collapse to the right</item>
+        <item>Hide below the screen</item>
+        <item>Off</item>
+    </string-array>
+    <string-array name="visual_effect_modes">
+        <item>Follow system</item>
+        <item>Off</item>
+        <item>On</item>
+    </string-array>
+    <string name="material_color_spec">Color Spec</string>
+    <string name="material_palette_style">Color palette</string>
+    <string name="material_dynamic">Dynamic colors</string>
+    <string name="material_dynamic_on">Use colors from the system wallpaper</string>
+    <string name="material_dynamic_off">Use a custom theme color</string>
+    <string name="material_palette">Theme color</string>
+    <string name="material_floating_bar">Floating bottom bar</string>
+    <string name="material_floating_bar_summary">Use a floating navigation bar at the bottom</string>
+    <string name="material_haptics">Haptic feedback</string>
+    <string name="material_haptics_summary">Vibrate when switching tabs on the bottom bar</string>
+    <string name="material_switch_icons">Show switch icons</string>
+    <string name="material_switch_icons_summary">Show an icon on the switch thumb to indicate whether it’s on or off</string>
+    <!-- Updates -->
+    <string name="update_options">More options</string>
+    <string name="update_settings">Update settings</string>
+    <string name="version_label">Software version</string>
+    <string name="version_format">%1$s(%2$s)</string>
+    <string name="new_version">New version</string>
+    <string name="release_version">%1$s · %2$s</string>
+    <string name="log_link">View release notes</string>
+    <string name="log_title">Release notes</string>
+    <string name="loading_release_notes">Getting release notes</string>
+    <string name="release_notes_failed">Couldn’t get the release notes. Go back and check for updates again.</string>
+    <string name="no_release_notes">No release notes are available for this version</string>
+    <string name="expanded">Expanded</string>
+    <string name="collapsed">Collapsed</string>
+    <string name="notices">Notes</string>
+    <string name="notice_body">1. When the download finishes, tap “Install update” and confirm in the system installer.\n2. If asked, allow OruviaX to install apps, then return and tap “Install update” again.</string>
+    <string name="no_updates">Already up to date</string>
+    <string name="no_matching_release">No matching release on this channel</string>
+    <string name="check">Checking updates</string>
+    <string name="check_again">Check again</string>
+    <string name="check_failed">Failed to get update</string>
+    <string name="version_available">New version available</string>
+    <string name="download">Download package</string>
+    <string name="download_size">Download update (%1$s)</string>
+    <string name="downloading">Downloading update</string>
+    <string name="download_percent">Downloading %1$d%%</string>
+    <string name="cancel_download">Cancel download</string>
+    <string name="downloaded">Update package downloaded</string>
+    <string name="download_failed">Download failed</string>
+    <string name="download_again">Download again</string>
+    <string name="install">Install update</string>
+    <string name="startup_summary">Check the selected channel for a new version when the app starts</string>
+    <string name="startup_prompt">Check for updates at startup</string>
+    <string name="channel">Update channel</string>
+    <string name="build_type">Build type</string>
+    <string name="update_rate_limit">GitHub request limit reached. Check again later.</string>
+    <string name="update_http_failure">GitHub request failed (HTTP %1$d). Try again later.</string>
+    <string name="update_network_failure">Couldn’t connect to GitHub. Check your connection and try again.</string>
+    <string name="update_invalid_response">Couldn’t read the release information from GitHub. Try again later.</string>
+    <string name="update_incomplete_list">Too many releases to determine the version for this channel.</string>
+    <string name="update_download_error">Download incomplete. Check your connection and available storage, then try again.</string>
+    <string name="update_storage_unavailable">Couldn’t create the update folder. Check available storage.</string>
+    <string name="update_size_mismatch">The package size doesn’t match. Download it again.</string>
+    <string name="update_digest_mismatch">The package failed SHA-256 verification. Download it again.</string>
+    <string name="update_invalid_apk">Couldn’t verify the package. Download it again.</string>
+    <string name="update_wrong_package">The package name doesn’t match the installed app.</string>
+    <string name="update_version_mismatch">The package version doesn’t match the release information.</string>
+    <string name="update_version_not_newer">The package is no newer than the installed version.</string>
+    <string name="update_signer_mismatch">The package signature is missing or doesn’t match the installed app.</string>
+    <string name="update_source_permission">Allow installs from this source, then return and tap Install again.</string>
+    <string name="update_source_unavailable">Couldn’t open the permission page. Allow installs from this source in system settings.</string>
+    <string name="update_installer_unavailable">Couldn’t open the system installer.</string>
+    <!-- About -->
+    <string name="about_version">Version: %1$s</string>
+    <string name="about_description">A toolbox for OPlus system customization</string>
+    <string name="info_version">Version</string>
+    <string name="info_package_name">Package name</string>
+    <string name="about_detail_build_time">Build time</string>
+    <string name="about_detail_build_timestamp">Build timestamp</string>
+    <string name="about_author_name" translatable="false">MiToverG</string>
+    <string name="about_author">Author</string>
+    <string name="about_contributors">Contributors</string>
+    <string name="about_contributors_onextbox">ONextBox contributors</string>
+    <string name="about_contributor_accounts">GitHub@%1$s\nCoolapk@%1$s</string>
+    <string name="about_agreements">Agreements and notices</string>
+    <string name="onextbox_snapshot_entry">ONextBox agreements and references snapshot</string>
+    <string name="about_credits">Agreements and references</string>
+    <string name="about_credits_hint">See the open-source libraries, resources and tools used in this project</string>
+    <string name="about_repository">GitHub repository</string>
+    <string name="about_repository_hint">View OruviaX source code and development progress</string>
+    <string name="about_channels_and_groups">Channels and groups</string>
+    <string name="about_news" translatable="false">Telegram News</string>
+    <string name="about_news_hint">Official releases and announcements</string>
+    <string name="about_ci" translatable="false">Telegram CI</string>
+    <string name="about_ci_hint">Test builds</string>
+    <string name="about_chat" translatable="false">Telegram Chat</string>
+    <string name="about_chat_hint">Discussion and support</string>
+    <string name="about_link_unavailable">Couldn’t open the link. Check your browser settings.</string>
+    <string name="project_references_ui">UI and interaction frameworks</string>
+    <string name="project_references_features">Feature libraries and assets</string>
+    <string name="project_references_libraries">Libraries and frameworks</string>
+    <string name="project_references_tools">Development and testing tools</string>
+    <!-- Common -->
+    <string name="app_name" translatable="false">OruviaX</string>
+    <string name="system">Follow system</string>
+    <string name="light">Light mode</string>
+    <string name="dark">Dark mode</string>
+    <string name="default_accent">Default</string>
+    <string name="mint">Turquoise</string>
+    <string name="violet">Iris purple</string>
+    <string name="orange">Coral orange</string>
+    <string name="coui_label" translatable="false">@string/coui_open_17_name</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm">OK</string>
+    <string name="close">Close</string>
+    <string name="back">Back</string>
+    <string name="update">Software update</string>
+    <string name="intro_greeting">Hello</string>
+    <string name="intro_fresh">Reimagined</string>
+    <string name="intro_skip">Skip animation</string>
+    <string name="intro_start">Get started</string>
+    <string name="intro_language_title">Select language</string>
+    <string name="intro_language_summary">Choose the language for OruviaX</string>
+    <string name="intro_appearance_title">Interface and theme</string>
+    <string name="intro_appearance_summary">Choose the interface style and theme mode for OruviaX</string>
+    <string name="intro_unavailable">Unavailable</string>
+    <string name="intro_colors_summary">Choose a theme color or use colors from your wallpaper</string>
+    <string name="intro_oruvia_colors_summary">Oruvia UI uses a fixed red accent. Try the slider and switch below.</string>
+    <string name="intro_icons_title">Icon and background</string>
+    <string name="intro_icons_summary">Choose the app icon and the background for Features</string>
+    <string name="intro_icon_only_title">App icon</string>
+    <string name="intro_icon_only_summary">Choose an icon style</string>
+    <string name="intro_navigation_title">Navigation and gestures</string>
+    <string name="intro_navigation_summary">Customize the bottom bar and swipe gestures</string>
+    <string name="intro_monet">Monet colors</string>
+    <string name="oruvia_ui" translatable="false">Oruvia UI</string>
+    <string name="md3e_label" translatable="false">MD3E</string>
+    <string name="intro_permissions_title">Grant permissions</string>
+    <string name="intro_permissions_summary">To continue, verify root access and connect the enabled module to the framework service</string>
+    <string name="intro_root_title">Root access</string>
+    <string name="intro_root_summary">This only checks whether OruviaX can get root access. You may see a permission request</string>
+    <string name="intro_lsp_title">LSPosed module</string>
+    <string name="intro_lsp_summary">Enable OruviaX in LSPosed, then return and refresh. Select System Launcher for home screen features. If the connection still fails, restart OruviaX</string>
+    <string name="access_root_unchecked">Tap to check access</string>
+    <string name="access_root_denied">Access not granted</string>
+    <string name="access_root_unavailable">su unavailable</string>
+    <string name="access_root_timeout">Check timed out</string>
+    <string name="access_root_unknown">Could not verify access</string>
+    <string name="access_root_check">Check root access</string>
+    <string name="access_verify">Check</string>
+    <string name="access_refresh">Refresh</string>
+    <string name="access_lsp_unbound">Framework service disconnected</string>
+    <string name="access_lsp_old">Framework API too old</string>
+    <string name="access_lsp_connected">Connected · API %1$d</string>
+    <string name="access_lsp_detail">%1$s %2$s · API %3$d</string>
+    <string name="access_lsp_explain">This status shows the framework connection. It cannot confirm whether the system launcher (com.android.launcher) has loaded the module</string>
+    <string name="access_required">Verify root access and connect to the framework service</string>
+    <string name="access_recheck">Check again</string>
+    <string name="access_starting">Checking access…</string>
+    <string name="access_module_description">OruviaX Xposed module for the system launcher only. The folder animation fix is off by default</string>
+    <string name="intro_finish">Finish</string>
+    <string name="intro_next">Next</string>
+    <string name="intro_back">Back</string>
+</resources>

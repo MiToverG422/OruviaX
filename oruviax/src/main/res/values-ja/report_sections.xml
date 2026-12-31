@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="report_overview">レポート概要</string>
+    <string name="report_device">端末情報</string>
+    <string name="report_exception">例外のスタック</string>
+    <string name="report_environment">実行環境</string>
+    <string name="report_log">アプリログ</string>
+    <string name="report_threads">スレッドスタック</string>
+    <string name="report_previous">前へ</string>
+    <string name="report_next">次へ</string>
+    <string name="report_id">レポート ID</string>
+    <string name="report_time">発生時刻</string>
+    <string name="report_process">プロセス</string>
+    <string name="report_thread">スレッド</string>
+    <string name="report_model">端末モデル</string>
+    <string name="report_product">製品</string>
+    <string name="report_board">ボード</string>
+    <string name="report_hardware">ハードウェア</string>
+    <string name="report_patch">セキュリティパッチ</string>
+    <string name="report_build">システムバージョン</string>
+    <string name="report_fingerprint">ビルド フィンガープリント</string>
+    <string name="report_kernel">カーネル</string>
+    <string name="report_heap">プロセスメモリ</string>
+    <string name="report_free">空き</string>
+    <string name="report_total">割り当て済み</string>
+    <string name="report_max">上限</string>
+    <string name="report_device_code">端末のコードネーム</string>
+</resources>

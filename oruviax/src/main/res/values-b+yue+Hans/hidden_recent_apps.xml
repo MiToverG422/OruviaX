@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hidden_recent_search">搜寻应用名或者套件名</string>
+    <string name="hidden_recent_count">拣咗 %1$d 个应用</string>
+    <string name="hidden_recent_add">加套件名</string>
+    <string name="hidden_recent_empty">搵唔到符合嘅应用</string>
+    <string name="hidden_recent_retry">载入唔到应用清单，撳一下再试</string>
+</resources>

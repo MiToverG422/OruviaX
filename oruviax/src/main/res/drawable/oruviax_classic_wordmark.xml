@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="154dp" android:height="32dp"
+    android:viewportWidth="462" android:viewportHeight="96">
+    <path android:name="oruviax_O" android:fillColor="#FFFFFFFF" android:fillType="evenOdd"
+        android:pathData="M47.5 1.8 C72.8 1.8 92 22.1 92 48.4 C92 74.8 72.8 95 47.5 95 C22.1 95 3 74.8 3 48.4 C3 22.1 22.1 1.8 47.5 1.8 Z M47.5 14.5 C29.6 14.5 16.2 29.3 16.2 48.4 C16.2 67.7 29.6 82.3 47.5 82.3 C65.4 82.3 78.8 67.7 78.8 48.4 C78.8 29.3 65.4 14.5 47.5 14.5 Z" />
+    <path android:name="oruviax_r" android:fillColor="#FFFFFFFF" android:fillType="evenOdd"
+        android:pathData="M102 93 V57.6 C102 39.8 113.55 28.8 131.3 28.8 H137 V41.2 H131.3 C120.8 41.2 114.95 47.6 114.95 58.3 V93 Z" />
+    <path android:name="oruviax_u" android:fillColor="#FFFFFFFF" android:fillType="evenOdd"
+        android:pathData="M146 30.5 H158.9 V66.1 C158.9 76.4 164.7 83 174.5 83 C184.3 83 190.1 76.4 190.1 66.1 V30.5 H203 V66.2 C203 83.4 191.4 95 174.5 95 C157.6 95 146 83.4 146 66.2 Z" />
+    <path android:name="oruviax_v" android:fillColor="#FFFFFFFF" android:fillType="evenOdd"
+        android:pathData="M211 30.5 H225 L243.5 79.3 L262.2 30.5 H276 L251 93 H236 Z" />
+    <path android:name="oruviax_i" android:fillColor="#FFFFFFFF" android:fillType="evenOdd"
+        android:pathData="M292.5 2.1 C297 2.1 300.6 5.7 300.6 10.2 C300.6 14.7 297 18.3 292.5 18.3 C288 18.3 284.4 14.7 284.4 10.2 C284.4 5.7 288 2.1 292.5 2.1 Z M286 30.5 H299 V93 H286 Z" />
+    <path android:name="oruviax_a" android:fillColor="#FFFFFFFF" android:fillType="evenOdd"
+        android:pathData="M375.2 93 H362.4 V84.7 C357.8 91.3 350.3 95 341.45 95 C323.4 95 310 80.7 310 61.95 C310 43.3 323.9 28.8 342.7 28.8 C361.8 28.8 375.2 42.7 375.2 62.1 Z M342.7 40.8 C331.2 40.8 323.05 49.8 323.05 61.95 C323.05 74 331.2 83 342.7 83 C354.1 83 362.4 74 362.4 61.95 C362.4 49.8 354.1 40.8 342.7 40.8 Z" />
+    <path android:name="oruviax_X" android:fillColor="@color/oruviax_wordmark_x" android:fillType="evenOdd"
+        android:pathData="M384.45 4 H400.2 L420.8 36.9 L441.7 4 H457.1 L428.6 47.1 L459 93 H443 L420.6 57.55 L398.05 93 H382.6 L412.95 47.3 Z" />
+</vector>

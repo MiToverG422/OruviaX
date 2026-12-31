@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desktop_category_pages">Левый экран и страницы</string>
+    <string name="feature_group_minus_one">Минус одна страница</string>
+    <string name="event_page_tool_title">Минус одна страница специального инструмента</string>
+    <string name="event_page_tool_summary">Поведение панели запуска Switch на левой странице, только для OxygenOS и ColorOS Global</string>
+    <string name="event_shelf_option">Полка</string>
+    <string name="event_disable_option">Отключить</string>
+    <string name="event_default_option">По умолчанию</string>
+    <string name="launcher_group_pages">Страницы рабочего стола</string>
+    <string name="launcher_rightmost_categories">Библиотека приложений в стиле iOS (экспериментальная)</string>
+    <string name="launcher_rightmost_categories_summary">Проведите влево за последнюю страницу рабочего стола, чтобы открыть библиотеку приложений. Поддерживаются стандартный режим и меню приложений. Функция пока не завершена</string>
+</resources>

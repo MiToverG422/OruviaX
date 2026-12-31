@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_group_recent_tasks">最近任務</string>
+    <string name="launcher_group_app_management">應用程式管理</string>
+    <string name="hide_recent_apps_title">從最近任務列表中隱藏應用程式</string>
+    <string name="hide_recent_apps_summary">隱藏所選應用程式的最近任務卡片；分割畫面組合將整張隱藏</string>
+    <string name="launcher_swipe_gesture_group">上滑手勢</string>
+    <string name="launcher_swipe_top_title">簡化上滑頂部區域</string>
+    <string name="launcher_swipe_top_summary">移除頂部手勢分割畫面入口並隱藏控制項，擴大浮動視窗觸發區域</string>
+    <string name="launcher_float_trigger_width">浮動視窗觸發區域寬度</string>
+    <string name="launcher_group_recent_interaction">顯示與互動</string>
+    <string name="launcher_recent_memory">解鎖最近任務記憶體顯示</string>
+    <string name="launcher_disable_previous_task_auto_focus">停用自動切換至上一個工作</string>
+    <string name="launcher_recent_icon_app_details">長按應用程式圖示開啟應用程式資訊</string>
+    <string name="launcher_old_clear_button">舊版最近任務清除按鈕</string>
+    <string name="launcher_hide_clear_button">隱藏最近任務清除按鈕</string>
+    <string name="feature_recent_task_radius_title">最近任務卡片圓角</string>
+    <string name="feature_recent_task_radius_label">圓角大小</string>
+    <string name="feature_slider_current_default">系統預設</string>
+    <string name="feature_slider_reset">恢復系統預設</string>
+</resources>

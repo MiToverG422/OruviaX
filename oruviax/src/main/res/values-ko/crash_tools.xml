@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="crash_intercept">앱 충돌 처리</string>
+    <string name="crash_collect">비정상 종료 진단 정보 수집</string>
+    <string name="crash_collect_summary">시스템 정보, 권한, 로그 및 스레드 스택 첨부</string>
+    <string name="crash_copy">전체 보고서 복사</string>
+    <string name="crash_section">비정상 종료 처리</string>
+    <string name="crash_delete_confirm">기기에 저장된 모든 비정상 종료 보고서를 삭제할까요?</string>
+    <string name="crash_delete_reports">비정상 종료 기록 지우기</string>
+    <string name="crash_demo">비정상 종료 보고서 미리보기</string>
+    <string name="crash_demo_summary">예시 보고서 만들기</string>
+    <string name="crash_export">전체 보고서 내보내기</string>
+    <string name="crash_intercept_summary">Java 및 Kotlin 예외를 저장하고 보고서 열기</string>
+    <string name="crash_no_report">비정상 종료 보고서 없음</string>
+    <string name="crash_test">테스트 비정상 종료 발생</string>
+    <string name="crash_test_confirm">실제 충돌을 일으켜 메인 프로세스를 종료할까요?</string>
+    <string name="crash_report">비정상 종료 보고서</string>
+    <string name="crash_reports">비정상 종료 기록</string>
+    <string name="crash_restart">OruviaX 다시 열기</string>
+    <string name="crash_failed">충돌 보고서를 처리할 수 없습니다</string>
+</resources>

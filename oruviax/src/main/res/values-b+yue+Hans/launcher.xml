@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="launcher_folder_dissolve">修复文件夹解散动画消失</string>
+    <string name="launcher_framework_unavailable">呢个功能暂时用唔到</string>
+    <string name="launcher_unsupported">而家嘅系统桌面版本唔支援呢个功能。</string>
+    <string name="launcher_sync_failed">储存唔到，请重新开呢页再试</string>
+</resources>

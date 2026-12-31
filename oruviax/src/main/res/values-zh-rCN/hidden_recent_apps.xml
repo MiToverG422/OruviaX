@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hidden_recent_search">搜索应用名称或包名</string>
+    <string name="hidden_recent_count">已选 %1$d 个应用</string>
+    <string name="hidden_recent_add">添加包名</string>
+    <string name="hidden_recent_empty">未找到匹配的应用</string>
+    <string name="hidden_recent_retry">无法载入应用列表，点击重试</string>
+</resources>

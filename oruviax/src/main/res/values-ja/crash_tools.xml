@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="crash_intercept">アプリのクラッシュ処理</string>
+    <string name="crash_collect">クラッシュ診断情報を収集</string>
+    <string name="crash_collect_summary">システム情報、権限、ログ、スレッドスタックを添付</string>
+    <string name="crash_copy">レポート全体をコピー</string>
+    <string name="crash_section">クラッシュ処理</string>
+    <string name="crash_delete_confirm">端末内のクラッシュレポートをすべて削除しますか？</string>
+    <string name="crash_delete_reports">クラッシュ履歴を消去</string>
+    <string name="crash_demo">クラッシュレポートのプレビュー</string>
+    <string name="crash_demo_summary">サンプルを作成</string>
+    <string name="crash_export">レポート全体をエクスポート</string>
+    <string name="crash_intercept_summary">Java と Kotlin の例外を保存してレポートを開きます</string>
+    <string name="crash_no_report">クラッシュレポートはありません</string>
+    <string name="crash_test">テストクラッシュを発生</string>
+    <string name="crash_test_confirm">実際にクラッシュさせてメインプロセスを終了しますか？</string>
+    <string name="crash_report">クラッシュレポート</string>
+    <string name="crash_reports">クラッシュ履歴</string>
+    <string name="crash_restart">OruviaX を再起動</string>
+    <string name="crash_failed">クラッシュレポートを処理できませんでした</string>
+</resources>

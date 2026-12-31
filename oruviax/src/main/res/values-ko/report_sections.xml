@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="report_overview">보고서 개요</string>
+    <string name="report_device">기기 정보</string>
+    <string name="report_exception">예외 스택</string>
+    <string name="report_environment">실행 환경</string>
+    <string name="report_log">앱 로그</string>
+    <string name="report_threads">스레드 스택</string>
+    <string name="report_previous">이전</string>
+    <string name="report_next">다음</string>
+    <string name="report_id">보고서 ID</string>
+    <string name="report_time">발생 시간</string>
+    <string name="report_process">프로세스</string>
+    <string name="report_thread">스레드</string>
+    <string name="report_model">기기 모델</string>
+    <string name="report_product">제품</string>
+    <string name="report_board">메인보드</string>
+    <string name="report_hardware">하드웨어</string>
+    <string name="report_patch">보안 패치</string>
+    <string name="report_build">시스템 버전</string>
+    <string name="report_fingerprint">빌드 지문</string>
+    <string name="report_kernel">커널</string>
+    <string name="report_heap">프로세스 메모리</string>
+    <string name="report_free">여유</string>
+    <string name="report_total">할당됨</string>
+    <string name="report_max">한도</string>
+    <string name="report_device_code">기기 코드명</string>
+</resources>

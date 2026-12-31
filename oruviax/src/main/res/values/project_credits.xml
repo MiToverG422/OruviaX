@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="agreement_signature" translatable="false">%1$s · GitHub @MiToverG422</string>
+    <string name="project_name_yuki" translatable="false">YukiHook (YukiHookAPI)</string>
+    <string name="project_name_xposed_api" translatable="false">libxposed API</string>
+    <string name="project_name_xposed_service" translatable="false">libxposed Service</string>
+    <string name="project_name_coroutines" translatable="false">kotlinx.coroutines</string>
+    <string name="project_name_concurrent" translatable="false">AndroidX Concurrent Futures</string>
+    <string name="project_name_ksp" translatable="false">Kotlin Symbol Processing (KSP)</string>
+    <string name="project_name_r8" translatable="false">R8</string>
+    <string name="project_name_kavaref" translatable="false">KavaRef</string>
+    <string name="project_name_better_android" translatable="false">BetterAndroid</string>
+    <string name="project_name_hidden_api" translatable="false">AndroidHiddenApiBypass</string>
+    <string name="project_name_guava" translatable="false">Guava ListenableFuture</string>
+    <string name="project_name_annotations" translatable="false">JetBrains Java Annotations</string>
+    <string name="project_name_jspecify" translatable="false">JSpecify</string>
+    <string name="project_name_compose_mp" translatable="false">Compose Multiplatform</string>
+    <string name="project_name_androidx" translatable="false">AndroidX</string>
+    <string name="project_name_coui_open" translatable="false">COUI-OPEN</string>
+    <string name="project_name_compose" translatable="false">Jetpack Compose</string>
+    <string name="project_name_material" translatable="false">Material 3 Expressive</string>
+    <string name="project_name_dynamic_animation" translatable="false">AndroidX DynamicAnimation</string>
+    <string name="project_name_liquid_glass" translatable="false">AndroidLiquidGlass</string>
+    <string name="project_name_shapes" translatable="false">Kyant Shapes</string>
+    <string name="project_name_color_utilities" translatable="false">Material Color Utilities</string>
+    <string name="project_name_tyme" translatable="false">Tyme4j</string>
+    <string name="project_name_twemoji" translatable="false">Twemoji</string>
+    <string name="project_name_material_icons" translatable="false">Material Icons Rounded</string>
+    <string name="project_name_activity" translatable="false">AndroidX Activity Compose</string>
+    <string name="project_name_lifecycle" translatable="false">AndroidX Lifecycle</string>
+    <string name="project_name_navigation" translatable="false">Navigation 3</string>
+    <string name="project_name_navigation_event" translatable="false">AndroidX Navigation Event</string>
+    <string name="project_name_serialization" translatable="false">kotlinx.serialization</string>
+    <string name="project_name_core" translatable="false">AndroidX Core KTX</string>
+    <string name="project_name_annotation" translatable="false">AndroidX Annotation</string>
+    <string name="project_name_kotlin" translatable="false">Kotlin</string>
+    <string name="project_name_gradle" translatable="false">Gradle</string>
+    <string name="project_name_agp" translatable="false">Android Gradle Plugin</string>
+    <string name="project_name_junit" translatable="false">JUnit</string>
+    <string name="project_name_androidx_test" translatable="false">AndroidX Test</string>
+    <string name="project_name_compose_test" translatable="false">Compose UI Test</string>
+
+    <string name="credit_coui_open" translatable="false">MiToverG422 · AGPL-3.0</string>
+    <string name="credit_twemoji" translatable="false">© Twitter, Inc. · CC BY 4.0</string>
+    <string name="credit_highcapable" translatable="false">HighCapable (fankes) · Apache-2.0</string>
+    <string name="credit_libxposed" translatable="false">libxposed · Apache-2.0</string>
+    <string name="credit_ksp" translatable="false">KSP Team · Apache-2.0</string>
+    <string name="credit_r8" translatable="false">The R8 Project Authors · BSD-3-Clause</string>
+    <string name="credit_lsposed" translatable="false">LSPosed · Apache-2.0</string>
+    <string name="credit_jspecify" translatable="false">JSpecify · Apache-2.0</string>
+    <string name="credit_androidx" translatable="false">The Android Open Source Project · Apache-2.0</string>
+    <string name="credit_google" translatable="false">Google · Apache-2.0</string>
+    <string name="credit_kyant" translatable="false">Kyant (Kyant0) · Apache-2.0</string>
+    <string name="credit_tyme" translatable="false">6tail · MIT</string>
+    <string name="credit_jetbrains" translatable="false">JetBrains · Apache-2.0</string>
+    <string name="credit_gradle" translatable="false">Gradle, Inc. · Apache-2.0</string>
+    <string name="credit_junit" translatable="false">JUnit Team · EPL-1.0</string>
+</resources>

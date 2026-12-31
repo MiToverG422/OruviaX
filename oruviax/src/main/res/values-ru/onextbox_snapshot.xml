@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ONextBox ee2d691, values-ru/strings.xml. Preserve the original wording. -->
+<resources>
+    <string name="onextbox_references_title">Соглашения и ссылки</string>
+    <string name="onextbox_agreements_activation_section">Соглашения и уведомления об активации</string>
+    <string name="onextbox_agreement_terms_title">Условия и уведомление о функциях высокого риска</string>
+    <string name="onextbox_agreement_terms_summary">Осознайте риски, связанные с изменением настроек системы и поведения приложений</string>
+    <string name="onextbox_agreement_privacy_title">Уведомление о конфиденциальности и обработке данных</string>
+    <string name="onextbox_agreement_privacy_summary">Знайте, какие данные устройства считываются, сохраняются и отправляются по запросу</string>
+    <string name="onextbox_agreement_privileged_title">Уведомление о привилегиях Root и LSPosed</string>
+    <string name="onextbox_agreement_privileged_summary">Высокие привилегии позволяют изменять системные данные и внедрять их в процессы с заданной областью</string>
+    <string name="onextbox_agreement_esim_title">eSIM и соглашение о сетевой безопасности</string>
+    <string name="onextbox_agreement_esim_summary">Никогда не используйте эти функции для мошенничества, неправомерного использования личных данных или несанкционированного доступа</string>
+    <string name="onextbox_agreement_licenses_title">Программное обеспечение и лицензии с открытым исходным кодом</string>
+    <string name="onextbox_agreement_licenses_summary">ONextBox и его компоненты сторонних производителей остаются под собственными лицензиями</string>
+    <string name="onextbox_agreement_authorization_title">Право собственности на устройство и право на участие</string>
+    <string name="onextbox_agreement_authorization_summary">Это лишь подтверждает ваше право на использование устройства и его учетных записей; он не дает никаких дополнительных разрешений</string>
+    <string name="onextbox_references_ui_section">Интерфейсы пользовательского интерфейса и взаимодействия</string>
+    <string name="onextbox_reference_onextbox_coui_title">Плагин COUI 17.0.1</string>
+    <string name="onextbox_references_feature_section">Ссылки на избранные функции</string>
+    <string name="onextbox_references_library_section">Библиотеки и платформы</string>
+    <string name="onextbox_reference_androidx_summary">Проект Android с открытым исходным кодом · Apache-2.0</string>
+    <string name="onextbox_reference_androidx_palette_summary">AndroidX · Apache-2.0</string>
+    <string name="onextbox_references_development_section">Инструменты разработки и тестирования</string>
+    <string name="onextbox_reference_junit_summary">Команда JUnit · EPL-1.0</string>
+    <string name="onextbox_reference_espresso_summary">AndroidX · Apache-2.0</string>
+</resources>

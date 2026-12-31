@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="theme_store_vip_title">Unlock some VIP features</string>
+    <string name="theme_store_vip_summary">Unlock some client-side VIP features</string>
+    <string name="phone_manager_skip_countdown_title">Remove all dialog countdowns</string>
+    <string name="phone_manager_skip_countdown_summary">Skip the countdown when adding apps to the allowlist</string>
+    <string name="phone_manager_risk_cloud_title">Hide risk-app Fluid Cloud alerts</string>
+    <string name="phone_manager_risk_cloud_summary">Use ordinary risk notifications instead of Fluid Cloud alerts</string>
+    <string name="secure_pay_hide_risk_cloud_title">Hide payment risk Live Alerts</string>
+    <string name="secure_pay_hide_risk_cloud_summary">Hide payment risk Live Alerts</string>
+    <string name="theme_store_ads_title">Remove ads</string>
+    <string name="theme_store_ads_summary">Block splash ads, floating promotions, promotional pop-ups and identified ad cards</string>
+    <string name="theme_store_night_title">Dark mode theme</string>
+    <string name="theme_store_night_summary">Load the applied theme’s icons and other resources in scoped apps. Reopen affected apps after changing this setting.</string>
+    <string name="oshare_unlimited_title">Remove the 10-minute limit</string>
+    <string name="oshare_unlimited_summary">Set visibility to Everyone</string>
+    <string name="photopicker_group">Photo selection</string>
+    <string name="photopicker_native">Use native photo picker</string>
+    <string name="photopicker_native_summary">Use the Android photo picker for selecting photos and videos</string>
+    <string name="capture_group_screenshot_options">Screenshot options</string>
+    <string name="hide_screenshot_floating_title">Exclude floating apps from screenshots</string>
+    <string name="hide_screenshot_floating_summary">Exclude supported floating app windows and picture-in-picture layers from system screenshots</string>
+    <string name="keyguard_aod_screenshot_title">AOD screenshots</string>
+    <string name="keyguard_aod_screenshot_summary">Use power + volume down on the always-on display, requires a system restart</string>
+    <string name="keyguard_screen_off_recording_title">Lock screen recording</string>
+    <string name="keyguard_screen_off_recording_summary">Keep a recording you start in the system recorder running when the screen turns off</string>
+    <string name="sidebar_allow_apps_title">Remove app selection restrictions</string>
+    <string name="sidebar_allow_apps_summary">Show apps filtered by the system in the sidebar app picker</string>
+    <string name="sidebar_allow_in_apps_title">Remove in-app sidebar restrictions</string>
+    <string name="sidebar_allow_in_apps_summary">Allow the sidebar in restricted apps and screens</string>
+    <string name="feature_group_aod_brightness">AOD brightness</string>
+    <string name="feature_aod_enhance_toggle_title">Custom AOD brightness</string>
+    <string name="feature_aod_dark_brightness_label">AOD brightness before screen off (dark ambient)</string>
+    <string name="feature_aod_bright_brightness_label">AOD brightness before screen off (bright ambient)</string>
+    <string name="feature_aod_multiplier_label">AOD auto brightness multiplier while running</string>
+    <string name="feature_group_aod_features">AOD features</string>
+    <string name="feature_aod_all_day_unlock_title">Unlock all-day panoramic AOD</string>
+    <string name="feature_aod_single_click_block_title">Block AOD single-tap wake</string>
+</resources>

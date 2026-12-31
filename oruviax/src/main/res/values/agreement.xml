@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="agreement_accept">I have read and agree</string>
+    <string name="agreement_updated">Updated %1$s</string>
+    <string name="agreement_lead">OruviaX is a free, ad-free tool for viewing device information and customizing the interface\nUse it only on devices you are authorized to manage</string>
+    <string name="agreement_access_title">Activation and permissions</string>
+    <string name="agreement_access">First-time activation requires verified root access and a connection to a compatible Xposed framework (API 102 or later)\nDepending on the scopes you select, the module can run in the launcher, system apps, System UI and the Android framework\nFeature switches are off by default. The framework saves your settings on this device\nAfter activation, the app may check again at launch or when it returns to the foreground</string>
+    <string name="agreement_risk">Root access can affect your system and data. Back up important data before granting access\nYou can revoke access or disable the module in the respective manager at any time</string>
+    <string name="agreement_local_title">Data on this device</string>
+    <string name="agreement_local">OruviaX reads device details, system information and app icons locally to display device information and feature shortcuts\nBattery details may include battery and chip serial numbers. Hide them before sharing screenshots\nCopying a field to the system clipboard requires your confirmation</string>
+    <string name="agreement_storage">Appearance, layout, setup progress and search history are stored on this device\nDelete searches on the search page or clear app data in system settings to reset local preferences</string>
+    <string name="agreement_network_title">Network access and updates</string>
+    <string name="agreement_network">The app contacts GitHub to check for or download updates, load contributor avatars and fetch the donor list\nThe service may receive request details such as your IP address\nUpdate checks at launch are off by default. Installation requires system confirmation\nExternal links are subject to the privacy policies of the services you open</string>
+    <string name="agreement_rights_title">Licenses and attribution</string>
+    <string name="agreement_rights">Original OruviaX code is licensed under GNU AGPL v3. Some designs and implementations come from ONextBox\nThird-party code and assets retain their own credits and licenses\nSee Agreements and references in About for authors, sources and licenses</string>
+    <string name="agreement_source">Project home</string>
+    <string name="agreement_license">Full license</string>
+    <string name="agreement_group_module">Module and framework</string>
+    <string name="agreement_group_indirect">Transitive dependencies</string>
+</resources>

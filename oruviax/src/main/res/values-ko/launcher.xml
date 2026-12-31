@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="launcher_folder_dissolve">폴더 해제 애니메이션이 사라지는 문제 수정</string>
+    <string name="launcher_framework_unavailable">이 기능은 일시적으로 사용할 수 없습니다</string>
+    <string name="launcher_unsupported">현재 시스템 런처 버전에서는 이 기능을 지원하지 않습니다.</string>
+    <string name="launcher_sync_failed">저장하지 못했습니다. 페이지를 다시 열고 시도하세요.</string>
+</resources>

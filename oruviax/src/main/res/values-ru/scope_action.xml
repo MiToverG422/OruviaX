@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_restart_all_scope_title">Перезапустить все области</string>
+    <string name="feature_restart_all_scope_confirm_title">Перезапустить все области?</string>
+    <string name="launcher_restart_title">Перезапустить выбранные приложения?</string>
+    <string name="launcher_restart_summary">Приложение будет остановлено. При следующем запуске оно загрузит настройки модуля.\n\n%1$s</string>
+    <string name="restart_scope_entry">%1$s (%2$s)</string>
+    <string name="launcher_restart_accept">Перезапустить</string>
+    <string name="launcher_restart_requested">Запрос на перезапуск отправлен</string>
+    <string name="launcher_restart_failed">Не удалось перезапустить приложение. Проверьте root-доступ и область действия модуля.</string>
+    <string name="desk_reoptimize_scope">Оптимизировать заново</string>
+    <string name="feature_reoptimize_all_scope_title">Заново оптимизировать все области</string>
+    <string name="feature_reoptimize_all_scope_confirm_title">Заново оптимизировать все области?</string>
+    <string name="scope_reoptimize_title">Заново оптимизировать выбранные приложения?</string>
+    <string name="scope_reoptimize_summary">Локальные профили компиляции будут очищены, а следующие приложения — оптимизированы заново.\n\n%1$s</string>
+    <string name="scope_reoptimize_running">Идёт повторная оптимизация…</string>
+    <string name="scope_reoptimize_done">Повторная оптимизация завершена</string>
+    <string name="scope_reoptimize_partial">Оптимизировано приложений: %1$d, не удалось: %2$d</string>
+    <string name="scope_reoptimize_failed">Не удалось выполнить повторную оптимизацию. Проверьте root-доступ и область действия модуля.</string>
+</resources>

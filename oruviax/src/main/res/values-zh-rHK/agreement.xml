@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="agreement_accept">我已閱讀並同意</string>
+    <string name="agreement_updated">更新於 %1$s</string>
+    <string name="agreement_lead">OruviaX 是一款免費且不含廣告的工具，可查看裝置資料及自訂介面，請只在你有權管理的裝置上使用</string>
+    <string name="agreement_access_title">啟用及權限</string>
+    <string name="agreement_access">首次啟用時，必須驗證 Root 權限，並連接至兼容的 Xposed 框架（API 102 或以上版本）\n模組按你勾選的作用域在系統桌面、系統應用程式、系統介面及 Android 系統框架中生效\n功能開關預設關閉，設定由框架儲存在裝置上。啟用後，應用程式會在啟動或返回前景時再次檢查狀態</string>
+    <string name="agreement_risk">Root 權限可能影響系統及資料，授權前請先備份重要資料\n你可隨時在相應的管理工具中撤銷授權或停用模組</string>
+    <string name="agreement_local_title">本機資料</string>
+    <string name="agreement_local">應用程式會在本機讀取裝置、系統及應用程式圖示的資料，用以顯示裝置詳細資料及各項功能的入口\n電池詳細資料可能包括電池及晶片的序號，分享螢幕截圖前請先遮蓋這些資料\n只有在你確認複製後，所選內容才會寫入系統剪貼簿</string>
+    <string name="agreement_storage">外觀、佈局、啟用進度及搜尋記錄均儲存在本機\n你可在搜尋頁面刪除記錄，或在系統設定中清除應用程式資料，以重設本機設定</string>
+    <string name="agreement_network_title">網絡連接及更新</string>
+    <string name="agreement_network">檢查或下載更新、載入貢獻者頭像及捐贈名單時，應用程式會連接至 GitHub。服務供應商可能會收到 IP 位址等請求資料\n「啟動時檢查更新」預設為關閉，安裝更新時須經系統確認\n開啟外部連結後，適用相關服務的私隱政策</string>
+    <string name="agreement_rights_title">授權及署名</string>
+    <string name="agreement_rights">OruviaX 自行開發的程式碼採用 GNU AGPL v3 授權。本項目沿用 ONextBox 的部分設計及實作\n第三方程式碼及素材保留各自的署名及授權條款\n作者、來源及授權資料詳見「關於」內的「協議與引用內容」</string>
+    <string name="agreement_source">項目主頁</string>
+    <string name="agreement_license">授權條款全文</string>
+    <string name="agreement_group_module">模組及框架</string>
+    <string name="agreement_group_indirect">間接依賴項目</string>
+</resources>

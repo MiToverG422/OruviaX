@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reference_detail_title">Chi tiết tài liệu tham khảo</string>
+    <string name="reference_info">Thông tin cơ bản</string>
+    <string name="reference_author">Tác giả và tổ chức</string>
+    <string name="reference_version">Phiên bản</string>
+    <string name="reference_artifact">Tọa độ thư viện</string>
+    <string name="reference_identifier">Mã định danh dự án</string>
+    <string name="reference_license">Giấy phép nguồn mở</string>
+    <string name="reference_license_text">Xem toàn văn giấy phép</string>
+    <string name="reference_website">Trang chủ dự án</string>
+    <string name="reference_source">Mã nguồn</string>
+    <string name="reference_links">Liên kết liên quan</string>
+    <string name="reference_revision">Bản sửa đổi mã nguồn</string>
+    <string name="reference_module">Mô-đun cục bộ</string>
+</resources>

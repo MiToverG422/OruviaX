@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="report_overview">Overview</string>
+    <string name="report_device">Device information</string>
+    <string name="report_exception">Exception stack</string>
+    <string name="report_environment">Runtime environment</string>
+    <string name="report_log">App logs</string>
+    <string name="report_threads">Thread stacks</string>
+    <string name="report_previous">Previous</string>
+    <string name="report_next">Next</string>
+    <string name="report_id">Report ID</string>
+    <string name="report_time">Crash time</string>
+    <string name="report_process">Process</string>
+    <string name="report_thread">Thread</string>
+    <string name="report_model">Device model</string>
+    <string name="report_product">Product</string>
+    <string name="report_board">Board</string>
+    <string name="report_hardware">Hardware</string>
+    <string name="report_patch">Security patch</string>
+    <string name="report_build">System version</string>
+    <string name="report_fingerprint">Build fingerprint</string>
+    <string name="report_kernel">Kernel</string>
+    <string name="report_heap">Process memory</string>
+    <string name="report_free">Free</string>
+    <string name="report_total">Allocated</string>
+    <string name="report_max">Limit</string>
+    <string name="report_device_code">Device codename</string>
+</resources>

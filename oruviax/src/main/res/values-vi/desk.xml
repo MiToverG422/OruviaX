@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desk_folder">Thư mục</string>
+    <string name="desk_rename">Đổi tên</string>
+    <string name="desk_done">Xong</string>
+    <string name="desk_multi">Chọn nhiều</string>
+    <string name="desk_all">Chọn tất cả</string>
+    <string name="desk_none">Bỏ chọn</string>
+    <string name="desk_group">Tạo thư mục</string>
+    <string name="desk_larger">Phóng to</string>
+    <string name="desk_smaller">Thu nhỏ</string>
+    <string name="desk_folder_larger">Mở rộng thư mục</string>
+    <string name="desk_folder_smaller">Thu gọn thư mục</string>
+    <string name="desk_folder_open">Mở thư mục</string>
+    <string name="desk_four">Nút thư mục lưới 2 × 2</string>
+    <string name="desk_nine">Nút thư mục lưới 3 × 3</string>
+    <string name="desk_featured">Nút thư mục lưới phân cấp</string>
+    <string name="desk_dissolve">Bỏ nhóm</string>
+    <string name="desk_customise">Biểu tượng và bố cục</string>
+    <string name="desk_reset_layout">Đặt lại bố cục màn hình chính</string>
+    <string name="desk_reset_layout_detail">Khôi phục bố cục mặc định của trang Tính năng? Tất cả thư mục sẽ được tách nhóm, mỗi biểu tượng sẽ chiếm một ô và trở về thứ tự mặc định</string>
+    <string name="desk_reset_confirm">Đặt lại</string>
+    <string name="desk_width">Chiều rộng khung</string>
+    <string name="desk_columns">%1$d cột</string>
+    <string name="desk_icon_size">Kích thước biểu tượng</string>
+    <string name="desk_radius">Độ bo góc</string>
+    <string name="desk_label_size">Cỡ chữ tên biểu tượng</string>
+    <string name="desk_hide_labels">Ẩn tên biểu tượng</string>
+    <string name="desk_open">Mở</string>
+    <string name="desk_open_app">Mở ứng dụng</string>
+    <string name="desk_restart_scope">Khởi động lại ứng dụng trong phạm vi</string>
+    <string name="desk_app_info">Thông tin ứng dụng</string>
+    <string name="desk_dissolve_detail">Khi bỏ nhóm, các biểu tượng trong thư mục sẽ chuyển sang thẻ Tính năng</string>
+    <string name="desk_folder_style">Kiểu thư mục</string>
+    <string name="desk_resize">Đổi kích thước</string>
+    <string name="desk_rect">Vuông bo góc</string>
+    <string name="desk_superellipse">Siêu elip</string>
+    <string name="desk_circle">Hình tròn</string>
+    <string name="desk_effects">Hiệu ứng hình ảnh</string>
+    <string name="desk_folder_blur">Làm mờ thư mục</string>
+    <string name="desk_folder_light">Ánh sáng thư mục</string>
+    <string name="desk_icon_glow">Quầng sáng biểu tượng</string>
+    <string-array name="desk_demo_labels">
+        <item>Máy ảnh</item>
+        <item>Thời tiết</item>
+        <item>Đồng hồ</item>
+        <item>Công cụ</item>
+        <item>Ảnh</item>
+        <item>Ghi chú</item>
+        <item>Tin nhắn</item>
+        <item>Thư</item>
+        <item>Lịch</item>
+        <item>Nhạc</item>
+    </string-array>
+</resources>

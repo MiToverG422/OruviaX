@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desktop_category_layout">レイアウトとウィジェット</string>
+    <string name="feature_group_layout">レイアウト</string>
+    <string name="feature_launcher_layout_unlock_title">ランチャー レイアウトのロックを解除します</string>
+    <string name="feature_launcher_layout_unlock_summary">ランチャーのレイアウト編集制限のロックを解除します</string>
+    <string name="launcher_custom_grid_title">ホーム画面のグリッドをカスタマイズ</string>
+    <string name="launcher_custom_grid_columns">列数</string>
+    <string name="launcher_custom_grid_rows">行数</string>
+    <string name="launcher_custom_grid_columns_value">%1$d 列</string>
+    <string name="launcher_custom_grid_rows_value">%1$d 行</string>
+    <string name="launcher_custom_grid_apply_failed">カスタムレイアウトを適用できませんでした、後でもう一度お試しください</string>
+    <string name="launcher_group_widgets">ウィジェット</string>
+    <string name="feature_launcher_hide_widget_labels_title">ウィジェットのラベルを非表示にする</string>
+    <string name="feature_launcher_hide_widget_labels_summary">ホーム画面のウィジェットとカードの下の名前を非表示にする</string>
+    <string name="desktop_category_search">検索バー</string>
+    <string name="feature_launcher_taskbar_search_box_title">タスクバーの検索ボックス</string>
+    <string name="feature_launcher_taskbar_search_box_summary">非表示の検索ボックスのエントリを復元し、選択したランチャー エディションに切り替える</string>
+    <string name="feature_launcher_search_bar_mode_china">中国</string>
+    <string name="feature_launcher_search_bar_mode_international">グローバル</string>
+    <string name="feature_launcher_search_bar_mode_off">オフ</string>
+    <string name="launcher_search_width_china">中国版検索バーの幅</string>
+    <string name="launcher_search_width_google">Google 検索バーの幅</string>
+    <string name="feature_launcher_search_compatibility_title">折りたたみ端末 / Pad の検索バー修正</string>
+    <string name="feature_launcher_search_compatibility_summary">折りたたみ画面の切り替えや Pad の回転後に検索バーが消える問題を修正</string>
+    <string name="launcher_group_page_indicator">ページインジケーター</string>
+    <string name="page_indicator_tap_title">ページインジケーターのタップ</string>
+    <string name="page_indicator_tap_summary">ホーム画面のページインジケーターをタップしたときに開くアプリ。ページインジケーター設定で標準の Breeno スイッチをオンのままにしてください</string>
+    <string name="page_indicator_tap_breeno">Breeno</string>
+    <string name="page_indicator_tap_google_search">Google 検索</string>
+    <string name="launcher_group_dock">Dock</string>
+    <string name="launcher_dock">ホーム画面の Dock を有効化</string>
+    <string name="launcher_dock_summary">ホーム画面下部の Dock の背景を表示</string>
+    <string name="launcher_dock_blur">ホーム画面の Dock をぼかす</string>
+    <string name="launcher_dock_blur_summary">システムの背景ぼかしを使用</string>
+    <string name="launcher_dock_corners">Dock の角丸</string>
+    <string name="custom_system_default">システムの既定値</string>
+    <string name="launcher_dock_follow_icon_radius">ホーム画面のアイコンの角丸に合わせる</string>
+    <string name="launcher_dock_custom_radius">カスタムの角丸半径</string>
+    <string name="launcher_group_effects">視覚効果</string>
+    <string name="launcher_force_blur_title">ホームのぼかし効果を強制的に有効化</string>
+</resources>

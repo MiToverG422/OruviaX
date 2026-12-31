@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ONextBox ee2d691, values/strings.xml. Preserve the original wording. -->
+<resources>
+    <string name="onextbox_references_title">Agreements and references</string>
+    <string name="onextbox_agreements_activation_section">Activation agreements and notices</string>
+    <string name="onextbox_agreement_terms_title">Terms and high-risk feature notice</string>
+    <string name="onextbox_agreement_terms_summary">Understand the risks of changing system settings and app behavior</string>
+    <string name="onextbox_agreement_privacy_title">Privacy and data processing notice</string>
+    <string name="onextbox_agreement_privacy_summary">Know what device data is read, stored, and sent when requested</string>
+    <string name="onextbox_agreement_privileged_title">Root and LSPosed privilege notice</string>
+    <string name="onextbox_agreement_privileged_summary">High privileges can modify system data and inject into scoped processes</string>
+    <string name="onextbox_agreement_esim_title">eSIM and network security agreement</string>
+    <string name="onextbox_agreement_esim_summary">Never use these features for fraud, identity misuse, or unauthorized access</string>
+    <string name="onextbox_agreement_licenses_title">Open-source software and licenses</string>
+    <string name="onextbox_agreement_licenses_summary">ONextBox and its third-party components remain under their own licenses</string>
+    <string name="onextbox_agreement_authorization_title">Device ownership and eligibility</string>
+    <string name="onextbox_agreement_authorization_summary">This only confirms your right to use the device and its accounts; it grants no extra permission</string>
+    <string name="onextbox_references_ui_section">UI and interaction frameworks</string>
+    <string name="onextbox_reference_onextbox_coui_title">COUI 17.0.1 Plugin</string>
+    <string name="onextbox_reference_onextbox_coui_summary" translatable="false">MiToverG</string>
+    <string name="onextbox_reference_coui_title" translatable="false">COUI 1.1.0</string>
+    <string name="onextbox_reference_coui_summary" translatable="false">suqi8 · Apache-2.0</string>
+    <string name="onextbox_reference_material_icons_title" translatable="false">Material Icons</string>
+    <string name="onextbox_reference_material_icons_summary" translatable="false">Google · Apache-2.0</string>
+    <string name="onextbox_reference_gaze_capsule_title" translatable="false">Gaze Capsule</string>
+    <string name="onextbox_reference_gaze_capsule_summary" translatable="false">MochaRealm</string>
+    <string name="onextbox_reference_capsule_title" translatable="false">Capsule</string>
+    <string name="onextbox_reference_capsule_summary" translatable="false">Kyant0 · Apache-2.0</string>
+    <string name="onextbox_reference_liquid_glass_title" translatable="false">AndroidLiquidGlass</string>
+    <string name="onextbox_reference_liquid_glass_summary" translatable="false">Kyant0 · Apache-2.0</string>
+    <string name="onextbox_references_feature_section">Selected feature references</string>
+    <string name="onextbox_reference_oshin_title" translatable="false">OShin</string>
+    <string name="onextbox_reference_oshin_summary" translatable="false">suqi8 · AGPL-3.0</string>
+    <string name="onextbox_reference_luckytool_title" translatable="false">LuckyTool</string>
+    <string name="onextbox_reference_luckytool_summary" translatable="false">luckyzyx · GPL-3.0</string>
+    <string name="onextbox_reference_inxlocker_title" translatable="false">InxLocker</string>
+    <string name="onextbox_reference_inxlocker_summary" translatable="false">Chimioo · GPL-3.0</string>
+    <string name="onextbox_reference_corepatch_title" translatable="false">CorePatch N</string>
+    <string name="onextbox_reference_corepatch_summary" translatable="false">LSPosed · GNU GPL v2.0</string>
+    <string name="onextbox_reference_nrfr_title" translatable="false">Nrfr</string>
+    <string name="onextbox_reference_nrfr_summary" translatable="false">Ackites · Apache-2.0</string>
+    <string name="onextbox_reference_browser_purify_title" translatable="false">oppo-browser-purify</string>
+    <string name="onextbox_reference_browser_purify_summary" translatable="false">Roy (fentia) · MIT</string>
+    <string name="onextbox_references_library_section">Libraries and frameworks</string>
+    <string name="onextbox_reference_dexkit_title" translatable="false">DexKit</string>
+    <string name="onextbox_reference_dexkit_summary" translatable="false">LuckyPray · LGPL-3.0</string>
+    <string name="onextbox_reference_libsu_title" translatable="false">libsu</string>
+    <string name="onextbox_reference_libsu_summary" translatable="false">topjohnwu · Apache-2.0</string>
+    <string name="onextbox_reference_hidden_api_bypass_title" translatable="false">AndroidHiddenApiBypass</string>
+    <string name="onextbox_reference_hidden_api_bypass_summary" translatable="false">LSPosed · Apache-2.0</string>
+    <string name="onextbox_reference_yukihook_api_title" translatable="false">YukiHookAPI</string>
+    <string name="onextbox_reference_yukihook_api_summary" translatable="false">HighCapable · Apache-2.0</string>
+    <string name="onextbox_reference_xposed_api_title" translatable="false">libxposed API</string>
+    <string name="onextbox_reference_xposed_api_summary" translatable="false">libxposed · Apache-2.0</string>
+    <string name="onextbox_reference_xposed_service_title" translatable="false">libxposed service</string>
+    <string name="onextbox_reference_xposed_service_summary" translatable="false">libxposed · Apache-2.0</string>
+    <string name="onextbox_reference_material_kolor_title" translatable="false">MaterialKolor</string>
+    <string name="onextbox_reference_material_kolor_summary" translatable="false">jordond · MIT</string>
+    <string name="onextbox_reference_jetpack_compose_title" translatable="false">Jetpack Compose</string>
+    <string name="onextbox_reference_jetpack_compose_summary" translatable="false">AndroidX · Apache-2.0</string>
+    <string name="onextbox_reference_androidx_title" translatable="false">AndroidX</string>
+    <string name="onextbox_reference_androidx_summary">Android Open Source Project · Apache-2.0</string>
+    <string name="onextbox_reference_androidx_palette_title" translatable="false">AndroidX Palette</string>
+    <string name="onextbox_reference_androidx_palette_summary">AndroidX · Apache-2.0</string>
+    <string name="onextbox_references_development_section">Development and testing tools</string>
+    <string name="onextbox_reference_kotlin_title" translatable="false">Kotlin</string>
+    <string name="onextbox_reference_kotlin_summary" translatable="false">JetBrains · Apache-2.0</string>
+    <string name="onextbox_reference_android_gradle_plugin_title" translatable="false">Android Gradle Plugin</string>
+    <string name="onextbox_reference_android_gradle_plugin_summary" translatable="false">Android · Apache-2.0</string>
+    <string name="onextbox_reference_ksp_title" translatable="false">Kotlin Symbol Processing</string>
+    <string name="onextbox_reference_ksp_summary" translatable="false">Google · Apache-2.0</string>
+    <string name="onextbox_reference_junit_title" translatable="false">JUnit</string>
+    <string name="onextbox_reference_junit_summary">JUnit Team · EPL-1.0</string>
+    <string name="onextbox_reference_espresso_title" translatable="false">Espresso</string>
+    <string name="onextbox_reference_espresso_summary">AndroidX · Apache-2.0</string>
+</resources>

@@ -1,0 +1,490 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Navigation -->
+    <string name="tab_features">Tính năng</string>
+    <string name="tab_home">Trang chủ</string>
+    <string name="tab_about">Giới thiệu</string>
+    <string name="app_settings">Cài đặt ứng dụng</string>
+    <string name="app_settings_general">Chung</string>
+    <string name="setting_app_language">Ngôn ngữ ứng dụng</string>
+    <string name="language_system">Theo hệ thống</string>
+    <!-- Home -->
+    <string name="home_view_update">Xem bản cập nhật</string>
+    <string name="home_card_show_hybrid">Chuyển sang thẻ kết hợp</string>
+    <string name="home_card_show_classic">Chuyển sang thẻ cổ điển</string>
+    <string name="home_support_notice_title">Thông báo thay đổi phạm vi hỗ trợ</string>
+    <string name="home_support_notice_summary">Hiện ưu tiên hỗ trợ ColorOS 17</string>
+    <string name="home_support_notice_dismiss">Đóng và không hiển thị lại</string>
+    <string name="home_info_root">Trạng thái gốc của</string>
+    <string name="home_status_lsp">Trạng thái LSPosed</string>
+    <string name="home_status_root_missing">Quyền truy cập root không được cấp</string>
+    <string name="home_status_root_granted">Đã cấp quyền truy cập root</string>
+    <string name="lsp_status_checking">Đang kiểm tra…</string>
+    <string name="lsp_status_module_disabled">Mô-đun không được bật trong LSPosed</string>
+    <string name="lsp_status_ready">Đã sẵn sàng</string>
+    <string name="lsp_status_unknown">Không thể xác nhận trạng thái bật</string>
+    <string name="home_info_region">Quốc gia / Khu vực</string>
+    <string name="home_info_android_api">Android / API</string>
+    <string name="home_dash_android_api_format">Android %1$s / API %2$d</string>
+    <string name="home_android_easter_egg">Trứng Phục sinh Android %1$d</string>
+    <string name="info_device_model">Mẫu thiết bị</string>
+    <string name="home_info_system_version">Phiên bản hệ thống</string>
+    <string name="home_info_system_architecture">Kiến trúc hệ thống</string>
+    <string name="home_info_system_fingerprint">Dấu vân tay hệ thống</string>
+    <string name="home_info_kernel_version">Phiên bản hạt nhân</string>
+    <string name="home_info_unknown">Không rõ</string>
+    <string name="home_copy_title">Sao chép %1$s?</string>
+    <string name="home_copy_action">Sao chép</string>
+    <string name="home_copy_failed">Không sao chép được. Vui lòng thử lại</string>
+    <string name="feature_updates_device">Thông tin thiết bị</string>
+    <string name="device_details_summary">Pin, RAM, bộ nhớ lưu trữ và màn hình</string>
+    <string name="home_region_europe">Châu Âu</string>
+    <string name="home_region_latam">Mỹ Latinh</string>
+    <string name="home_region_mea">Trung Đông và châu Phi</string>
+    <string name="home_region_global">Toàn cầu</string>
+    <!-- Device -->
+    <string name="feature_esim_diag_yes">Có</string>
+    <string name="battery_health_status_label">Tình trạng</string>
+    <string name="battery_health_good">Tốt</string>
+    <string name="battery_health_overheat">Quá nóng</string>
+    <string name="battery_health_dead">Hỏng</string>
+    <string name="battery_health_over_voltage">Quá áp</string>
+    <string name="battery_health_failure">Lỗi</string>
+    <string name="battery_health_cold">Quá lạnh</string>
+    <string name="diagnostics_loading">Đang tải…</string>
+    <string name="device_missing_permission">Không được cung cấp hoặc không có quyền đọc</string>
+    <string name="device_unknown_hardware">Không rõ (không có dữ liệu hoặc quyền truy cập)</string>
+    <string name="common_yes">Có</string>
+    <string name="common_no">Không</string>
+    <string name="device_raw_date">%1$s (giá trị gốc; chưa xác định định dạng ngày)</string>
+    <string name="device_raw_code">%1$s (mã gốc của trình điều khiển)</string>
+    <string name="device_source_ac">Bộ sạc AC</string>
+    <string name="device_source_wireless">Không dây</string>
+    <string name="device_source_dock">Đế sạc</string>
+    <string name="device_source_none">Chưa kết nối</string>
+    <string name="device_battery_serial">Số sê-ri pin</string>
+    <string name="device_battery_ic_serial">Số sê-ri IC pin (trình điều khiển)</string>
+    <string name="device_battery_manufacture_date">Ngày sản xuất pin</string>
+    <string name="device_battery_first_use">Ngày sử dụng lần đầu</string>
+    <string name="device_cell_manufacturer">Nhà sản xuất cell pin</string>
+    <string name="device_battery_system_model">Mã mẫu pin do hệ thống báo cáo</string>
+    <string name="device_battery_type">Loại pin (mã trình điều khiển)</string>
+    <string name="device_battery_chemistry">Công nghệ hóa học của pin</string>
+    <string name="device_battery_chem_id">Mã hóa học cell pin</string>
+    <string name="device_gauge_model">Mẫu bộ đo dung lượng pin</string>
+    <string name="device_gauge_vendor">Mã nhà sản xuất bộ đo pin</string>
+    <string name="device_gauge_type">Mã loại bộ đo pin</string>
+    <string name="device_battery_auth">Xác thực pin (trình điều khiển)</string>
+    <string name="device_auth_pass">Đạt</string>
+    <string name="device_auth_fail">Không đạt</string>
+    <string name="device_battery_part_status">Trạng thái linh kiện pin (hệ thống)</string>
+    <string name="device_part_original">Linh kiện ban đầu</string>
+    <string name="device_part_replaced">Linh kiện thay thế</string>
+    <string name="device_battery_soh">Độ khỏe SOH (hệ thống / trình điều khiển)</string>
+    <string name="device_battery_ui_soh">Độ khỏe hiển thị (trình điều khiển)</string>
+    <string name="device_battery_cycles">Số chu kỳ sạc đầy đủ</string>
+    <string name="device_battery_ui_cycles">Số chu kỳ hiển thị (trường trình điều khiển)</string>
+    <string name="device_battery_fcc">Dung lượng sạc đầy hiện tại (FCC)</string>
+    <string name="device_battery_design">Dung lượng thiết kế (trình điều khiển)</string>
+    <string name="device_battery_rated">Dung lượng định mức (cấu hình hệ thống)</string>
+    <string name="device_battery_typical">Dung lượng điển hình (cấu hình hệ thống)</string>
+    <string name="device_battery_ratio">Tỷ lệ dung lượng ước tính (FCC ÷ thiết kế)</string>
+    <string name="device_battery_system_fcc">Dung lượng sạc đầy của hệ thống</string>
+    <string name="device_battery_system_design">Dung lượng thiết kế của hệ thống</string>
+    <string name="device_battery_qmax">Dung lượng hóa học Qmax (trình điều khiển)</string>
+    <string name="device_battery_rm">Dung lượng còn lại (RM trình điều khiển)</string>
+    <string name="device_battery_charge_counter">Điện tích còn lại (bộ đếm hệ thống)</string>
+    <string name="device_battery_used_flag">Cờ đã sử dụng (giá trị gốc)</string>
+    <string name="device_battery_present">Có pin</string>
+    <string name="device_battery_level">Mức pin hiện tại</string>
+    <string name="device_battery_status">Trạng thái sạc</string>
+    <string name="device_status_charging">Đang sạc</string>
+    <string name="device_status_discharging">Đang xả</string>
+    <string name="device_status_not_charging">Không sạc</string>
+    <string name="device_status_full">Đã sạc đầy</string>
+    <string name="device_battery_power_source">Nguồn điện</string>
+    <string name="device_battery_temperature">Nhiệt độ pin</string>
+    <string name="device_battery_voltage">Điện áp pin</string>
+    <string name="device_battery_ocv">Điện áp hở mạch (ước tính trình điều khiển)</string>
+    <string name="device_battery_current">Dòng điện tức thời</string>
+    <string name="device_battery_average_current">Dòng điện trung bình (hệ thống)</string>
+    <string name="device_battery_power">Công suất pin (ước tính điện áp × dòng điện)</string>
+    <string name="device_battery_energy">Năng lượng còn lại (bộ đếm hệ thống)</string>
+    <string name="device_battery_min_voltage">Điện áp thiết kế tối thiểu</string>
+    <string name="device_battery_undervoltage">Ngưỡng điện áp thấp (trình điều khiển)</string>
+    <string name="device_battery_gauge_voltage">Điện áp bộ đo pin</string>
+    <string name="device_usb_online">Nguồn USB đang kết nối</string>
+    <string name="device_usb_type">Loại nguồn USB</string>
+    <string name="device_usb_voltage">Điện áp đầu vào USB</string>
+    <string name="device_usb_current">Dòng điện đầu vào USB</string>
+    <string name="device_usb_power">Công suất đầu vào USB (ước tính điện áp × dòng điện)</string>
+    <string name="device_input_current_max">Giới hạn dòng điện đầu vào</string>
+    <string name="device_input_voltage_max">Giới hạn điện áp đầu vào</string>
+    <string name="device_input_power_max">Giới hạn công suất đầu vào (điện áp × dòng điện)</string>
+    <string name="device_usb_current_limit">Hạn dòng đầu vào (trình điều khiển USB)</string>
+    <string name="device_fast_charging">Sạc nhanh (trình điều khiển)</string>
+    <string name="device_vooc_active">Đang sạc VOOC</string>
+    <string name="device_pps_active">Đang sạc PPS</string>
+    <string name="device_adapter_power">Công suất bộ sạc (trình điều khiển)</string>
+    <string name="device_charging_capability">Công suất sạc hỗ trợ của thiết bị (trình điều khiển)</string>
+    <string name="device_charging_technology">Mã công nghệ sạc</string>
+    <string name="device_charging_protocol">Mã giao thức sạc</string>
+    <string name="device_wireless_online">Nguồn không dây đang kết nối</string>
+    <string name="device_time_to_full">Thời gian sạc đầy (ước tính hệ thống)</string>
+    <string name="device_minutes_estimate">Khoảng %1$d phút</string>
+    <string name="device_battery">Pin</string>
+    <string name="device_battery_summary">Mức pin, tình trạng, sạc và thông tin sản xuất</string>
+    <string name="device_memory">RAM và bộ nhớ lưu trữ</string>
+    <string name="device_memory_summary">RAM, thông số bộ nhớ lưu trữ và dung lượng trống</string>
+    <string name="device_screen">Màn hình</string>
+    <string name="device_screen_summary">Tấm nền, độ phân giải, tần số quét và màu sắc</string>
+    <string name="device_refresh">Làm mới thông tin thiết bị</string>
+    <string name="device_updated">Cập nhật lúc %1$s</string>
+    <string name="device_battery_updated">Cập nhật lúc %1$s · Dữ liệu pin trên trang này cập nhật mỗi 30 giây</string>
+    <string name="device_ram_section">Bộ nhớ RAM</string>
+    <string name="device_storage_section">Bộ nhớ lưu trữ</string>
+    <string name="device_driver_type">Loại (trình điều khiển)</string>
+    <string name="device_manufacturer">Nhà sản xuất</string>
+    <string name="device_ram_chip">Thông tin chip nhớ (trình điều khiển)</string>
+    <string name="device_ram_total">Tổng dung lượng hệ thống nhận diện</string>
+    <string name="device_ram_usage">Khả dụng / đã dùng</string>
+    <string name="device_type">Loại</string>
+    <string name="device_vendor_id">Mã nhà sản xuất: %1$s</string>
+    <string name="device_model">Mẫu</string>
+    <string name="device_ufs_version">Phiên bản chuẩn UFS</string>
+    <string name="device_firmware">Phiên bản firmware</string>
+    <string name="device_storage_capacity">Dung lượng đơn vị logic lưu trữ chính</string>
+    <string name="device_data_partition">Phân vùng dữ liệu: tổng / khả dụng</string>
+    <string name="device_panel_vendor">Nhà sản xuất màn hình</string>
+    <string name="device_touch_vendor_value">%1$s (báo cáo mô-đun cảm ứng)</string>
+    <string name="device_panel_vendor_raw">Mã gốc nhà sản xuất tấm nền</string>
+    <string name="device_panel_model">Mẫu / phiên bản tấm nền</string>
+    <string name="device_panel_name">Tên tấm nền (trình điều khiển)</string>
+    <string name="device_panel_material">Dòng tấm nền / vật liệu phát sáng</string>
+    <string name="device_driver_name_value">%1$s (tên trình điều khiển)</string>
+    <string name="device_panel_material_unknown">Không công bố; không thể xác định từ mã linh kiện nội bộ</string>
+    <string name="device_display_mode">Chế độ hiển thị hiện tại</string>
+    <string name="device_display_supported_modes">Độ phân giải và tần số quét được hỗ trợ</string>
+    <string name="device_display_render_rates">Tần số kết xuất hệ thống hỗ trợ</string>
+    <string name="device_display_density">Mật độ hiển thị</string>
+    <string name="device_physical_dpi">DPI vật lý (hệ thống)</string>
+    <string name="device_dpi_axes">Ngang %1$.1f / dọc %2$.1f</string>
+    <string name="device_wide_color">Dải màu rộng</string>
+    <string name="device_support_not_reported">Hệ thống không báo cáo hỗ trợ</string>
+    <string name="device_color_modes">Chế độ màu được hỗ trợ</string>
+    <string name="device_panel_depth">Độ bao phủ màu / độ sâu bit tấm nền</string>
+    <string name="device_precision_unavailable">Hệ thống không công bố nên không thể đọc chính xác</string>
+    <string name="device_hdr_formats">Định dạng HDR (chế độ hiện tại)</string>
+    <string name="device_type_value">Loại %1$d</string>
+    <string name="device_hdr_luminance">Độ sáng HDR (hệ thống)</string>
+    <string name="device_hdr_luminance_values">Đỉnh %1$s\nTrung bình tối đa %2$s\nTối thiểu %3$s</string>
+    <string name="device_display_capability">Khả năng màn hình</string>
+    <string name="device_native_color_mode">Chế độ gốc</string>
+    <string name="device_color_mode_value">Chế độ %1$d</string>
+    <string name="device_vendor_boe">BOE</string>
+    <string name="device_vendor_tianma">Tianma</string>
+    <string name="device_vendor_samsung">Samsung</string>
+    <string name="device_vendor_csot">CSOT</string>
+    <string name="device_vendor_visionox">Visionox</string>
+    <string name="device_vendor_sharp">Sharp</string>
+    <string name="device_vendor_auo">AUO</string>
+    <plurals name="device_cycles_count">
+        <item quantity="other">%1$d chu kỳ</item>
+    </plurals>
+    <!-- Features -->
+    <string name="feature_search_hint">Tìm kiếm tính năng</string>
+    <string name="feature_search_empty">Không có tính năng phù hợp</string>
+    <string name="feature_clear">Xóa tìm kiếm</string>
+    <string name="feature_history">Lịch sử tìm kiếm</string>
+    <string name="feature_history_clear">Xóa lịch sử tìm kiếm</string>
+    <string name="feature_history_remove">Xóa “%1$s” khỏi lịch sử tìm kiếm</string>
+    <string name="feature_history_expand">Mở rộng lịch sử tìm kiếm</string>
+    <string name="feature_history_collapse">Thu gọn lịch sử tìm kiếm</string>
+    <string name="main_feature_results">Kết quả (%1$d)</string>
+    <string name="feature_smart_search">Tìm kiếm thông minh (%1$d)</string>
+    <!-- Appearance -->
+    <string name="display_theme">Màn hình và chủ đề</string>
+    <string name="holidays_and_seasons">Ngày lễ và mùa trong năm</string>
+    <string name="season_effects_enabled">Bật hiệu ứng ngày lễ và theo mùa</string>
+    <string name="season_holidays">Ngày lễ</string>
+    <string name="season_new_year">Tết Dương lịch</string>
+    <string name="season_new_year_dates">Từ 31/12 đến 3/1 năm sau</string>
+    <string name="season_spring_festival">Tết Nguyên đán</string>
+    <string name="season_spring_festival_dates">Từ ngày cuối năm âm lịch đến rằm tháng Giêng</string>
+    <string name="season_lantern">Tết Nguyên tiêu</string>
+    <string name="season_lantern_dates">Rằm tháng Giêng âm lịch</string>
+    <string name="season_valentine">Lễ Tình nhân</string>
+    <string name="season_valentine_dates">14/2</string>
+    <string name="season_arbor">Ngày trồng cây</string>
+    <string name="season_arbor_dates">12/3</string>
+    <string name="season_children">Ngày Quốc tế Thiếu nhi</string>
+    <string name="season_children_dates">1/6</string>
+    <string name="season_dragon_boat">Tết Đoan ngọ</string>
+    <string name="season_dragon_boat_dates">Mùng 5 tháng 5 âm lịch</string>
+    <string name="season_qixi">Lễ Thất tịch</string>
+    <string name="season_qixi_dates">Mùng 7 tháng 7 âm lịch</string>
+    <string name="season_mid_autumn">Tết Trung thu</string>
+    <string name="season_mid_autumn_dates">Từ ngày 13 đến ngày 17 tháng 8 âm lịch</string>
+    <string name="season_double_ninth">Tết Trùng cửu</string>
+    <string name="season_double_ninth_dates">Mùng 9 tháng 9 âm lịch</string>
+    <string name="season_halloween">Halloween</string>
+    <string name="season_halloween_dates">Từ 28/10 đến 1/11</string>
+    <string name="season_solstice">Đông chí</string>
+    <string name="season_solstice_dates">Vào ngày Đông chí hằng năm</string>
+    <string name="season_christmas">Giáng sinh</string>
+    <string name="season_christmas_dates">Từ 24/12 đến 26/12</string>
+    <string name="season_seasons">Mùa trong năm</string>
+    <string name="season_division">Cách tính mùa</string>
+    <string name="season_north">Bắc bán cầu</string>
+    <string name="season_south">Nam bán cầu</string>
+    <string name="season_solar_terms">24 tiết khí</string>
+    <string name="season_now">Mùa hiện tại: %1$s</string>
+    <string name="season_spring">Mùa xuân</string>
+    <string name="season_summer">Mùa hè</string>
+    <string name="season_autumn">Mùa thu</string>
+    <string name="season_solar_dates">Từ %1$s đến %2$s năm sau</string>
+    <string name="season_dates">Từ %1$s đến %2$s</string>
+    <string name="season_solar_hint">Ngày tiết khí được tính theo giờ Bắc Kinh. Bốn mùa lần lượt bắt đầu vào ngày Lập xuân, Lập hạ, Lập thu và Lập đông</string>
+    <string name="season_none">Không phân mùa</string>
+    <string name="season_current">Đang dùng “%1$s”</string>
+    <string name="season_auto_current">Đang dùng: %1$s · %2$s</string>
+    <string name="season_winter">Mùa đông</string>
+    <string name="season_effect_amount">Số lượng hạt</string>
+    <string name="season_effect_light">Ít</string>
+    <string name="season_effect_default">Mặc định</string>
+    <string name="season_effect_heavy">Nhiều</string>
+    <string name="season_north_dates">Từ 1/12 đến hết tháng 2 năm sau</string>
+    <string name="season_south_dates">Từ 1/6 đến 31/8</string>
+    <string name="season_no_seasons">Không tự động hiển thị hiệu ứng theo mùa</string>
+    <string name="season_auto">Tự động</string>
+    <string name="season_always_on">Luôn bật</string>
+    <string name="season_always_off">Luôn tắt</string>
+    <string name="season_automatic_hint">Ở chế độ tự động, hiệu ứng ngày lễ xuất hiện theo ngày địa phương và hiệu ứng theo mùa xuất hiện theo cách tính mùa đã chọn</string>
+    <string name="season_manual_hint">Hiệu ứng được đặt thành “Luôn bật” sẽ thay thế lựa chọn trước đó trong cùng nhóm</string>
+    <string name="season_restore">Khôi phục cài đặt mặc định</string>
+    <string name="appearance_preview">Xem trước màn hình và chủ đề</string>
+    <string name="classic_icon_style">Kiểu biểu tượng cổ điển</string>
+    <string name="classic_icon_switch_failed">Không thể đổi biểu tượng. Vui lòng thử lại sau.</string>
+    <string name="theme_colors">Chủ đề và màu sắc</string>
+    <string name="ui_style">Kiểu giao diện</string>
+    <string name="trial_color">Màu chủ đề tùy chỉnh</string>
+    <string name="use_theme">Dùng màu chủ đề</string>
+    <string name="smoother_corners">Góc bo mượt hơn</string>
+    <string name="theme_mode">Chế độ chủ đề</string>
+    <string name="coui_accent">Tông màu chủ đề</string>
+    <string name="theme_seed">Màu chính của</string>
+    <string name="palette_style">Kiểu bảng màu</string>
+    <string name="color_spec">Thông số màu</string>
+    <string name="feature_page">Trang tính năng</string>
+    <string name="feature_background">Hiệu ứng nền trang tính năng</string>
+    <string name="bottom_bar">Thanh dưới</string>
+    <string name="bottom_bar_collapse">Tự động thu gọn thanh dưới</string>
+    <string name="bar_hide_labels">Ẩn nhãn thanh dưới</string>
+    <string name="gestures">Cử chỉ</string>
+    <string name="main_swipe">Vuốt để chuyển trang chính</string>
+    <string name="main_swipe_hint">Vuốt sang trái hoặc phải để chuyển thẻ</string>
+    <string name="sub_swipe">Vuốt để quay lại từ trang con</string>
+    <string name="switch_haptics">Rung khi bật tắt công tắc</string>
+    <string name="switch_haptics_hint">Không áp dụng cho thao tác trên thanh dưới cùng</string>
+    <string name="predictive_back_gesture">Cử chỉ quay lại có dự đoán</string>
+    <string name="predictive_back_gesture_desc">Xem trước màn hình trước đó khi vuốt để quay lại</string>
+    <string name="visual_effects">Hiệu ứng vật liệu</string>
+    <string name="visual_blur">Làm mờ nền</string>
+    <string name="visual_outline">Viền phát sáng</string>
+    <string name="animation_blur">Làm mờ khi chuyển động</string>
+    <string-array name="theme_modes">
+        <item>Theo hệ thống</item>
+        <item>Giao diện sáng</item>
+        <item>Giao diện tối</item>
+        <item>Monet · Hệ thống</item>
+        <item>Monet · Sáng</item>
+        <item>Monet · Tối</item>
+    </string-array>
+    <string-array name="coui_colors">
+        <item>Theo hệ thống</item>
+        <item>Xanh dương</item>
+        <item>Xanh lá</item>
+        <item>Tím</item>
+        <item>Đỏ</item>
+        <item>Cam</item>
+        <item>Vàng</item>
+    </string-array>
+    <string-array name="theme_seeds">
+        <item>Mặc định</item>
+        <item>Xanh dương</item>
+        <item>Xanh lá</item>
+        <item>Tím</item>
+        <item>Vàng</item>
+        <item>Cam</item>
+        <item>Hồng</item>
+        <item>Màu xanh mòng két</item>
+    </string-array>
+    <string-array name="feature_backgrounds">
+        <item>Tắt</item>
+        <item>Ánh sáng chuyển động</item>
+    </string-array>
+    <string-array name="bar_modes">
+        <item>COUI</item>
+        <item>LiquidGlass</item>
+        <item>Thanh dưới tiêu chuẩn</item>
+        <item>Tắt</item>
+    </string-array>
+    <string-array name="collapse_modes">
+        <item>Thu gọn sang trái</item>
+        <item>Thu gọn sang phải</item>
+        <item>Ẩn xuống dưới</item>
+        <item>Tắt</item>
+    </string-array>
+    <string-array name="visual_effect_modes">
+        <item>Theo hệ thống</item>
+        <item>Tắt</item>
+        <item>Bật</item>
+    </string-array>
+    <string name="material_color_spec">Thông số màu</string>
+    <string name="material_palette_style">Bảng màu</string>
+    <string name="material_dynamic">Màu sắc năng động</string>
+    <string name="material_dynamic_on">Sử dụng màu từ hình nền hệ thống</string>
+    <string name="material_dynamic_off">Sử dụng màu chủ đề tùy chỉnh</string>
+    <string name="material_palette">Màu chủ đề</string>
+    <string name="material_floating_bar">Thanh dưới nổi</string>
+    <string name="material_floating_bar_summary">Dùng thanh điều hướng nổi ở cuối màn hình</string>
+    <string name="material_haptics">Phản hồi rung</string>
+    <string name="material_haptics_summary">Rung khi chuyển thẻ trên thanh điều hướng dưới cùng</string>
+    <string name="material_switch_icons">Hiện biểu tượng trên công tắc</string>
+    <string name="material_switch_icons_summary">Hiện biểu tượng bật hoặc tắt trên nút gạt của công tắc</string>
+    <!-- Updates -->
+    <string name="update_options">Tùy chọn khác</string>
+    <string name="update_settings">Cài đặt cập nhật</string>
+    <string name="version_label">Phiên bản phần mềm</string>
+    <string name="version_format">%1$s(%2$s)</string>
+    <string name="new_version">Phiên bản mới</string>
+    <string name="release_version">%1$s · %2$s</string>
+    <string name="log_link">Xem ghi chú phát hành</string>
+    <string name="log_title">Ghi chú phát hành</string>
+    <string name="loading_release_notes">Đang tải ghi chú phát hành</string>
+    <string name="release_notes_failed">Không thể tải ghi chú phát hành. Hãy quay lại và kiểm tra cập nhật lần nữa.</string>
+    <string name="no_release_notes">Không có ghi chú phát hành nào cho phiên bản này</string>
+    <string name="expanded">Đã mở rộng</string>
+    <string name="collapsed">Đã thu gọn</string>
+    <string name="notices">Ghi chú</string>
+    <string name="notice_body">1. Sau khi tải xong, nhấn “Cập nhật cài đặt” và xác nhận trong trình cài đặt hệ thống.\n2. Nếu hệ thống yêu cầu cấp quyền, hãy cho phép OruviaX cài đặt ứng dụng, sau đó quay lại và nhấn “Cập nhật cài đặt” lần nữa.</string>
+    <string name="no_updates">Đã cập nhật</string>
+    <string name="no_matching_release">Kênh hiện tại chưa có bản phát hành phù hợp</string>
+    <string name="check">Đang kiểm tra cập nhật</string>
+    <string name="check_again">Kiểm tra lại</string>
+    <string name="check_failed">Không tải được bản cập nhật</string>
+    <string name="version_available">Đã có phiên bản mới</string>
+    <string name="download">Gói tải xuống</string>
+    <string name="download_size">Tải bản cập nhật (%1$s)</string>
+    <string name="downloading">Đang tải bản cập nhật</string>
+    <string name="download_percent">Đang tải xuống %1$d%%</string>
+    <string name="cancel_download">Hủy tải xuống</string>
+    <string name="downloaded">Đã tải gói cập nhật</string>
+    <string name="download_failed">Tải xuống không thành công</string>
+    <string name="download_again">Tải lại</string>
+    <string name="install">Cập nhật cài đặt</string>
+    <string name="startup_summary">Kiểm tra phiên bản mới trên kênh đã chọn khi mở ứng dụng</string>
+    <string name="startup_prompt">Kiểm tra cập nhật khi khởi động</string>
+    <string name="channel">Kênh cập nhật</string>
+    <string name="build_type">Kiểu xây dựng</string>
+    <string name="update_rate_limit">Đã đạt giới hạn yêu cầu GitHub. Vui lòng kiểm tra lại sau.</string>
+    <string name="update_http_failure">Yêu cầu GitHub không thành công (HTTP %1$d). Vui lòng thử lại sau.</string>
+    <string name="update_network_failure">Không thể kết nối với GitHub. Hãy kiểm tra kết nối mạng rồi thử lại.</string>
+    <string name="update_invalid_response">Không thể đọc thông tin bản phát hành trên GitHub. Vui lòng thử lại sau.</string>
+    <string name="update_incomplete_list">Có quá nhiều bản phát hành nên không thể xác định phiên bản cho kênh hiện tại.</string>
+    <string name="update_download_error">Tải xuống chưa hoàn tất. Hãy kiểm tra kết nối mạng và dung lượng trống rồi thử lại.</string>
+    <string name="update_storage_unavailable">Không thể tạo thư mục cập nhật. Hãy kiểm tra dung lượng trống.</string>
+    <string name="update_size_mismatch">Kích thước gói cài đặt không khớp. Hãy tải lại.</string>
+    <string name="update_digest_mismatch">Xác minh SHA-256 của gói cài đặt không thành công. Hãy tải lại.</string>
+    <string name="update_invalid_apk">Không thể xác minh gói cài đặt. Hãy tải lại.</string>
+    <string name="update_wrong_package">Tên gói cài đặt không khớp với tên gói của ứng dụng hiện tại.</string>
+    <string name="update_version_mismatch">Phiên bản gói cài đặt không khớp với thông tin phát hành.</string>
+    <string name="update_version_not_newer">Phiên bản gói cài đặt không mới hơn phiên bản hiện tại.</string>
+    <string name="update_signer_mismatch">Gói cài đặt thiếu chữ ký hoặc chữ ký không khớp với ứng dụng hiện tại.</string>
+    <string name="update_source_permission">Cho phép cài đặt ứng dụng từ nguồn này, sau đó quay lại và nhấn Cài đặt lần nữa.</string>
+    <string name="update_source_unavailable">Không thể mở trang cấp quyền. Hãy cho phép cài đặt ứng dụng từ nguồn này trong phần cài đặt hệ thống.</string>
+    <string name="update_installer_unavailable">Không thể mở trình cài đặt hệ thống.</string>
+    <!-- About -->
+    <string name="about_version">Phiên bản : %1$s</string>
+    <string name="about_description">Hộp công cụ để tùy chỉnh hệ thống OPlus</string>
+    <string name="info_version">Phiên bản</string>
+    <string name="info_package_name">Tên gói</string>
+    <string name="about_detail_build_time">Thời gian xây dựng</string>
+    <string name="about_detail_build_timestamp">Dấu thời gian xây dựng</string>
+    <string name="about_author">Tác giả</string>
+    <string name="about_contributors">Người đóng góp</string>
+    <string name="about_contributors_onextbox">Người đóng góp cho ONextBox</string>
+    <string name="about_contributor_accounts">GitHub@%1$s\nCoolapk@%1$s</string>
+    <string name="about_agreements">Thỏa thuận và thông báo</string>
+    <string name="onextbox_snapshot_entry">Bản lưu thỏa thuận và nội dung trích dẫn của ONextBox</string>
+    <string name="about_credits">Thỏa thuận và tài liệu tham khảo</string>
+    <string name="about_credits_hint">Xem các thư viện mã nguồn mở, tài nguyên và công cụ dùng trong dự án</string>
+    <string name="about_repository">Kho lưu trữ GitHub</string>
+    <string name="about_repository_hint">Xem mã nguồn và tiến độ phát triển OruviaX</string>
+    <string name="about_channels_and_groups">Kênh và nhóm</string>
+    <string name="about_news_hint">Bản phát hành chính thức và thông báo</string>
+    <string name="about_ci_hint">Bản thử nghiệm</string>
+    <string name="about_chat_hint">Trao đổi và hỗ trợ</string>
+    <string name="about_link_unavailable">Không thể mở liên kết. Hãy kiểm tra cài đặt trình duyệt.</string>
+    <string name="project_references_ui">Giao diện người dùng và khung tương tác</string>
+    <string name="project_references_features">Thư viện và tài nguyên được sử dụng</string>
+    <string name="project_references_libraries">Thư viện và khung</string>
+    <string name="project_references_tools">Công cụ phát triển và thử nghiệm</string>
+    <!-- Common -->
+    <string name="system">Theo hệ thống</string>
+    <string name="light">Giao diện sáng</string>
+    <string name="dark">Giao diện tối</string>
+    <string name="default_accent">Mặc định</string>
+    <string name="mint">Xanh ngọc</string>
+    <string name="violet">Tím diên vĩ</string>
+    <string name="orange">Cam san hô</string>
+    <string name="cancel">Hủy bỏ</string>
+    <string name="confirm">OK</string>
+    <string name="close">Đóng</string>
+    <string name="back">Quay lại</string>
+    <string name="update">Cập nhật phần mềm</string>
+    <string name="intro_greeting">Xin chào</string>
+    <string name="intro_fresh">Diện mạo mới</string>
+    <string name="intro_skip">Bỏ qua hoạt ảnh</string>
+    <string name="intro_start">Bắt đầu</string>
+    <string name="intro_language_title">Chọn ngôn ngữ</string>
+    <string name="intro_language_summary">Chọn ngôn ngữ cho OruviaX</string>
+    <string name="intro_appearance_title">Giao diện và chủ đề</string>
+    <string name="intro_appearance_summary">Chọn kiểu giao diện và chế độ chủ đề cho OruviaX</string>
+    <string name="intro_unavailable">Chưa khả dụng</string>
+    <string name="intro_colors_summary">Chọn màu chủ đề hoặc dùng màu từ hình nền</string>
+    <string name="intro_oruvia_colors_summary">Oruvia UI luôn dùng màu đỏ. Hãy thử thanh trượt và công tắc bên dưới.</string>
+    <string name="intro_icons_title">Biểu tượng và nền</string>
+    <string name="intro_icons_summary">Chọn biểu tượng ứng dụng và nền trang Tính năng</string>
+    <string name="intro_icon_only_title">Biểu tượng ứng dụng</string>
+    <string name="intro_icon_only_summary">Chọn kiểu biểu tượng</string>
+    <string name="intro_navigation_title">Thanh dưới và cử chỉ</string>
+    <string name="intro_navigation_summary">Tùy chỉnh thanh dưới cùng và thao tác vuốt</string>
+    <string name="intro_monet">Màu Monet</string>
+    <string name="intro_permissions_title">Cấp quyền</string>
+    <string name="intro_permissions_summary">Để tiếp tục, hãy kiểm tra quyền root và kết nối mô-đun đã bật với dịch vụ của framework</string>
+    <string name="intro_root_title">Quyền truy cập root</string>
+    <string name="intro_root_summary">Chỉ kiểm tra xem ứng dụng này có thể lấy quyền root hay không. Hệ thống có thể yêu cầu bạn cấp quyền</string>
+    <string name="intro_lsp_title">Mô-đun LSPosed</string>
+    <string name="intro_lsp_summary">Bật OruviaX trong LSPosed, sau đó quay lại và làm mới. Chọn Trình khởi chạy hệ thống cho các tính năng màn hình chính. Nếu vẫn chưa kết nối, hãy khởi động lại OruviaX</string>
+    <string name="access_root_unchecked">Nhấn để kiểm tra quyền</string>
+    <string name="access_root_denied">Chưa được cấp quyền</string>
+    <string name="access_root_unavailable">Không thể dùng su</string>
+    <string name="access_root_timeout">Hết thời gian kiểm tra</string>
+    <string name="access_root_unknown">Không thể xác minh quyền</string>
+    <string name="access_root_check">Kiểm tra quyền root</string>
+    <string name="access_verify">Kiểm tra</string>
+    <string name="access_refresh">Làm mới</string>
+    <string name="access_lsp_unbound">Chưa kết nối với dịch vụ của framework</string>
+    <string name="access_lsp_old">API của framework quá cũ</string>
+    <string name="access_lsp_connected">Đã kết nối · API %1$d</string>
+    <string name="access_lsp_detail">%1$s %2$s · API %3$d</string>
+    <string name="access_lsp_explain">Mục này chỉ hiển thị trạng thái kết nối với framework. Bạn không thể xác nhận trình khởi chạy hệ thống (com.android.launcher) đã tải mô-đun hay chưa tại đây</string>
+    <string name="access_required">Cần kiểm tra quyền root và kết nối với dịch vụ của framework</string>
+    <string name="access_recheck">Kiểm tra lại</string>
+    <string name="access_starting">Đang kiểm tra quyền truy cập…</string>
+    <string name="access_module_description">Mô-đun Xposed của OruviaX chỉ áp dụng cho trình khởi chạy hệ thống. Tính năng sửa hiệu ứng khi giải thể thư mục mặc định tắt</string>
+    <string name="intro_finish">Hoàn tất</string>
+    <string name="intro_next">Tiếp theo</string>
+    <string name="intro_back">Quay lại</string>
+</resources>

@@ -1,0 +1,13 @@
+Material Color Utilities — Google LLC
+https://github.com/material-foundation/material-color-utilities
+Revision: dd62982dfdefdfc9232ce8d76e122fb1c6d188ae
+License: Apache-2.0 (see LICENSE)
+
+The Java CMF 2026 engine and its dependencies were imported from
+MiToverG422/ONextBox at 78f5058. That copy omits the compile-time Error
+Prone Var and CanIgnoreReturnValue annotations. Only SchemeCmf is included
+from scheme/.
+
+OruviaX shares these sources in ui-foundation/src/main/java/com/mi/uifoundation/color2026.
+Package and import declarations were relocated to com.mi.uifoundation.color2026.
+The color algorithms are unchanged. The namespace is separate from MaterialKolor.

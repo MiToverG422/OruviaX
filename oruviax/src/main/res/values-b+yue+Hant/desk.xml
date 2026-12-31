@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desk_folder">資料夾</string>
+    <string name="desk_rename">改名</string>
+    <string name="desk_done">完成</string>
+    <string name="desk_multi">揀多個</string>
+    <string name="desk_all">全選</string>
+    <string name="desk_none">取消全選</string>
+    <string name="desk_group">建立資料夾</string>
+    <string name="desk_larger">放大</string>
+    <string name="desk_smaller">縮細</string>
+    <string name="desk_folder_larger">切換為大資料夾</string>
+    <string name="desk_folder_smaller">切換為小資料夾</string>
+    <string name="desk_folder_open">開啟資料夾</string>
+    <string name="desk_four">四宮格資料夾按鈕</string>
+    <string name="desk_nine">九宮格資料夾按鈕</string>
+    <string name="desk_featured">首應用程式凸顯資料夾按鈕</string>
+    <string name="desk_dissolve">解散</string>
+    <string name="desk_customise">圖示同佈局</string>
+    <string name="desk_reset_layout">重設桌面佈局</string>
+    <string name="desk_reset_layout_detail">要唔要將功能頁還原到預設佈局？所有資料夾都會解散，圖示會變返每個佔一格，按預設次序排列</string>
+    <string name="desk_reset_confirm">重設</string>
+    <string name="desk_width">畫布寬度</string>
+    <string name="desk_columns">%1$d 欄</string>
+    <string name="desk_icon_size">圖示大小</string>
+    <string name="desk_radius">圓角大小</string>
+    <string name="desk_label_size">圖示下方嘅名稱大小</string>
+    <string name="desk_hide_labels">無字模式</string>
+    <string name="desk_open">打開</string>
+    <string name="desk_open_app">打開應用程式</string>
+    <string name="desk_restart_scope">重啟適用嘅應用程式</string>
+    <string name="desk_app_info">應用程式詳情</string>
+    <string name="desk_dissolve_detail">解散之後，資料夾入面嘅圖示會移去「功能」頁</string>
+    <string name="desk_folder_style">資料夾樣式</string>
+    <string name="desk_resize">調整大小</string>
+    <string name="desk_rect">圓角矩形</string>
+    <string name="desk_superellipse">超橢圓</string>
+    <string name="desk_circle">圓形</string>
+    <string name="desk_effects">視覺效果</string>
+    <string name="desk_folder_blur">資料夾模糊</string>
+    <string name="desk_folder_light">資料夾光效</string>
+    <string name="desk_icon_glow">圖示光暈</string>
+    <string-array name="desk_demo_labels">
+        <item>相機</item>
+        <item>天氣</item>
+        <item>時鐘</item>
+        <item>工具</item>
+        <item>相簿</item>
+        <item>備忘錄</item>
+        <item>訊息</item>
+        <item>郵件</item>
+        <item>日曆</item>
+        <item>音樂</item>
+    </string-array>
+</resources>

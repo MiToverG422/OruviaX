@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_group_recent_tasks">最近任务</string>
+    <string name="launcher_group_app_management">应用管理</string>
+    <string name="hide_recent_apps_title">喺最近任务列表隐藏应用程式</string>
+    <string name="hide_recent_apps_summary">隐藏所选应用程式嘅最近任务卡片；分屏组合会成张隐藏</string>
+    <string name="launcher_swipe_gesture_group">上滑手势</string>
+    <string name="launcher_swipe_top_title">简化上滑顶部区域</string>
+    <string name="launcher_swipe_top_summary">移除顶部手势分屏入口并隐藏控件，扩大浮窗触发区域</string>
+    <string name="launcher_float_trigger_width">浮窗触发区域阔度</string>
+    <string name="launcher_group_recent_interaction">显示与互动</string>
+    <string name="launcher_recent_memory">解锁最近任务记忆体显示</string>
+    <string name="launcher_disable_previous_task_auto_focus">停用自动切换到上一个任务</string>
+    <string name="launcher_recent_icon_app_details">长按应用图示开启应用详情</string>
+    <string name="launcher_old_clear_button">旧版最近任务清除掣</string>
+    <string name="launcher_hide_clear_button">隐藏最近任务清除掣</string>
+    <string name="feature_recent_task_radius_title">最近任务卡片圆角</string>
+    <string name="feature_recent_task_radius_label">圆角大小</string>
+    <string name="feature_slider_current_default">系统预设</string>
+    <string name="feature_slider_reset">恢复系统预设</string>
+</resources>

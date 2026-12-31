@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desktop_category_icons">Icons and folders</string>
+    <string name="custom_icon_size">Icon size</string>
+    <string name="custom_desktop_icon_size">Custom home screen icon size</string>
+    <string name="custom_desktop_icon_size_restart_summary">Resize home screen app icons; restart the launcher to apply changes</string>
+    <string name="launcher_icon_interaction_group">Icon interactions</string>
+    <string name="launcher_disable_icon_menu_title">Disable secondary menus</string>
+    <string name="launcher_disable_icon_menu_summary">Hide secondary menus for app icons</string>
+    <string name="launcher_widgets_menu_title">Show widgets in icon menus</string>
+    <string name="launcher_widgets_menu_summary">Show the native widget picker in the long-press menus of apps that provide widgets</string>
+    <string name="launcher_icon_label_spacing_title">Icon label spacing</string>
+    <string name="launcher_icon_label_spacing_summary">Adjust the spacing between app icons and their labels</string>
+    <string name="launcher_icon_label_spacing_offset">Spacing offset</string>
+    <string name="launcher_group_badges">Icon badges</string>
+    <string name="launcher_group_folder">Folders</string>
+    <string name="custom_folder_layout">Custom expanded folder layout</string>
+    <string name="custom_folder_layout_restart_summary">Adjust the columns and rows inside opened folders; restart the launcher to apply changes</string>
+    <string name="custom_folder_columns">Columns</string>
+    <string name="custom_folder_rows">Rows</string>
+    <string name="launcher_folder_icon_size">Icon size inside folders</string>
+    <string name="launcher_folder_return_home">Return to the home screen after leaving a folder app</string>
+    <string name="launcher_hide_folder_background">Hide folder backgrounds</string>
+    <string name="launcher_hide_folder_indicator">Hide folder page indicators</string>
+    <string name="launcher_block_folder_indicator_touch">Disable indicator touches</string>
+    <string name="launcher_block_folder_indicator_touch_summary">Let the folder handle touches in the hidden indicator area</string>
+    <string name="launcher_hide_shortcut_badge">Hide shortcut badges</string>
+    <string name="launcher_hide_shortcut_badge_summary">Hide the app badge on shortcut icons</string>
+    <string name="launcher_hide_work_badge">Hide work-profile badges</string>
+    <string name="launcher_hide_work_badge_summary">Hide the briefcase badge on work-profile apps</string>
+    <string name="launcher_hide_clone_badge">Hide cloned-app badges</string>
+    <string name="launcher_hide_clone_badge_summary">Hide the badge on cloned app icons</string>
+    <string name="launcher_hide_update_dot">Hide app install/update dots</string>
+    <string name="launcher_hide_update_dot_summary">Hide the dot beside newly installed or updated app names</string>
+    <string name="launcher_colorful_notification_dot">Colorful notification dots</string>
+    <string name="launcher_colorful_notification_dot_summary">Tint notification dots and number badges with each app icon\'s dominant color</string>
+    <string name="launcher_notification_dot_shadow">Notification dot shadow</string>
+    <string name="launcher_notification_dot_shadow_summary">Restore the drop shadow under notification dots that AOSP draws</string>
+    <string name="launcher_unlimited_folder_input">Remove folder input limits</string>
+    <string name="launcher_unlimited_folder_input_summary">Remove folder-name length limits</string>
+</resources>

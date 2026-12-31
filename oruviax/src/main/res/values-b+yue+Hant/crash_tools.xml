@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="crash_intercept">App 當機攔截</string>
+    <string name="crash_collect">收集崩潰診斷信息</string>
+    <string name="crash_collect_summary">加入系統環境、授權狀態、日誌同執行緒堆疊</string>
+    <string name="crash_copy">複製完整信息</string>
+    <string name="crash_section">崩潰處理</string>
+    <string name="crash_delete_confirm">刪除本地保存的所有崩潰報告？</string>
+    <string name="crash_delete_reports">清空崩潰記錄</string>
+    <string name="crash_demo">崩潰報告演示</string>
+    <string name="crash_demo_summary">產生範例報告</string>
+    <string name="crash_export">導出完整信息</string>
+    <string name="crash_intercept_summary">儲存 Java 同 Kotlin 異常並開啟報告</string>
+    <string name="crash_no_report">暫無崩潰報告</string>
+    <string name="crash_test">觸發測試崩潰</string>
+    <string name="crash_test_confirm">會觸發真實崩潰同結束主程序，確定繼續？</string>
+    <string name="crash_report">崩潰報告</string>
+    <string name="crash_reports">崩潰記錄</string>
+    <string name="crash_restart">重新打開 OruviaX</string>
+    <string name="crash_failed">處理崩潰報告失敗</string>
+</resources>

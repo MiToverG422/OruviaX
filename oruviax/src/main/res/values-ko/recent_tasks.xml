@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_group_recent_tasks">최근 작업</string>
+    <string name="launcher_group_app_management">앱 관리</string>
+    <string name="hide_recent_apps_title">최근 앱 목록에서 앱 숨기기</string>
+    <string name="hide_recent_apps_summary">선택한 앱의 최근 앱 카드를 숨깁니다. 분할 화면 그룹은 함께 숨겨집니다</string>
+    <string name="launcher_swipe_gesture_group">위로 스와이프 제스처</string>
+    <string name="launcher_swipe_top_title">위로 스와이프 상단 영역 간소화</string>
+    <string name="launcher_swipe_top_summary">상단 제스처 영역의 분할 화면 진입과 컨트롤을 숨기고 플로팅 창 실행 영역을 넓힙니다</string>
+    <string name="launcher_float_trigger_width">플로팅 창 실행 영역 너비</string>
+    <string name="launcher_group_recent_interaction">표시 및 상호작용</string>
+    <string name="launcher_recent_memory">최근 작업 메모리 표시 해제</string>
+    <string name="launcher_disable_previous_task_auto_focus">이전 작업으로 자동 전환 비활성화</string>
+    <string name="launcher_recent_icon_app_details">앱 아이콘을 길게 눌러 앱 정보 열기</string>
+    <string name="launcher_old_clear_button">이전 최근 작업 지우기 버튼</string>
+    <string name="launcher_hide_clear_button">최근 작업 지우기 버튼 숨기기</string>
+    <string name="feature_recent_task_radius_title">최근 작업 카드 모서리 반경</string>
+    <string name="feature_recent_task_radius_label">모서리 반경</string>
+    <string name="feature_slider_current_default">시스템 기본값</string>
+    <string name="feature_slider_reset">시스템 기본값으로 복원</string>
+</resources>

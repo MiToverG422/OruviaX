@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_system_entry">Точки входа</string>
+    <string name="setting_settings_home_entry">Значок в настройках</string>
+    <string name="setting_settings_home_entry_summary">Выберите положение ярлыка модуля в системных настройках</string>
+    <string name="setting_settings_home_entry_save_failed">Не удалось сохранить настройку. Проверьте подключение к Xposed и повторите попытку</string>
+    <string name="setting_settings_home_entry_disabled">Отключено</string>
+    <string name="setting_settings_home_entry_top">Вверху</string>
+    <string name="setting_settings_home_entry_middle">В середине</string>
+    <string name="setting_settings_home_entry_bottom">Внизу</string>
+    <string name="setting_settings_home_entry_style">Стиль значка</string>
+    <string name="setting_settings_home_entry_style_system">По умолчанию</string>
+    <string name="setting_settings_home_entry_style_app">Значок приложения</string>
+    <string name="setting_hide_module_icon">Скрыть значок приложения модуля</string>
+    <string name="setting_hide_module_icon_failed">Не удалось изменить видимость значка</string>
+</resources>

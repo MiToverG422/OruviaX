@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="crash_intercept">Xử lý sự cố ứng dụng</string>
+    <string name="crash_collect">Thu thập chẩn đoán sự cố</string>
+    <string name="crash_collect_summary">Thêm thông tin hệ thống, quyền, nhật ký và ngăn xếp luồng</string>
+    <string name="crash_copy">Sao chép báo cáo đầy đủ</string>
+    <string name="crash_section">Xử lý sự cố</string>
+    <string name="crash_delete_confirm">Xóa tất cả báo cáo sự cố đã lưu trên máy?</string>
+    <string name="crash_delete_reports">Xóa lịch sử sự cố</string>
+    <string name="crash_demo">Xem trước báo cáo sự cố</string>
+    <string name="crash_demo_summary">Tạo báo cáo mẫu</string>
+    <string name="crash_export">Xuất báo cáo đầy đủ</string>
+    <string name="crash_intercept_summary">Lưu ngoại lệ Java và Kotlin rồi mở báo cáo</string>
+    <string name="crash_no_report">Chưa có báo cáo sự cố</string>
+    <string name="crash_test">Kích hoạt sự cố thử nghiệm</string>
+    <string name="crash_test_confirm">Gây sự cố thật và kết thúc tiến trình chính?</string>
+    <string name="crash_report">Báo cáo sự cố</string>
+    <string name="crash_reports">Lịch sử sự cố</string>
+    <string name="crash_restart">Mở lại OruviaX</string>
+    <string name="crash_failed">Không thể xử lý báo cáo sự cố</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="runtime_system_files">Cập nhật tệp hệ thống</string>
+    <string name="runtime_reloading">Đang tải lại</string>
+    <string name="runtime_scope_count">Đã cấp quyền cho %1$d phạm vi</string>
+    <string name="runtime_process_info">Phiên bản %1$d · PID %2$d</string>
+    <string name="runtime_selected">Đã chọn %1$d thẻ</string>
+    <string name="runtime_cache_hit">Đã dùng bộ nhớ đệm</string>
+    <string name="runtime_cache_miss">Đã phân tích lại</string>
+    <string name="runtime_history">Lịch sử</string>
+</resources>

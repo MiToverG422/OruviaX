@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="network_identity_group">국가 및 통신사</string>
+    <string name="network_identity_title">국가 및 통신사 정보 변경 (실험적)</string>
+    <string name="network_identity_summary">SIM 1과 SIM 2의 국가 코드, 통신사 이름 및 MCC/MNC를 각각 설정</string>
+    <string name="network_identity_preserve_call_region">실제 지역으로 전화번호 식별</string>
+    <string name="network_identity_preserve_call_region_summary">SIM과 현재 네트워크의 실제 지역을 기준으로 번호를 식별합니다</string>
+    <string name="network_identity_region">국가 / 지역</string>
+    <string name="network_identity_list">통신사 목록</string>
+    <string name="network_identity_popular">주요 통신사</string>
+    <string name="network_identity_all">수록된 모든 코드</string>
+    <string name="network_identity_operator">통신사</string>
+    <string name="network_identity_original">원래 정보 사용</string>
+    <string name="network_identity_notice">캐시 갱신을 위해 대상 앱을 다시 여세요</string>
+</resources>

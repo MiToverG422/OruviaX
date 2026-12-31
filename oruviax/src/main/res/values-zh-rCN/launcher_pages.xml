@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desktop_category_pages">负一屏与页面</string>
+    <string name="feature_group_minus_one">负一屏</string>
+    <string name="event_page_tool_title">负一屏自定义工具</string>
+    <string name="event_page_tool_summary">切换桌面左侧页面行为，仅限 OxygenOS 和 ColorOS Global 使用</string>
+    <string name="event_shelf_option">Shelf</string>
+    <string name="event_disable_option">关闭</string>
+    <string name="event_default_option">默认</string>
+    <string name="launcher_group_pages">桌面页面</string>
+    <string name="launcher_rightmost_categories">仿 iOS 资源库（实验性）</string>
+    <string name="launcher_rightmost_categories_summary">在桌面最后一页继续左滑进入资源库，支持标准模式和抽屉模式，此功能目前尚未完善</string>
+</resources>

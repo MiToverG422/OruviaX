@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="launcher_ios_motion_enable">앱 전환 효과 사용</string>
+    <string name="launcher_ios_motion_title">iOS 27 스타일 앱 전환</string>
+    <string name="launcher_ios_motion_summary">앱이 아이콘에서 펼쳐지고, 앱을 나갈 때 창이 아이콘으로 접힙니다</string>
+    <string name="launcher_ios_shape_group">창 윤곽</string>
+    <string name="launcher_ios_genie">아이콘을 따라 창 변형</string>
+    <string name="launcher_ios_genie_summary">아이콘 위치에 맞춰 창의 윤곽이 휘어지며 아이콘과 창이 자연스럽게 이어집니다</string>
+    <string name="launcher_ios_opening_apps">실행할 때 변형</string>
+    <string name="launcher_ios_closing_apps">나갈 때 변형</string>
+    <string name="launcher_ios_bend">휘어지는 정도</string>
+    <string name="launcher_ios_droplet_corners">변하는 창 모서리</string>
+    <string name="launcher_ios_droplet_corners_summary">창이 펼쳐지고 접힐 때 모서리의 둥근 정도가 부드럽게 바뀝니다</string>
+    <string name="launcher_ios_widgets">위젯에도 변형 적용</string>
+    <string name="launcher_ios_widgets_summary">홈 화면 위젯에서 앱을 열거나 나갈 때도 곡면 전환과 반동을 적용합니다</string>
+    <string name="launcher_ios_static_wallpaper">배경화면 고정</string>
+    <string name="launcher_ios_static_wallpaper_summary">앱을 열거나 나갈 때 홈 화면 배경화면이 확대되거나 축소되지 않도록 합니다</string>
+    <string name="launcher_ios_motion_apps">전환 속도와 반동</string>
+    <string name="launcher_ios_open_speed">실행 전환 속도</string>
+    <string name="launcher_ios_close_speed">종료 전환 속도</string>
+    <string name="launcher_ios_bounce">홈으로 돌아갈 때 반동</string>
+    <string name="launcher_ios_bounce_summary">위로 스와이프해 홈으로 돌아갈 때 창이 아이콘 자리에 가볍게 튕깁니다</string>
+    <string name="launcher_ios_bounce_strength">반동 강도</string>
+    <string name="launcher_ios_timing_group">재생 배율</string>
+    <string name="launcher_ios_slow_motion">전환 시간 배율</string>
+</resources>

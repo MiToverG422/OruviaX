@@ -1,0 +1,11 @@
+<!-- Adapted from ONextBox ui/common/AppIcons.kt. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#FF000000" android:strokeWidth="1.9" android:strokeLineJoin="round" android:strokeLineCap="round"
+        android:pathData="M12,3.15a8.85,8.85,0,1,1,0,17.7a8.85,8.85,0,1,1,0,-17.7Z" />
+    <path android:strokeColor="#FF000000" android:strokeWidth="2.05" android:strokeLineJoin="round" android:strokeLineCap="round"
+        android:pathData="M12,10.1V16.25" />
+    <path android:fillColor="#FF000000"
+        android:pathData="M12,6.15a1.15,1.15,0,1,1,0,2.3a1.15,1.15,0,1,1,0,-2.3Z" />
+</vector>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="runtime_system_files">Обновление системных файлов</string>
+    <string name="runtime_reloading">Повторная загрузка</string>
+    <string name="runtime_scope_count">Разрешено областей · %1$d</string>
+    <string name="runtime_process_info">Версия %1$d · PID %2$d</string>
+    <string name="runtime_selected">Выбрано тегов · %1$d</string>
+    <string name="runtime_cache_hit">Данные из кеша</string>
+    <string name="runtime_cache_miss">Повторный анализ</string>
+    <string name="runtime_history">История</string>
+</resources>

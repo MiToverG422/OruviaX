@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desktop_category_layout">佈局與小工具</string>
+    <string name="feature_group_layout">版面配置</string>
+    <string name="feature_launcher_layout_unlock_title">解鎖桌面版面配置</string>
+    <string name="feature_launcher_layout_unlock_summary">解除桌面版面配置嘅限制</string>
+    <string name="launcher_custom_grid_title">自訂桌面佈局</string>
+    <string name="launcher_custom_grid_columns">列數</string>
+    <string name="launcher_custom_grid_rows">行數</string>
+    <string name="launcher_custom_grid_columns_value">%1$d 列</string>
+    <string name="launcher_custom_grid_rows_value">%1$d 行</string>
+    <string name="launcher_custom_grid_apply_failed">自訂佈局套用失敗，請稍後再試</string>
+    <string name="launcher_group_widgets">小工具</string>
+    <string name="feature_launcher_hide_widget_labels_title">隱藏小工具文字</string>
+    <string name="feature_launcher_hide_widget_labels_summary">隱藏桌面小工具同卡片下面嘅名稱</string>
+    <string name="desktop_category_search">搜尋框</string>
+    <string name="feature_launcher_taskbar_search_box_title">工作列搜尋框</string>
+    <string name="feature_launcher_taskbar_search_box_summary">加返對應版本桌面入面隱藏咗嘅搜尋框入口同開關</string>
+    <string name="feature_launcher_search_bar_mode_china">中國版</string>
+    <string name="feature_launcher_search_bar_mode_international">國際版</string>
+    <string name="feature_launcher_search_bar_mode_off">關閉</string>
+    <string name="launcher_search_width_china">國行搜尋欄闊度</string>
+    <string name="launcher_search_width_google">Google 搜尋欄闊度</string>
+    <string name="feature_launcher_search_compatibility_title">摺屏 / Pad 搜尋框修復</string>
+    <string name="feature_launcher_search_compatibility_summary">修復摺屏切屏、Pad 打橫打直切換之後搜尋框消失嘅問題</string>
+    <string name="launcher_group_page_indicator">頁面指示器</string>
+    <string name="page_indicator_tap_title">點擊頁面指示器</string>
+    <string name="page_indicator_tap_summary">點擊主畫面頁面指示器時開啟的應用程式。請在「頁面指示器」設定中保持原生 Breeno 開關開啟</string>
+    <string name="page_indicator_tap_breeno">Breeno</string>
+    <string name="page_indicator_tap_google_search">Google 搜尋</string>
+    <string name="launcher_group_dock">Dock 列</string>
+    <string name="launcher_dock">啟用桌面 Dock 列</string>
+    <string name="launcher_dock_summary">顯示桌面底部 Dock 列嘅背景</string>
+    <string name="launcher_dock_blur">桌面 Dock 列模糊</string>
+    <string name="launcher_dock_blur_summary">使用系統背景模糊</string>
+    <string name="launcher_dock_corners">Dock 圓角</string>
+    <string name="custom_system_default">系統預設</string>
+    <string name="launcher_dock_follow_icon_radius">跟隨桌面圖示圓角</string>
+    <string name="launcher_dock_custom_radius">自訂圓角</string>
+    <string name="launcher_group_effects">視覺效果</string>
+    <string name="launcher_force_blur_title">強制開啟桌面模糊動效</string>
+</resources>

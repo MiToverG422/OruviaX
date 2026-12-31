@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="launcher_ios_motion_enable">Bật chuyển cảnh ứng dụng</string>
+    <string name="launcher_ios_motion_title">Hiệu ứng chuyển ứng dụng kiểu iOS 27</string>
+    <string name="launcher_ios_motion_summary">Ứng dụng mở rộng từ biểu tượng và cửa sổ thu lại vào biểu tượng khi thoát</string>
+    <string name="launcher_ios_shape_group">Hình dáng cửa sổ</string>
+    <string name="launcher_ios_genie">Uốn cửa sổ theo biểu tượng</string>
+    <string name="launcher_ios_genie_summary">Đường viền cửa sổ uốn theo vị trí biểu tượng, giúp hai phần nối liền trong lúc chuyển cảnh</string>
+    <string name="launcher_ios_opening_apps">Uốn khi mở ứng dụng</string>
+    <string name="launcher_ios_closing_apps">Uốn khi thoát ứng dụng</string>
+    <string name="launcher_ios_bend">Độ cong</string>
+    <string name="launcher_ios_droplet_corners">Góc cửa sổ thay đổi</string>
+    <string name="launcher_ios_droplet_corners_summary">Độ bo góc thay đổi mượt khi cửa sổ mở rộng hoặc thu lại</string>
+    <string name="launcher_ios_widgets">Uốn cửa sổ cho tiện ích</string>
+    <string name="launcher_ios_widgets_summary">Áp dụng chuyển cảnh cong và độ nảy tương ứng khi mở hoặc thoát ứng dụng từ tiện ích màn hình chính</string>
+    <string name="launcher_ios_static_wallpaper">Giữ hình nền cố định</string>
+    <string name="launcher_ios_static_wallpaper_summary">Không phóng to hay thu nhỏ hình nền màn hình chính khi chuyển cảnh ứng dụng</string>
+    <string name="launcher_ios_motion_apps">Tốc độ và độ nảy</string>
+    <string name="launcher_ios_open_speed">Tốc độ chuyển cảnh khi mở</string>
+    <string name="launcher_ios_close_speed">Tốc độ chuyển cảnh khi thoát</string>
+    <string name="launcher_ios_bounce">Nảy khi về màn hình chính</string>
+    <string name="launcher_ios_bounce_summary">Khi vuốt lên về màn hình chính, cửa sổ nảy nhẹ lúc thu vào biểu tượng</string>
+    <string name="launcher_ios_bounce_strength">Mức độ nảy</string>
+    <string name="launcher_ios_timing_group">Hệ số phát</string>
+    <string name="launcher_ios_slow_motion">Hệ số thời lượng chuyển cảnh</string>
+</resources>

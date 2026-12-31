@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="launcher_ios_motion_enable">Включить переходы приложений</string>
+    <string name="launcher_ios_motion_title">Переходы приложений в стиле iOS 27</string>
+    <string name="launcher_ios_motion_summary">Приложение раскрывается из значка, а при выходе окно сворачивается обратно в него</string>
+    <string name="launcher_ios_shape_group">Контур окна</string>
+    <string name="launcher_ios_genie">Деформация окна по значку</string>
+    <string name="launcher_ios_genie_summary">Контур окна изгибается в сторону значка, плавно переходя в него</string>
+    <string name="launcher_ios_opening_apps">Изгиб при запуске</string>
+    <string name="launcher_ios_closing_apps">Изгиб при выходе</string>
+    <string name="launcher_ios_bend">Степень изгиба</string>
+    <string name="launcher_ios_droplet_corners">Изменяемые углы окна</string>
+    <string name="launcher_ios_droplet_corners_summary">При раскрытии и сворачивании окна скругление углов плавно меняется</string>
+    <string name="launcher_ios_widgets">Деформация для виджетов</string>
+    <string name="launcher_ios_widgets_summary">Применять изогнутый переход и пружинную анимацию при запуске и выходе из виджетов</string>
+    <string name="launcher_ios_static_wallpaper">Неподвижные обои</string>
+    <string name="launcher_ios_static_wallpaper_summary">Не приближать и не отдалять обои главного экрана во время переходов приложений</string>
+    <string name="launcher_ios_motion_apps">Скорость и упругость переходов</string>
+    <string name="launcher_ios_open_speed">Скорость перехода при запуске</string>
+    <string name="launcher_ios_close_speed">Скорость перехода при выходе</string>
+    <string name="launcher_ios_bounce">Отскок при возврате на главный экран</string>
+    <string name="launcher_ios_bounce_summary">При свайпе вверх окно слегка пружинит, сворачиваясь в значок на главном экране</string>
+    <string name="launcher_ios_bounce_strength">Сила отскока</string>
+    <string name="launcher_ios_timing_group">Множитель воспроизведения</string>
+    <string name="launcher_ios_slow_motion">Множитель длительности перехода</string>
+</resources>

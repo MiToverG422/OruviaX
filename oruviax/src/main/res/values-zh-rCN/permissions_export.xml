@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dev_permissions">应用权限</string>
+    <string name="dev_permission_settings">应用权限设置</string>
+    <string name="dev_notifications">通知设置</string>
+    <string name="dev_permission_count">已授权 %1$d / %2$d 项</string>
+    <string name="dev_granted">已授权</string>
+    <string name="dev_denied">未授权</string>
+    <string name="dev_permission_error">无法访问应用权限</string>
+    <string name="dev_bundle">诊断包导出</string>
+    <string name="dev_bundle_notice">包含设备与框架信息、配置、日志和崩溃报告，分享前请检查</string>
+    <string name="dev_export_zip">导出 ZIP</string>
+    <string name="dev_bundle_busy">正在导出…</string>
+    <string name="dev_bundle_done">诊断包已导出</string>
+    <string name="dev_bundle_error">导出失败</string>
+</resources>

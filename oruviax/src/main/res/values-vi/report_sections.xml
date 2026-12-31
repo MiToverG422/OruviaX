@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="report_overview">Tổng quan</string>
+    <string name="report_device">Thông tin thiết bị</string>
+    <string name="report_exception">Ngăn xếp ngoại lệ</string>
+    <string name="report_environment">Môi trường chạy</string>
+    <string name="report_log">Nhật ký ứng dụng</string>
+    <string name="report_threads">Ngăn xếp luồng</string>
+    <string name="report_previous">Trước</string>
+    <string name="report_next">Sau</string>
+    <string name="report_id">Mã báo cáo</string>
+    <string name="report_time">Thời điểm xảy ra</string>
+    <string name="report_process">Tiến trình</string>
+    <string name="report_thread">Luồng</string>
+    <string name="report_model">Mẫu thiết bị</string>
+    <string name="report_product">Sản phẩm</string>
+    <string name="report_board">Bo mạch</string>
+    <string name="report_hardware">Phần cứng</string>
+    <string name="report_patch">Bản vá bảo mật</string>
+    <string name="report_build">Phiên bản hệ thống</string>
+    <string name="report_fingerprint">Dấu vân tay bản dựng</string>
+    <string name="report_kernel">Nhân hệ điều hành</string>
+    <string name="report_heap">Bộ nhớ tiến trình</string>
+    <string name="report_free">Còn trống</string>
+    <string name="report_total">Đã cấp phát</string>
+    <string name="report_max">Giới hạn</string>
+    <string name="report_device_code">Tên mã thiết bị</string>
+</resources>

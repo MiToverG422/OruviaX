@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="coui_open_17_bottom_bar_expand">탐색 표시줄 펼치기</string>
+    <string name="coui_open_17_switch_loading">불러오는 중</string>
+    <string name="coui_open_17_restore">복원</string>
+    <string name="coui_open_17_default">기본값</string>
+</resources>

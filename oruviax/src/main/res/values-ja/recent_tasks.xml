@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_group_recent_tasks">最近のタスク</string>
+    <string name="launcher_group_app_management">アプリ管理</string>
+    <string name="hide_recent_apps_title">最近使ったアプリから非表示</string>
+    <string name="hide_recent_apps_summary">選択したアプリの履歴カードを非表示にします。分割画面のペアはまとめて非表示になります</string>
+    <string name="launcher_swipe_gesture_group">上スワイプジェスチャー</string>
+    <string name="launcher_swipe_top_title">上スワイプの上部領域を簡素化</string>
+    <string name="launcher_swipe_top_summary">上部ジェスチャー領域の画面分割入口と操作表示をなくし、フローティングウィンドウの判定領域を広げます</string>
+    <string name="launcher_float_trigger_width">フローティングウィンドウの判定幅</string>
+    <string name="launcher_group_recent_interaction">表示と操作</string>
+    <string name="launcher_recent_memory">履歴のメモリ表示を有効化</string>
+    <string name="launcher_disable_previous_task_auto_focus">前のタスクへの自動切り替えを無効化</string>
+    <string name="launcher_recent_icon_app_details">アプリアイコンの長押しでアプリ情報を開く</string>
+    <string name="launcher_old_clear_button">旧式の履歴クリアボタン</string>
+    <string name="launcher_hide_clear_button">履歴のクリアボタンを非表示</string>
+    <string name="feature_recent_task_radius_title">最近のタスクカードの角の丸み</string>
+    <string name="feature_recent_task_radius_label">角の丸み</string>
+    <string name="feature_slider_current_default">システムの標準</string>
+    <string name="feature_slider_reset">システムの標準に戻す</string>
+</resources>

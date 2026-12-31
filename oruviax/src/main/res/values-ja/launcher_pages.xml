@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desktop_category_pages">左端の画面とホームページ</string>
+    <string name="feature_group_minus_one">マイナス 1 ページ</string>
+    <string name="event_page_tool_title">マイナス1ページカスタムツール</string>
+    <string name="event_page_tool_summary">ランチャーの左ページ動作の切り替え、OxygenOS および ColorOS グローバルのみ</string>
+    <string name="event_shelf_option">シェルフ</string>
+    <string name="event_disable_option">無効にする</string>
+    <string name="event_default_option">デフォルト</string>
+    <string name="launcher_group_pages">ホーム画面のページ</string>
+    <string name="launcher_rightmost_categories">iOS風Appライブラリ（実験的）</string>
+    <string name="launcher_rightmost_categories_summary">ホーム画面の最後のページからさらに左にスワイプしてAppライブラリを開きます。標準モードとドロワーモードに対応しています。この機能はまだ未完成です</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reference_detail_title">引用详情</string>
+    <string name="reference_info">基本信息</string>
+    <string name="reference_author">作者同组织</string>
+    <string name="reference_version">版本</string>
+    <string name="reference_artifact">依赖坐标</string>
+    <string name="reference_identifier">项目标识</string>
+    <string name="reference_license">开源许可</string>
+    <string name="reference_license_text">睇许可全文</string>
+    <string name="reference_website">项目主页</string>
+    <string name="reference_source">源代码</string>
+    <string name="reference_links">相关链接</string>
+    <string name="reference_revision">源代码版本</string>
+    <string name="reference_module">本地模块</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dev_permissions">アプリの権限</string>
+    <string name="dev_permission_settings">アプリの権限設定</string>
+    <string name="dev_notifications">通知設定</string>
+    <string name="dev_permission_count">許可済み %1$d / %2$d 件</string>
+    <string name="dev_granted">許可済み</string>
+    <string name="dev_denied">未許可</string>
+    <string name="dev_permission_error">権限にアクセスできません</string>
+    <string name="dev_bundle">診断データの出力</string>
+    <string name="dev_bundle_notice">端末とフレームワークの情報、設定、ログ、クラッシュレポートを含みます。共有前にご確認ください</string>
+    <string name="dev_export_zip">ZIP を出力</string>
+    <string name="dev_bundle_busy">出力中…</string>
+    <string name="dev_bundle_done">出力しました</string>
+    <string name="dev_bundle_error">出力できませんでした</string>
+</resources>

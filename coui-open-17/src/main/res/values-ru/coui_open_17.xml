@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="coui_open_17_bottom_bar_expand">Развернуть панель навигации</string>
+    <string name="coui_open_17_switch_loading">Загрузка</string>
+    <string name="coui_open_17_restore">Восстановить</string>
+    <string name="coui_open_17_default">По умолчанию</string>
+</resources>

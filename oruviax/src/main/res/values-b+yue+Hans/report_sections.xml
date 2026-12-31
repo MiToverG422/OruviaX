@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="report_overview">报告概览</string>
+    <string name="report_device">设备信息</string>
+    <string name="report_exception">异常堆栈</string>
+    <string name="report_environment">运行环境</string>
+    <string name="report_log">应用日志</string>
+    <string name="report_threads">线程堆栈</string>
+    <string name="report_previous">上一页</string>
+    <string name="report_next">下一页</string>
+    <string name="report_id">报告编号</string>
+    <string name="report_time">发生时间</string>
+    <string name="report_process">进程</string>
+    <string name="report_thread">线程</string>
+    <string name="report_model">设备型号</string>
+    <string name="report_product">产品</string>
+    <string name="report_board">主板</string>
+    <string name="report_hardware">硬件</string>
+    <string name="report_patch">安全补丁</string>
+    <string name="report_build">系统版本</string>
+    <string name="report_fingerprint">构建指纹</string>
+    <string name="report_kernel">内核</string>
+    <string name="report_heap">进程内存</string>
+    <string name="report_free">空闲</string>
+    <string name="report_total">已分配</string>
+    <string name="report_max">上限</string>
+    <string name="report_device_code">设备代号</string>
+</resources>

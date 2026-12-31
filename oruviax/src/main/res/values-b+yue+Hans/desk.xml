@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desk_folder">文件夹</string>
+    <string name="desk_rename">改名</string>
+    <string name="desk_done">完成</string>
+    <string name="desk_multi">拣多个</string>
+    <string name="desk_all">全选</string>
+    <string name="desk_none">取消全选</string>
+    <string name="desk_group">建立文件夹</string>
+    <string name="desk_larger">放大</string>
+    <string name="desk_smaller">缩细</string>
+    <string name="desk_folder_larger">切换为大文件夹</string>
+    <string name="desk_folder_smaller">切换为小文件夹</string>
+    <string name="desk_folder_open">打开文件夹</string>
+    <string name="desk_four">四宫格文件夹按钮</string>
+    <string name="desk_nine">九宫格文件夹按钮</string>
+    <string name="desk_featured">首应用凸显文件夹按钮</string>
+    <string name="desk_dissolve">解散</string>
+    <string name="desk_customise">图标同布局</string>
+    <string name="desk_reset_layout">重置桌面布局</string>
+    <string name="desk_reset_layout_detail">要唔要将功能页还原到默认布局？所有文件夹都会解散，图标会变返每个占一格，按默认次序排列</string>
+    <string name="desk_reset_confirm">重置</string>
+    <string name="desk_width">画布宽度</string>
+    <string name="desk_columns">%1$d 列</string>
+    <string name="desk_icon_size">图标大小</string>
+    <string name="desk_radius">圆角大小</string>
+    <string name="desk_label_size">图标下方嘅名称大小</string>
+    <string name="desk_hide_labels">无字模式</string>
+    <string name="desk_open">打开</string>
+    <string name="desk_open_app">打开应用</string>
+    <string name="desk_restart_scope">重启作用域</string>
+    <string name="desk_app_info">应用详情</string>
+    <string name="desk_dissolve_detail">解散之后，文件夹入面嘅图标会移去「功能」页</string>
+    <string name="desk_folder_style">文件夹样式</string>
+    <string name="desk_resize">调整大小</string>
+    <string name="desk_rect">圆角矩形</string>
+    <string name="desk_superellipse">超椭圆</string>
+    <string name="desk_circle">圆形</string>
+    <string name="desk_effects">视觉效果</string>
+    <string name="desk_folder_blur">文件夹模糊</string>
+    <string name="desk_folder_light">文件夹光效</string>
+    <string name="desk_icon_glow">图标光晕</string>
+    <string-array name="desk_demo_labels">
+        <item>相机</item>
+        <item>天气</item>
+        <item>时钟</item>
+        <item>工具</item>
+        <item>相册</item>
+        <item>便签</item>
+        <item>信息</item>
+        <item>邮件</item>
+        <item>日历</item>
+        <item>音乐</item>
+    </string-array>
+</resources>

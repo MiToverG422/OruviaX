@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hidden_recent_search">Поиск по названию или пакету</string>
+    <string name="hidden_recent_count">Выбрано приложений — %1$d</string>
+    <string name="hidden_recent_add">Добавить пакет</string>
+    <string name="hidden_recent_empty">Подходящих приложений нет</string>
+    <string name="hidden_recent_retry">Не удалось загрузить приложения. Нажмите, чтобы повторить.</string>
+</resources>

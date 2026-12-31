@@ -1,0 +1,6 @@
+<!-- ONextBox AppIcons.ContributorsSolidC17 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:fillColor="#FF000000"
+        android:pathData="M16.35,4.35a2.65,2.65 0,1 1,0 5.3a2.65,2.65 0,1 1,0 -5.3zM11.85,19.7C12.15,15.98 13.82,13.85 16.35,13.85C18.88,13.85 20.55,15.98 20.85,19.7C20.9,20.35 20.43,20.75 19.8,20.75H12.9C12.27,20.75 11.8,20.35 11.85,19.7zM8.55,3.25a3.25,3.25 0,1 1,0 6.5a3.25,3.25 0,1 1,0 -6.5zM2.85,19.85C3.17,15.68 5.3,13.3 8.55,13.3C11.8,13.3 13.93,15.68 14.25,19.85C14.3,20.5 13.83,20.9 13.2,20.9H3.9C3.27,20.9 2.8,20.5 2.85,19.85z"/>
+</vector>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="theme_store_vip_title">解鎖部分 VIP 功能</string>
+    <string name="theme_store_vip_summary">解鎖用戶端部分會員功能</string>
+    <string name="phone_manager_skip_countdown_title">移除所有彈出視窗倒數計時</string>
+    <string name="phone_manager_skip_countdown_summary">新增白名單時，略過倒數計時</string>
+    <string name="phone_manager_risk_cloud_title">關閉風險應用流體雲提醒</string>
+    <string name="phone_manager_risk_cloud_summary">將風險應用流體雲提醒改為一般風險通知</string>
+    <string name="secure_pay_hide_risk_cloud_title">關閉支付風險流體雲提醒</string>
+    <string name="secure_pay_hide_risk_cloud_summary">隱藏支付風險的流體雲提醒</string>
+    <string name="theme_store_ads_title">移除廣告</string>
+    <string name="theme_store_ads_summary">封鎖啟動畫面廣告、懸浮推廣、行銷彈窗與已識別的廣告卡片</string>
+    <string name="theme_store_night_title">深色模式主題</string>
+    <string name="theme_store_night_summary">讓作用域內的應用程式在深色模式下使用已套用主題的圖示等資源，變更後請重新開啟對應的應用程式</string>
+    <string name="oshare_unlimited_title">解除所有人 10 分鐘限制</string>
+    <string name="oshare_unlimited_summary">將接收範圍設為「所有人」</string>
+    <string name="photopicker_group">相片選取</string>
+    <string name="photopicker_native">使用原生相片選擇器</string>
+    <string name="photopicker_native_summary">使用 Android 原生相片和影片選擇器</string>
+    <string name="capture_group_screenshot_options">截圖選項</string>
+    <string name="hide_screenshot_floating_title">截圖隱藏小窗</string>
+    <string name="hide_screenshot_floating_summary">系統截圖時排除支援的應用程式浮窗、子母畫面及應用程式懸浮層</string>
+    <string name="keyguard_aod_screenshot_title">AOD 截圖</string>
+    <string name="keyguard_aod_screenshot_summary">息屏顯示時可按電源鍵與音量下鍵截圖，需要重新啟動系統</string>
+    <string name="keyguard_screen_off_recording_title">鎖屏錄影</string>
+    <string name="keyguard_screen_off_recording_summary">系統螢幕錄影開始後，熄屏時繼續錄製</string>
+    <string name="sidebar_allow_apps_title">解除應用程式新增限制</string>
+    <string name="sidebar_allow_apps_summary">在側邊欄新增清單中顯示被系統篩選的應用程式</string>
+    <string name="sidebar_allow_in_apps_title">解除應用程式內顯示限制</string>
+    <string name="sidebar_allow_in_apps_summary">允許在受限應用程式和畫面中叫出側邊欄</string>
+    <string name="feature_group_aod_brightness">息屏亮度</string>
+    <string name="feature_aod_enhance_toggle_title">自訂息屏亮度</string>
+    <string name="feature_aod_dark_brightness_label">熄屏前暗光環境AOD亮度</string>
+    <string name="feature_aod_bright_brightness_label">熄屏前亮光環境AOD亮度</string>
+    <string name="feature_aod_multiplier_label">熄屏時AOD自動亮度倍率</string>
+    <string name="feature_group_aod_features">息屏功能</string>
+    <string name="feature_aod_all_day_unlock_title">解鎖全景息屏全天顯示</string>
+    <string name="feature_aod_single_click_block_title">屏蔽 AOD 單擊喚醒</string>
+</resources>

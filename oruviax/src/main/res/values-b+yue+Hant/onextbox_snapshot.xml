@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ONextBox ee2d691, values-b+yue+Hant/strings.xml. Preserve the original wording. -->
+<resources>
+    <string name="onextbox_references_title">協議同引用內容</string>
+    <string name="onextbox_agreements_activation_section">啟用協議同聲明</string>
+    <string name="onextbox_agreement_terms_title">使用條款同高風險功能聲明</string>
+    <string name="onextbox_agreement_terms_summary">了解改系統設定同應用程式行為可能有咩風險</string>
+    <string name="onextbox_agreement_privacy_title">私隱同資料處理說明</string>
+    <string name="onextbox_agreement_privacy_summary">了解裝置資料會點樣讀取、儲存，同埋幾時會連線</string>
+    <string name="onextbox_agreement_privileged_title">Root 同 LSPosed 特權說明</string>
+    <string name="onextbox_agreement_privileged_summary">高權限可以改系統資料，同埋將模組載入你剔選嘅應用程式程序</string>
+    <string name="onextbox_agreement_esim_title">eSIM 同網絡安全合規協議</string>
+    <string name="onextbox_agreement_esim_summary">嚴禁用嚟電訊詐騙、冒用身份、非法寫卡，或者未經授權存取</string>
+    <string name="onextbox_agreement_licenses_title">開源軟件同授權聲明</string>
+    <string name="onextbox_agreement_licenses_summary">ONextBox 同第三方元件，各自跟返自己嘅授權條款提供</string>
+    <string name="onextbox_agreement_authorization_title">裝置擁有權同使用資格確認</string>
+    <string name="onextbox_agreement_authorization_summary">只確認你有權用呢部裝置同相關帳戶，唔會另外申請權限</string>
+    <string name="onextbox_references_ui_section">UI 框架同互動框架</string>
+    <string name="onextbox_reference_onextbox_coui_title">COUI 17.0.1 插件</string>
+    <string name="onextbox_references_feature_section">部分功能參考</string>
+    <string name="onextbox_references_library_section">核心庫同框架</string>
+    <string name="onextbox_reference_androidx_summary">Android Open Source Project · Apache-2.0</string>
+    <string name="onextbox_reference_androidx_palette_summary">AndroidX · Apache-2.0</string>
+    <string name="onextbox_references_development_section">開發同測試工具</string>
+    <string name="onextbox_reference_junit_summary">JUnit Team · EPL-1.0</string>
+    <string name="onextbox_reference_espresso_summary">AndroidX · Apache-2.0</string>
+</resources>

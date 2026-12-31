@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_system_entry">入口</string>
+    <string name="setting_settings_home_entry">设定图示</string>
+    <string name="setting_settings_home_entry_summary">设定模组入口喺系统设定入面嘅位置</string>
+    <string name="setting_settings_home_entry_save_failed">储存唔到设定，请检查 Xposed 框架连线后再试</string>
+    <string name="setting_settings_home_entry_disabled">停用</string>
+    <string name="setting_settings_home_entry_top">顶部</string>
+    <string name="setting_settings_home_entry_middle">中部</string>
+    <string name="setting_settings_home_entry_bottom">底部</string>
+    <string name="setting_settings_home_entry_style">图示样式</string>
+    <string name="setting_settings_home_entry_style_system">预设</string>
+    <string name="setting_settings_home_entry_style_app">App 图示</string>
+    <string name="setting_hide_module_icon">隐藏模组 App 图示</string>
+    <string name="setting_hide_module_icon_failed">无法修改桌面图示显示状态</string>
+</resources>

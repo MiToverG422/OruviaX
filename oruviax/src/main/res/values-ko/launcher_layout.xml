@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desktop_category_layout">레이아웃 및 위젯</string>
+    <string name="feature_group_layout">레이아웃</string>
+    <string name="feature_launcher_layout_unlock_title">런처 레이아웃 잠금 해제</string>
+    <string name="feature_launcher_layout_unlock_summary">런처 레이아웃 편집 제한 잠금 해제</string>
+    <string name="launcher_custom_grid_title">홈 화면 레이아웃 사용자 지정</string>
+    <string name="launcher_custom_grid_columns">열 수</string>
+    <string name="launcher_custom_grid_rows">행 수</string>
+    <string name="launcher_custom_grid_columns_value">%1$d열</string>
+    <string name="launcher_custom_grid_rows_value">%1$d행</string>
+    <string name="launcher_custom_grid_apply_failed">사용자 지정 레이아웃을 적용하지 못했습니다, 잠시 후 다시 시도하세요</string>
+    <string name="launcher_group_widgets">위젯</string>
+    <string name="feature_launcher_hide_widget_labels_title">위젯 라벨 숨기기</string>
+    <string name="feature_launcher_hide_widget_labels_summary">홈 화면 위젯 및 카드 아래에 이름 숨기기</string>
+    <string name="desktop_category_search">검색창</string>
+    <string name="feature_launcher_taskbar_search_box_title">작업 표시줄 검색 상자</string>
+    <string name="feature_launcher_taskbar_search_box_summary">숨겨진 검색 상자 항목을 복원하고 선택한 런처 에디션으로 전환합니다</string>
+    <string name="feature_launcher_search_bar_mode_china">중국</string>
+    <string name="feature_launcher_search_bar_mode_international">글로벌</string>
+    <string name="feature_launcher_search_bar_mode_off">끄기</string>
+    <string name="launcher_search_width_china">중국판 검색창 너비</string>
+    <string name="launcher_search_width_google">Google 검색창 너비</string>
+    <string name="feature_launcher_search_compatibility_title">폴더블 / Pad 검색창 수정</string>
+    <string name="feature_launcher_search_compatibility_summary">폴더블 화면 전환이나 Pad 회전 후 검색창이 사라지는 문제 수정</string>
+    <string name="launcher_group_page_indicator">페이지 표시기</string>
+    <string name="page_indicator_tap_title">페이지 표시기 탭 동작</string>
+    <string name="page_indicator_tap_summary">홈 화면 페이지 표시기를 탭했을 때 실행할 앱입니다. 런처의 페이지 표시기 설정에서 Breeno 스위치를 켜 두어야 합니다</string>
+    <string name="page_indicator_tap_breeno">Breeno</string>
+    <string name="page_indicator_tap_google_search">Google 검색</string>
+    <string name="launcher_group_dock">Dock</string>
+    <string name="launcher_dock">홈 화면 Dock 활성화</string>
+    <string name="launcher_dock_summary">홈 화면 하단 Dock 아이콘의 배경 표시</string>
+    <string name="launcher_dock_blur">홈 화면 Dock 흐림 효과</string>
+    <string name="launcher_dock_blur_summary">시스템 배경 흐림 효과 사용</string>
+    <string name="launcher_dock_corners">Dock 모서리</string>
+    <string name="custom_system_default">시스템 기본값</string>
+    <string name="launcher_dock_follow_icon_radius">홈 화면 아이콘 모서리에 맞춤</string>
+    <string name="launcher_dock_custom_radius">사용자 지정 모서리 반경</string>
+    <string name="launcher_group_effects">시각 효과</string>
+    <string name="launcher_force_blur_title">홈 화면 흐림 효과 강제 활성화</string>
+</resources>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desk_folder">Folder</string>
+    <string name="desk_rename">Rename</string>
+    <string name="desk_done">Done</string>
+    <string name="desk_multi">Select</string>
+    <string name="desk_all">Select all</string>
+    <string name="desk_none">Deselect all</string>
+    <string name="desk_group">Group</string>
+    <string name="desk_larger">Enlarge</string>
+    <string name="desk_smaller">Shrink</string>
+    <string name="desk_folder_larger">Enlarge folder</string>
+    <string name="desk_folder_smaller">Shrink folder</string>
+    <string name="desk_folder_open">Open folder</string>
+    <string name="desk_four">2 × 2 grid folder button</string>
+    <string name="desk_nine">3 × 3 grid folder button</string>
+    <string name="desk_featured">Hierarchical grid folder button</string>
+    <string name="desk_dissolve">Ungroup</string>
+    <string name="desk_customise">Icons and layout</string>
+    <string name="desk_reset_layout">Reset home screen layout</string>
+    <string name="desk_reset_layout_detail">Restore the default layout on the Features page? All folders will be ungrouped and icons will return to their default order, taking up one cell each</string>
+    <string name="desk_reset_confirm">Reset</string>
+    <string name="desk_width">Canvas width</string>
+    <string name="desk_columns">%1$d columns</string>
+    <string name="desk_icon_size">Icon size</string>
+    <string name="desk_radius">Corner radius</string>
+    <string name="desk_label_size">Icon label size</string>
+    <string name="desk_hide_labels">Hide icon labels</string>
+    <string name="desk_open">Open</string>
+    <string name="desk_open_app">Open app</string>
+    <string name="desk_restart_scope">Restart scoped apps</string>
+    <string name="desk_app_info">App info</string>
+    <string name="desk_dissolve_detail">Ungrouping will move the icons to the Features tab</string>
+    <string name="desk_folder_style">Folder style</string>
+    <string name="desk_resize">Resize</string>
+    <string name="desk_rect">Rounded square</string>
+    <string name="desk_superellipse">Superellipse</string>
+    <string name="desk_circle">Circle</string>
+    <string name="desk_effects">Effects</string>
+    <string name="desk_folder_blur">Folder blur</string>
+    <string name="desk_folder_light">Folder lighting</string>
+    <string name="desk_icon_glow">Icon glow</string>
+    <string-array name="desk_demo_labels">
+        <item>Camera</item>
+        <item>Weather</item>
+        <item>Clock</item>
+        <item>Tools</item>
+        <item>Photos</item>
+        <item>Notes</item>
+        <item>Messages</item>
+        <item>Mail</item>
+        <item>Calendar</item>
+        <item>Music</item>
+    </string-array>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="network_identity_group">国家与电讯商</string>
+    <string name="network_identity_title">伪装国家与电讯商（实验性）</string>
+    <string name="network_identity_summary">支援 SIM 1、SIM 2 分别设定国家码、电讯商名称同 MCC/MNC</string>
+    <string name="network_identity_preserve_call_region">用实际地区辨认号码归属地</string>
+    <string name="network_identity_preserve_call_region_summary">按实际 SIM 卡同目前网络地区辨认号码</string>
+    <string name="network_identity_region">国家／地区</string>
+    <string name="network_identity_list">电讯商清单</string>
+    <string name="network_identity_popular">常用电讯商</string>
+    <string name="network_identity_all">全部已收录编码</string>
+    <string name="network_identity_operator">电讯商</string>
+    <string name="network_identity_original">使用原始资料</string>
+    <string name="network_identity_notice">重新开启目标应用程式就可以更新快取</string>
+</resources>

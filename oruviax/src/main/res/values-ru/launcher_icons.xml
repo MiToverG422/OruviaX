@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desktop_category_icons">Значки и папки</string>
+    <string name="custom_icon_size">Размер значков</string>
+    <string name="custom_desktop_icon_size">Размер значков рабочего стола</string>
+    <string name="custom_desktop_icon_size_restart_summary">Изменить размер значков приложений на рабочем столе; для применения перезапустите рабочий стол</string>
+    <string name="launcher_icon_interaction_group">Действия со значками</string>
+    <string name="launcher_disable_icon_menu_title">Отключить подменю</string>
+    <string name="launcher_disable_icon_menu_summary">Скрыть подменю значков приложений</string>
+    <string name="launcher_widgets_menu_title">Виджеты в меню значков</string>
+    <string name="launcher_widgets_menu_summary">Показывать встроенный выбор виджетов в меню долгого нажатия значков приложений с виджетами</string>
+    <string name="launcher_icon_label_spacing_title">Расстояние между значком и подписью</string>
+    <string name="launcher_icon_label_spacing_summary">Настройте расстояние между значками приложений и подписями</string>
+    <string name="launcher_icon_label_spacing_offset">Смещение расстояния</string>
+    <string name="launcher_group_badges">Значки на иконках</string>
+    <string name="launcher_group_folder">Папки</string>
+    <string name="custom_folder_layout">Своя сетка открытой папки</string>
+    <string name="custom_folder_layout_restart_summary">Настроить столбцы и строки открытой папки; для применения перезапустите рабочий стол</string>
+    <string name="custom_folder_columns">Столбцы</string>
+    <string name="custom_folder_rows">Строки</string>
+    <string name="launcher_folder_icon_size">Размер значков в папке</string>
+    <string name="launcher_folder_return_home">Возвращаться на главный экран при выходе из приложения в папке</string>
+    <string name="launcher_hide_folder_background">Скрывать фон папок</string>
+    <string name="launcher_hide_folder_indicator">Скрывать индикаторы страниц папок</string>
+    <string name="launcher_block_folder_indicator_touch">Отключить касания индикатора</string>
+    <string name="launcher_block_folder_indicator_touch_summary">Передавать касания в области скрытого индикатора папке</string>
+    <string name="launcher_hide_shortcut_badge">Скрыть значки ярлыков</string>
+    <string name="launcher_hide_shortcut_badge_summary">Скрыть значок приложения на иконках ярлыков</string>
+    <string name="launcher_hide_work_badge">Скрыть значки рабочего профиля</string>
+    <string name="launcher_hide_work_badge_summary">Скрыть значок портфеля на рабочих приложениях</string>
+    <string name="launcher_hide_clone_badge">Скрыть значки клонированных приложений</string>
+    <string name="launcher_hide_clone_badge_summary">Скрыть значки на иконках клонированных приложений</string>
+    <string name="launcher_hide_update_dot">Скрыть точки установки/обновления</string>
+    <string name="launcher_hide_update_dot_summary">Скрыть точку возле названия нового или обновлённого приложения</string>
+    <string name="launcher_colorful_notification_dot">Цветные точки уведомлений</string>
+    <string name="launcher_colorful_notification_dot_summary">Окрашивать точки и числовые значки в основной цвет иконки приложения</string>
+    <string name="launcher_notification_dot_shadow">Тень точки уведомления</string>
+    <string name="launcher_notification_dot_shadow_summary">Восстановить тень под точкой уведомления, которую рисует AOSP</string>
+    <string name="launcher_unlimited_folder_input">Убрать ограничение ввода в папках</string>
+    <string name="launcher_unlimited_folder_input_summary">Убрать ограничение длины названия папки</string>
+</resources>

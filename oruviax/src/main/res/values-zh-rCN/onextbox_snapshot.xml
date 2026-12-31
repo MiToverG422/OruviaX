@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ONextBox ee2d691, values-zh-rCN/strings.xml. Preserve the original wording. -->
+<resources>
+    <string name="onextbox_references_title">协议与引用内容</string>
+    <string name="onextbox_agreements_activation_section">激活协议与声明</string>
+    <string name="onextbox_agreement_terms_title">使用条款与高风险功能声明</string>
+    <string name="onextbox_agreement_terms_summary">理解修改系统设置和应用行为可能产生的风险</string>
+    <string name="onextbox_agreement_privacy_title">隐私与数据处理说明</string>
+    <string name="onextbox_agreement_privacy_summary">了解设备数据会如何读取、保存，以及何时联网</string>
+    <string name="onextbox_agreement_privileged_title">Root 与 LSPosed 特权说明</string>
+    <string name="onextbox_agreement_privileged_summary">高权限可修改系统数据，并注入已勾选的应用进程</string>
+    <string name="onextbox_agreement_esim_title">eSIM 与网络安全合规协议</string>
+    <string name="onextbox_agreement_esim_summary">严禁用于电诈、身份冒用、非法写卡或未授权访问</string>
+    <string name="onextbox_agreement_licenses_title">开源软件与许可证声明</string>
+    <string name="onextbox_agreement_licenses_summary">ONextBox 与第三方组件分别依照各自许可证提供</string>
+    <string name="onextbox_agreement_authorization_title">设备归属与使用资格确认</string>
+    <string name="onextbox_agreement_authorization_summary">仅确认你有权使用本机及相关账户，不会额外申请权限</string>
+    <string name="onextbox_references_ui_section">UI 框架与交互框架</string>
+    <string name="onextbox_reference_onextbox_coui_title">COUI 17.0.1插件</string>
+    <string name="onextbox_references_feature_section">部分功能参考</string>
+    <string name="onextbox_references_library_section">核心库与框架</string>
+    <string name="onextbox_reference_androidx_summary">Android Open Source Project · Apache-2.0</string>
+    <string name="onextbox_reference_androidx_palette_summary">AndroidX · Apache-2.0</string>
+    <string name="onextbox_references_development_section">开发与测试工具</string>
+    <string name="onextbox_reference_junit_summary">JUnit Team · EPL-1.0</string>
+    <string name="onextbox_reference_espresso_summary">AndroidX · Apache-2.0</string>
+</resources>

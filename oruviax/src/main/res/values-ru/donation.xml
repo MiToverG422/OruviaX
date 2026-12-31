@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="diagnostics_refresh">Обновить</string>
+    <string name="about_donate_title">Поддержать</string>
+    <string name="about_donation_greeting_title">Спасибо за вашу доброту</string>
+    <string name="about_donation_greeting_body">Мне уже приятно, что вы заглянули сюда. Я создал этот инструмент, потому что люблю экспериментировать, и решил поделиться им со всеми. Тратить деньги совсем не нужно. Лучше купите себе любимый напиток, вкусно поешьте или пораньше лягте спать. Если приложение вам удобно, иногда ставьте Star или делитесь идеями — это лучшая поддержка. Денег я не возьму, а лучше устрою для вас маленький фейерверк.\n\n—— GitHub@MiToverG422</string>
+    <string name="about_donation_keep_money">Спасибо</string>
+    <string name="about_donation_continue">Всё же поддержать</string>
+    <string name="about_donation_fireworks">Фейерверк для вас</string>
+    <string name="about_donation_responsible">Поддерживайте по средствам</string>
+    <string name="about_donation_wechat_code">Код для пожертвований через WeChat</string>
+    <string name="about_donation_wechat_note">Отсканируйте код в WeChat. В примечании к платежу укажите имя или ник для списка участников.</string>
+    <string name="about_donation_instructions">Через Alipay (Китай) принимаются только красные конверты с кодовой фразой. Отправьте автору кодовую фразу и своё имя в личном сообщении.</string>
+    <string name="about_donation_leaderboard">Список спонсоров</string>
+    <string name="about_donation_leaderboard_loading">Загрузка списка спонсоров…</string>
+    <string name="about_donation_leaderboard_empty">Записей о пожертвованиях пока нет</string>
+    <string name="about_donation_leaderboard_load_failed">Не удалось загрузить список. Нажмите кнопку обновления</string>
+    <string name="about_donation_leaderboard_cached">Не удалось обновить список. Показана последняя сохранённая версия</string>
+    <string name="about_donation_sort">Сортировка</string>
+    <string name="about_donation_sort_amount_desc">Сумма: по убыванию</string>
+    <string name="about_donation_sort_amount_asc">Сумма: по возрастанию</string>
+    <string name="about_donation_sort_time_desc">Дата: сначала новые</string>
+    <string name="about_donation_sort_time_asc">Дата: сначала старые</string>
+</resources>

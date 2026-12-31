@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desktop_category_icons">아이콘 및 폴더</string>
+    <string name="custom_icon_size">아이콘 크기</string>
+    <string name="custom_desktop_icon_size">홈 화면 아이콘 크기 설정</string>
+    <string name="custom_desktop_icon_size_restart_summary">홈 화면 앱 아이콘의 크기를 조절합니다. 변경 후 런처를 다시 시작하세요</string>
+    <string name="launcher_icon_interaction_group">아이콘 조작</string>
+    <string name="launcher_disable_icon_menu_title">보조 메뉴 비활성화</string>
+    <string name="launcher_disable_icon_menu_summary">앱 아이콘의 보조 메뉴 숨기기</string>
+    <string name="launcher_widgets_menu_title">길게 누르기 메뉴에 위젯 표시</string>
+    <string name="launcher_widgets_menu_summary">위젯을 제공하는 앱의 아이콘 길게 누르기 메뉴에 기본 위젯 선택 항목 표시</string>
+    <string name="launcher_icon_label_spacing_title">아이콘 및 라벨 간격</string>
+    <string name="launcher_icon_label_spacing_summary">앱 아이콘과 라벨 사이의 간격을 조정합니다</string>
+    <string name="launcher_icon_label_spacing_offset">간격 오프셋</string>
+    <string name="launcher_group_badges">아이콘 배지</string>
+    <string name="launcher_group_folder">폴더</string>
+    <string name="custom_folder_layout">펼친 폴더 레이아웃 설정</string>
+    <string name="custom_folder_layout_restart_summary">펼친 폴더의 열과 행 수를 조절합니다. 변경 후 런처를 다시 시작하세요</string>
+    <string name="custom_folder_columns">열 수</string>
+    <string name="custom_folder_rows">행 수</string>
+    <string name="launcher_folder_icon_size">폴더 안의 아이콘 크기</string>
+    <string name="launcher_folder_return_home">폴더에서 실행한 앱 종료 시 홈 화면으로 돌아가기</string>
+    <string name="launcher_hide_folder_background">폴더 배경 숨기기</string>
+    <string name="launcher_hide_folder_indicator">폴더 페이지 표시기 숨기기</string>
+    <string name="launcher_block_folder_indicator_touch">표시기 터치 끄기</string>
+    <string name="launcher_block_folder_indicator_touch_summary">숨겨진 표시기 영역의 터치를 폴더에서 처리</string>
+    <string name="launcher_hide_shortcut_badge">바로가기 배지 숨기기</string>
+    <string name="launcher_hide_shortcut_badge_summary">바로가기 아이콘의 앱 배지 숨기기</string>
+    <string name="launcher_hide_work_badge">업무 프로필 배지 숨기기</string>
+    <string name="launcher_hide_work_badge_summary">업무 프로필 앱의 서류 가방 배지 숨기기</string>
+    <string name="launcher_hide_clone_badge">복제 앱 배지 숨기기</string>
+    <string name="launcher_hide_clone_badge_summary">복제 앱 아이콘의 배지 숨기기</string>
+    <string name="launcher_hide_update_dot">앱 설치/업데이트 점 숨기기</string>
+    <string name="launcher_hide_update_dot_summary">새로 설치되거나 업데이트된 앱 이름 옆의 점 숨기기</string>
+    <string name="launcher_colorful_notification_dot">컬러 알림 점</string>
+    <string name="launcher_colorful_notification_dot_summary">알림 점과 숫자 배지를 각 앱 아이콘의 메인 색상으로 표시</string>
+    <string name="launcher_notification_dot_shadow">알림 점 그림자</string>
+    <string name="launcher_notification_dot_shadow_summary">AOSP가 알림 점 아래에 그리는 그림자 복원</string>
+    <string name="launcher_unlimited_folder_input">폴더 입력 제한 해제</string>
+    <string name="launcher_unlimited_folder_input_summary">폴더 이름의 입력 길이 제한 해제</string>
+</resources>

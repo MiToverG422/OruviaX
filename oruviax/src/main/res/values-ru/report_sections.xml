@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="report_overview">Сводка</string>
+    <string name="report_device">Устройство</string>
+    <string name="report_exception">Стек исключения</string>
+    <string name="report_environment">Среда выполнения</string>
+    <string name="report_log">Журнал приложения</string>
+    <string name="report_threads">Стеки потоков</string>
+    <string name="report_previous">Назад</string>
+    <string name="report_next">Далее</string>
+    <string name="report_id">Номер отчёта</string>
+    <string name="report_time">Время сбоя</string>
+    <string name="report_process">Процесс</string>
+    <string name="report_thread">Поток</string>
+    <string name="report_model">Модель устройства</string>
+    <string name="report_product">Продукт</string>
+    <string name="report_board">Системная плата</string>
+    <string name="report_hardware">Оборудование</string>
+    <string name="report_patch">Патч безопасности</string>
+    <string name="report_build">Версия системы</string>
+    <string name="report_fingerprint">Отпечаток сборки</string>
+    <string name="report_kernel">Ядро</string>
+    <string name="report_heap">Память процесса</string>
+    <string name="report_free">Свободно</string>
+    <string name="report_total">Выделено</string>
+    <string name="report_max">Лимит</string>
+    <string name="report_device_code">Кодовое имя устройства</string>
+</resources>

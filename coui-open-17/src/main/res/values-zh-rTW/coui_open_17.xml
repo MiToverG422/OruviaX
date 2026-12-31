@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="coui_open_17_bottom_bar_expand">展開底欄</string>
+    <string name="coui_open_17_switch_loading">載入中</string>
+    <string name="coui_open_17_restore">還原</string>
+    <string name="coui_open_17_default">預設</string>
+</resources>

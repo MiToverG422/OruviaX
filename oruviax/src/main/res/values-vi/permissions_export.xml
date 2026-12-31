@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dev_permissions">Quyền ứng dụng</string>
+    <string name="dev_permission_settings">Cài đặt quyền</string>
+    <string name="dev_notifications">Cài đặt thông báo</string>
+    <string name="dev_permission_count">Đã cấp %1$d / %2$d</string>
+    <string name="dev_granted">Đã cấp</string>
+    <string name="dev_denied">Chưa cấp</string>
+    <string name="dev_permission_error">Không thể truy cập quyền</string>
+    <string name="dev_bundle">Xuất gói chẩn đoán</string>
+    <string name="dev_bundle_notice">Gồm thông tin thiết bị và framework, cài đặt, nhật ký và báo cáo sự cố. Kiểm tra trước khi chia sẻ</string>
+    <string name="dev_export_zip">Xuất ZIP</string>
+    <string name="dev_bundle_busy">Đang xuất…</string>
+    <string name="dev_bundle_done">Đã xuất gói</string>
+    <string name="dev_bundle_error">Xuất thất bại</string>
+</resources>

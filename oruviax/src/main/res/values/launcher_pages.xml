@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desktop_category_pages">Left screen and pages</string>
+    <string name="feature_group_minus_one">Minus one page</string>
+    <string name="event_page_tool_title">Minus one page custom tool</string>
+    <string name="event_page_tool_summary">Switch launcher left-page behavior, OxygenOS and ColorOS Global only</string>
+    <string name="event_shelf_option">Shelf</string>
+    <string name="event_disable_option">Disable</string>
+    <string name="event_default_option">Default</string>
+    <string name="launcher_group_pages">Home screen pages</string>
+    <string name="launcher_rightmost_categories">iOS-style App Library (experimental)</string>
+    <string name="launcher_rightmost_categories_summary">Swipe left past the last home screen page to open the App Library. Supports standard and drawer modes. This feature is not yet complete</string>
+</resources>

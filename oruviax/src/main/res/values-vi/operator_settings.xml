@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="network_identity_group">Quốc gia và nhà mạng</string>
+    <string name="network_identity_title">Giả lập quốc gia và nhà mạng (thử nghiệm)</string>
+    <string name="network_identity_summary">Đặt riêng quốc gia, tên nhà mạng và MCC/MNC cho SIM 1 và SIM 2</string>
+    <string name="network_identity_preserve_call_region">Nhận diện số điện thoại theo khu vực thực tế</string>
+    <string name="network_identity_preserve_call_region_summary">Dùng khu vực thực của SIM và mạng hiện tại để nhận diện số điện thoại</string>
+    <string name="network_identity_region">Quốc gia / khu vực</string>
+    <string name="network_identity_list">Danh sách nhà mạng</string>
+    <string name="network_identity_popular">Nhà mạng phổ biến</string>
+    <string name="network_identity_all">Tất cả mã đã thu thập</string>
+    <string name="network_identity_operator">Nhà mạng</string>
+    <string name="network_identity_original">Dùng thông tin gốc</string>
+    <string name="network_identity_notice">Mở lại ứng dụng đích để cập nhật bộ nhớ đệm</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reference_detail_title">Reference details</string>
+    <string name="reference_info">Basic information</string>
+    <string name="reference_author">Authors and organizations</string>
+    <string name="reference_version">Version</string>
+    <string name="reference_artifact">Dependency coordinates</string>
+    <string name="reference_identifier">Project ID</string>
+    <string name="reference_license">Open-source license</string>
+    <string name="reference_license_text">View full license</string>
+    <string name="reference_website">Project website</string>
+    <string name="reference_source">Source code</string>
+    <string name="reference_links">Related links</string>
+    <string name="reference_revision">Source revision</string>
+    <string name="reference_module">Local module</string>
+</resources>

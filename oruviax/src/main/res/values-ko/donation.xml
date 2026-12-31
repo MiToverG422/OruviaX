@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="diagnostics_refresh">새로고침</string>
+    <string name="about_donate_title">후원</string>
+    <string name="about_donation_greeting_title">마음 잘 받았어요</string>
+    <string name="about_donation_greeting_body">여기를 눌러 주신 것만으로도 이미 기뻐요. 이 도구는 이것저것 만져 보는 게 좋아서 만들고, 함께 쓰고 싶어 나눈 거예요. 정말 돈을 쓰실 필요 없어요. 그 돈으로 좋아하는 음료를 마시거나, 맛있는 걸 먹거나, 일찍 푹 주무세요. 편하게 써 주시고 가끔 Star를 눌러 주거나 의견을 주시면 그보다 좋은 응원은 없어요. 돈은 받지 않을게요. 대신 작은 불꽃놀이를 보여 드릴게요.\n\n—— GitHub@MiToverG422</string>
+    <string name="about_donation_keep_money">고마워요</string>
+    <string name="about_donation_continue">그래도 후원하기</string>
+    <string name="about_donation_fireworks">당신을 위한 불꽃놀이</string>
+    <string name="about_donation_responsible">무리하지 않는 범위에서 후원해 주세요</string>
+    <string name="about_donation_wechat_code">위챗 후원 코드</string>
+    <string name="about_donation_wechat_note">위챗으로 코드를 스캔하고 결제 메모에 후원자 목록에 표시할 이름이나 닉네임을 적어 주세요.</string>
+    <string name="about_donation_instructions">알리페이(중국)에서는 암호 홍바오로만 후원할 수 있습니다. 암호와 표시할 이름을 제작자에게 개인 메시지로 보내 주세요.</string>
+    <string name="about_donation_leaderboard">후원자 목록</string>
+    <string name="about_donation_leaderboard_loading">후원자 목록을 불러오는 중…</string>
+    <string name="about_donation_leaderboard_empty">아직 후원 기록이 없습니다</string>
+    <string name="about_donation_leaderboard_load_failed">목록을 불러올 수 없습니다. 오른쪽 위에서 새로고침해 주세요</string>
+    <string name="about_donation_leaderboard_cached">새로고침에 실패하여 마지막으로 저장한 목록을 표시합니다</string>
+    <string name="about_donation_sort">정렬 기준</string>
+    <string name="about_donation_sort_amount_desc">금액: 높은 순</string>
+    <string name="about_donation_sort_amount_asc">금액: 낮은 순</string>
+    <string name="about_donation_sort_time_desc">날짜: 최신순</string>
+    <string name="about_donation_sort_time_asc">날짜: 오래된 순</string>
+</resources>

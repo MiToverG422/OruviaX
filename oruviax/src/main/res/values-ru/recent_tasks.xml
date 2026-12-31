@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_group_recent_tasks">Недавние задачи</string>
+    <string name="launcher_group_app_management">Управление приложениями</string>
+    <string name="hide_recent_apps_title">Скрывать приложения в недавних</string>
+    <string name="hide_recent_apps_summary">Скрывать карточки выбранных приложений; пары разделённого экрана скрывать целиком</string>
+    <string name="launcher_swipe_gesture_group">Жесты смахивания вверх</string>
+    <string name="launcher_swipe_top_title">Упростить верхнюю область жеста</string>
+    <string name="launcher_swipe_top_summary">Убрать вход в разделение экрана и скрыть элементы управления в верхней области жеста, расширив зону запуска плавающего окна</string>
+    <string name="launcher_float_trigger_width">Ширина зоны запуска плавающего окна</string>
+    <string name="launcher_group_recent_interaction">Отображение и взаимодействие</string>
+    <string name="launcher_recent_memory">Разблокировать показ памяти в недавних</string>
+    <string name="launcher_disable_previous_task_auto_focus">Отключить автопереход к предыдущей задаче</string>
+    <string name="launcher_recent_icon_app_details">Открывать сведения о приложении долгим нажатием на значок</string>
+    <string name="launcher_old_clear_button">Старая кнопка очистки недавних</string>
+    <string name="launcher_hide_clear_button">Скрыть кнопку очистки недавних</string>
+    <string name="feature_recent_task_radius_title">Радиус скругления карточек недавних задач</string>
+    <string name="feature_recent_task_radius_label">Радиус скругления</string>
+    <string name="feature_slider_current_default">системное</string>
+    <string name="feature_slider_reset">Восстановить системное значение</string>
+</resources>

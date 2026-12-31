@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="desk_folder">フォルダ</string>
+    <string name="desk_rename">名前を変更</string>
+    <string name="desk_done">完了</string>
+    <string name="desk_multi">複数選択</string>
+    <string name="desk_all">すべて選択</string>
+    <string name="desk_none">選択解除</string>
+    <string name="desk_group">まとめる</string>
+    <string name="desk_larger">拡大</string>
+    <string name="desk_smaller">縮小</string>
+    <string name="desk_folder_larger">フォルダを拡大する</string>
+    <string name="desk_folder_smaller">フォルダを縮小する</string>
+    <string name="desk_folder_open">フォルダを開く</string>
+    <string name="desk_four">2 × 2 グリッドフォルダボタン</string>
+    <string name="desk_nine">3 × 3 グリッドフォルダボタン</string>
+    <string name="desk_featured">階層型グリッドフォルダボタン</string>
+    <string name="desk_dissolve">解除</string>
+    <string name="desk_customise">アイコンとレイアウト</string>
+    <string name="desk_reset_layout">ホーム画面のレイアウトをリセット</string>
+    <string name="desk_reset_layout_detail">「機能」ページを初期レイアウトに戻しますか？すべてのフォルダが解除され、各アイコンは1マスのサイズに戻り、初期の順序で並びます</string>
+    <string name="desk_reset_confirm">リセット</string>
+    <string name="desk_width">キャンバスの幅</string>
+    <string name="desk_columns">%1$d 列</string>
+    <string name="desk_icon_size">アイコンのサイズ</string>
+    <string name="desk_radius">角の丸み</string>
+    <string name="desk_label_size">アイコン名の文字サイズ</string>
+    <string name="desk_hide_labels">アイコン名を非表示</string>
+    <string name="desk_open">開く</string>
+    <string name="desk_open_app">アプリを開く</string>
+    <string name="desk_restart_scope">対象アプリを再起動</string>
+    <string name="desk_app_info">アプリ情報</string>
+    <string name="desk_dissolve_detail">フォルダを解除すると、中のアイコンは「機能」タブに移動します</string>
+    <string name="desk_folder_style">フォルダのスタイル</string>
+    <string name="desk_resize">サイズを変更</string>
+    <string name="desk_rect">角丸四角形</string>
+    <string name="desk_superellipse">超楕円</string>
+    <string name="desk_circle">円形</string>
+    <string name="desk_effects">視覚効果</string>
+    <string name="desk_folder_blur">フォルダのぼかし</string>
+    <string name="desk_folder_light">フォルダの光沢</string>
+    <string name="desk_icon_glow">アイコンの光彩</string>
+    <string-array name="desk_demo_labels">
+        <item>カメラ</item>
+        <item>天気</item>
+        <item>時計</item>
+        <item>ツール</item>
+        <item>写真</item>
+        <item>メモ</item>
+        <item>メッセージ</item>
+        <item>メール</item>
+        <item>カレンダー</item>
+        <item>音楽</item>
+    </string-array>
+</resources>

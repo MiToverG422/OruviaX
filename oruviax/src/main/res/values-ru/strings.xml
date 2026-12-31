@@ -1,0 +1,493 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Navigation -->
+    <string name="tab_features">Функции</string>
+    <string name="tab_home">Главная</string>
+    <string name="tab_about">О приложении</string>
+    <string name="app_settings">Настройки приложения</string>
+    <string name="app_settings_general">Основное</string>
+    <string name="setting_app_language">Язык приложения</string>
+    <string name="language_system">Как в системе</string>
+    <!-- Home -->
+    <string name="home_view_update">Посмотреть обновление</string>
+    <string name="home_card_show_hybrid">Переключиться на комбинированную карточку</string>
+    <string name="home_card_show_classic">Переключиться на классическую карточку</string>
+    <string name="home_support_notice_title">Изменение списка поддерживаемых систем</string>
+    <string name="home_support_notice_summary">Сейчас приоритет отдаётся поддержке ColorOS 17</string>
+    <string name="home_support_notice_dismiss">Закрыть и больше не показывать</string>
+    <string name="home_info_root">Корневой статус</string>
+    <string name="home_status_lsp">LSPosed статус</string>
+    <string name="home_status_root_missing">Корневой доступ не предоставлен</string>
+    <string name="home_status_root_granted">Root-доступ предоставлен</string>
+    <string name="lsp_status_checking">Проверка…</string>
+    <string name="lsp_status_module_disabled">Модуль не включен в LSPosed</string>
+    <string name="lsp_status_ready">Готов</string>
+    <string name="lsp_status_unknown">Не удалось подтвердить включение</string>
+    <string name="home_info_region">Страна/регион</string>
+    <string name="home_info_android_api">Android/API</string>
+    <string name="home_dash_android_api_format">Android %1$s / API %2$d</string>
+    <string name="home_android_easter_egg">Пасхалка Android %1$d</string>
+    <string name="info_device_model">Модель устройства</string>
+    <string name="home_info_system_version">Версия системы</string>
+    <string name="home_info_system_architecture">Архитектура системы</string>
+    <string name="home_info_system_fingerprint">Отпечаток системы</string>
+    <string name="home_info_kernel_version">Версия ядра</string>
+    <string name="home_info_unknown">Неизвестно</string>
+    <string name="home_copy_title">Скопировать значение поля «%1$s»?</string>
+    <string name="home_copy_action">Копировать</string>
+    <string name="home_copy_failed">Не удалось скопировать. Попробуйте ещё раз</string>
+    <string name="feature_updates_device">Сведения об устройстве</string>
+    <string name="device_details_summary">Аккумулятор, память, накопитель и экран</string>
+    <string name="home_region_europe">Европа</string>
+    <string name="home_region_latam">Латинская Америка</string>
+    <string name="home_region_mea">Ближний Восток и Африка</string>
+    <string name="home_region_global">Глобальный</string>
+    <!-- Device -->
+    <string name="feature_esim_diag_yes">Да</string>
+    <string name="battery_health_status_label">Состояние</string>
+    <string name="battery_health_good">Хорошее</string>
+    <string name="battery_health_overheat">Перегрев</string>
+    <string name="battery_health_dead">Неисправна</string>
+    <string name="battery_health_over_voltage">Перенапряжение</string>
+    <string name="battery_health_failure">Сбой</string>
+    <string name="battery_health_cold">Переохлаждение</string>
+    <string name="diagnostics_loading">Загрузка…</string>
+    <string name="device_missing_permission">Недоступно или недостаточно прав для чтения</string>
+    <string name="device_unknown_hardware">Неизвестно (данные недоступны или нет доступа)</string>
+    <string name="common_yes">Да</string>
+    <string name="common_no">Нет</string>
+    <string name="device_raw_date">%1$s (исходное значение; формат даты не подтверждён)</string>
+    <string name="device_raw_code">%1$s (исходный код драйвера)</string>
+    <string name="device_source_ac">Сетевое зарядное устройство</string>
+    <string name="device_source_wireless">Беспроводное питание</string>
+    <string name="device_source_dock">Док-станция</string>
+    <string name="device_source_none">Не подключено</string>
+    <string name="device_battery_serial">Серийный номер аккумулятора</string>
+    <string name="device_battery_ic_serial">Серийный номер ИС аккумулятора (драйвер)</string>
+    <string name="device_battery_manufacture_date">Дата производства аккумулятора</string>
+    <string name="device_battery_first_use">Дата первого использования</string>
+    <string name="device_cell_manufacturer">Производитель ячейки</string>
+    <string name="device_battery_system_model">Модель аккумулятора по данным системы</string>
+    <string name="device_battery_type">Тип аккумулятора (идентификатор драйвера)</string>
+    <string name="device_battery_chemistry">Химический тип аккумулятора</string>
+    <string name="device_battery_chem_id">Идентификатор химического состава ячейки</string>
+    <string name="device_gauge_model">Модель контроллера заряда</string>
+    <string name="device_gauge_vendor">Идентификатор производителя контроллера</string>
+    <string name="device_gauge_type">Код типа контроллера заряда</string>
+    <string name="device_battery_auth">Проверка подлинности аккумулятора (драйвер)</string>
+    <string name="device_auth_pass">Пройдена</string>
+    <string name="device_auth_fail">Не пройдена</string>
+    <string name="device_battery_part_status">Состояние аккумулятора как компонента (система)</string>
+    <string name="device_part_original">Исходный компонент</string>
+    <string name="device_part_replaced">Заменённый компонент</string>
+    <string name="device_battery_soh">Состояние SOH (система / драйвер)</string>
+    <string name="device_battery_ui_soh">Отображаемое состояние (драйвер)</string>
+    <string name="device_battery_cycles">Полные циклы зарядки</string>
+    <string name="device_battery_ui_cycles">Отображаемое число циклов (поле драйвера)</string>
+    <string name="device_battery_fcc">Текущая ёмкость полного заряда (FCC)</string>
+    <string name="device_battery_design">Проектная ёмкость (драйвер)</string>
+    <string name="device_battery_rated">Номинальная ёмкость (настройки системы)</string>
+    <string name="device_battery_typical">Типовая ёмкость (настройки системы)</string>
+    <string name="device_battery_ratio">Оценка отношения ёмкостей (FCC ÷ проектная)</string>
+    <string name="device_battery_system_fcc">Ёмкость полного заряда по данным системы</string>
+    <string name="device_battery_system_design">Проектная ёмкость по данным системы</string>
+    <string name="device_battery_qmax">Химическая ёмкость Qmax (драйвер)</string>
+    <string name="device_battery_rm">Остаточная ёмкость (RM драйвера)</string>
+    <string name="device_battery_charge_counter">Остаточный заряд (системный счётчик)</string>
+    <string name="device_battery_used_flag">Признак использования (исходное значение)</string>
+    <string name="device_battery_present">Наличие аккумулятора</string>
+    <string name="device_battery_level">Уровень заряда</string>
+    <string name="device_battery_status">Состояние зарядки</string>
+    <string name="device_status_charging">Заряжается</string>
+    <string name="device_status_discharging">Разряжается</string>
+    <string name="device_status_not_charging">Не заряжается</string>
+    <string name="device_status_full">Полностью заряжен</string>
+    <string name="device_battery_power_source">Источник питания</string>
+    <string name="device_battery_temperature">Температура аккумулятора</string>
+    <string name="device_battery_voltage">Напряжение аккумулятора</string>
+    <string name="device_battery_ocv">Напряжение без нагрузки (оценка драйвера)</string>
+    <string name="device_battery_current">Мгновенный ток</string>
+    <string name="device_battery_average_current">Средний ток (система)</string>
+    <string name="device_battery_power">Мощность аккумулятора (оценка: напряжение × ток)</string>
+    <string name="device_battery_energy">Остаточная энергия (системный счётчик)</string>
+    <string name="device_battery_min_voltage">Минимальное проектное напряжение</string>
+    <string name="device_battery_undervoltage">Порог пониженного напряжения (драйвер)</string>
+    <string name="device_battery_gauge_voltage">Напряжение контроллера заряда</string>
+    <string name="device_usb_online">Питание USB подключено</string>
+    <string name="device_usb_type">Тип питания USB</string>
+    <string name="device_usb_voltage">Входное напряжение USB</string>
+    <string name="device_usb_current">Входной ток USB</string>
+    <string name="device_usb_power">Входная мощность USB (оценка: напряжение × ток)</string>
+    <string name="device_input_current_max">Максимальный входной ток</string>
+    <string name="device_input_voltage_max">Максимальное входное напряжение</string>
+    <string name="device_input_power_max">Максимальная входная мощность (напряжение × ток)</string>
+    <string name="device_usb_current_limit">Ограничение входного тока (драйвер USB)</string>
+    <string name="device_fast_charging">Быстрая зарядка (драйвер)</string>
+    <string name="device_vooc_active">Зарядка VOOC активна</string>
+    <string name="device_pps_active">Зарядка PPS активна</string>
+    <string name="device_adapter_power">Мощность зарядного устройства (драйвер)</string>
+    <string name="device_charging_capability">Поддерживаемая мощность зарядки (драйвер)</string>
+    <string name="device_charging_technology">Код технологии зарядки</string>
+    <string name="device_charging_protocol">Код протокола зарядки</string>
+    <string name="device_wireless_online">Беспроводное питание подключено</string>
+    <string name="device_time_to_full">Время до полного заряда (оценка системы)</string>
+    <string name="device_minutes_estimate">Около %1$d мин</string>
+    <string name="device_battery">Батарея</string>
+    <string name="device_battery_summary">Уровень заряда, состояние, зарядка и данные о производстве</string>
+    <string name="device_memory">Память и накопитель</string>
+    <string name="device_memory_summary">ОЗУ, характеристики накопителя и свободное место</string>
+    <string name="device_screen">Экран</string>
+    <string name="device_screen_summary">Матрица, разрешение, частота обновления и цветопередача</string>
+    <string name="device_refresh">Обновить данные устройства</string>
+    <string name="device_updated">Обновлено: %1$s</string>
+    <string name="device_battery_updated">Обновлено: %1$s · Данные аккумулятора обновляются каждые 30 секунд на этой странице</string>
+    <string name="device_ram_section">Оперативная память (RAM)</string>
+    <string name="device_storage_section">Накопитель</string>
+    <string name="device_driver_type">Тип (драйвер)</string>
+    <string name="device_manufacturer">Производитель</string>
+    <string name="device_ram_chip">Сведения о микросхемах памяти (драйвер)</string>
+    <string name="device_ram_total">Общий объём, доступный системе</string>
+    <string name="device_ram_usage">Доступно / используется</string>
+    <string name="device_type">Тип</string>
+    <string name="device_vendor_id">Идентификатор производителя: %1$s</string>
+    <string name="device_model">Модель</string>
+    <string name="device_ufs_version">Версия спецификации UFS</string>
+    <string name="device_firmware">Версия прошивки</string>
+    <string name="device_storage_capacity">Ёмкость основного логического блока накопителя</string>
+    <string name="device_data_partition">Раздел данных: всего / доступно</string>
+    <string name="device_panel_vendor">Производитель экрана</string>
+    <string name="device_touch_vendor_value">%1$s (данные сенсорного модуля)</string>
+    <string name="device_panel_vendor_raw">Исходный идентификатор производителя панели</string>
+    <string name="device_panel_model">Модель / ревизия панели</string>
+    <string name="device_panel_name">Название панели (драйвер)</string>
+    <string name="device_panel_material">Серия панели / излучающий материал</string>
+    <string name="device_driver_name_value">%1$s (название драйвера)</string>
+    <string name="device_panel_material_unknown">Не раскрыто; внутреннего номера детали недостаточно для определения</string>
+    <string name="device_display_mode">Текущий режим экрана</string>
+    <string name="device_display_supported_modes">Поддерживаемые разрешения и частоты обновления</string>
+    <string name="device_display_render_rates">Частоты отрисовки, поддерживаемые системой</string>
+    <string name="device_display_density">Плотность отображения</string>
+    <string name="device_physical_dpi">Физический DPI (система)</string>
+    <string name="device_dpi_axes">По горизонтали %1$.1f / по вертикали %2$.1f</string>
+    <string name="device_wide_color">Широкий цветовой охват</string>
+    <string name="device_support_not_reported">Система не сообщает о поддержке</string>
+    <string name="device_color_modes">Поддерживаемые цветовые режимы</string>
+    <string name="device_panel_depth">Охват цветового пространства / разрядность панели</string>
+    <string name="device_precision_unavailable">Система не раскрывает точные данные</string>
+    <string name="device_hdr_formats">Форматы HDR (текущий режим)</string>
+    <string name="device_type_value">Тип %1$d</string>
+    <string name="device_hdr_luminance">Яркость HDR (система)</string>
+    <string name="device_hdr_luminance_values">Пиковая %1$s\nМаксимальная средняя %2$s\nМинимальная %3$s</string>
+    <string name="device_display_capability">Возможности экрана</string>
+    <string name="device_native_color_mode">Родной режим</string>
+    <string name="device_color_mode_value">Режим %1$d</string>
+    <string name="device_vendor_boe">BOE</string>
+    <string name="device_vendor_tianma">Tianma</string>
+    <string name="device_vendor_samsung">Samsung</string>
+    <string name="device_vendor_csot">CSOT</string>
+    <string name="device_vendor_visionox">Visionox</string>
+    <string name="device_vendor_sharp">Sharp</string>
+    <string name="device_vendor_auo">AUO</string>
+    <plurals name="device_cycles_count">
+        <item quantity="one">%1$d цикл</item>
+        <item quantity="few">%1$d цикла</item>
+        <item quantity="many">%1$d циклов</item>
+        <item quantity="other">%1$d цикла</item>
+    </plurals>
+    <!-- Features -->
+    <string name="feature_search_hint">Поиск функций</string>
+    <string name="feature_search_empty">Подходящие функции не найдены</string>
+    <string name="feature_clear">Очистить поиск</string>
+    <string name="feature_history">Поиск в истории</string>
+    <string name="feature_history_clear">Очистить историю поиска</string>
+    <string name="feature_history_remove">Удалить «%1$s» из истории поиска</string>
+    <string name="feature_history_expand">Развернуть историю поиска</string>
+    <string name="feature_history_collapse">Свернуть историю поиска</string>
+    <string name="main_feature_results">Результаты (%1$d)</string>
+    <string name="feature_smart_search">Умный поиск (%1$d)</string>
+    <!-- Appearance -->
+    <string name="display_theme">Экран и тема</string>
+    <string name="holidays_and_seasons">Праздники и времена года</string>
+    <string name="season_effects_enabled">Включить праздничные и сезонные эффекты</string>
+    <string name="season_holidays">Праздники</string>
+    <string name="season_new_year">Новый год</string>
+    <string name="season_new_year_dates">С 31 декабря по 3 января</string>
+    <string name="season_spring_festival">Китайский Новый год</string>
+    <string name="season_spring_festival_dates">С кануна Нового года по 15-й день первого лунного месяца</string>
+    <string name="season_lantern">Праздник фонарей</string>
+    <string name="season_lantern_dates">15-й день первого лунного месяца</string>
+    <string name="season_valentine">День святого Валентина</string>
+    <string name="season_valentine_dates">14 февраля</string>
+    <string name="season_arbor">День посадки деревьев</string>
+    <string name="season_arbor_dates">12 марта</string>
+    <string name="season_children">День защиты детей</string>
+    <string name="season_children_dates">1 июня</string>
+    <string name="season_dragon_boat">Праздник драконьих лодок</string>
+    <string name="season_dragon_boat_dates">5-й день пятого лунного месяца</string>
+    <string name="season_qixi">Праздник Циси</string>
+    <string name="season_qixi_dates">7-й день седьмого лунного месяца</string>
+    <string name="season_mid_autumn">Праздник середины осени</string>
+    <string name="season_mid_autumn_dates">С 13-го по 17-й день восьмого лунного месяца</string>
+    <string name="season_double_ninth">Праздник двойной девятки</string>
+    <string name="season_double_ninth_dates">9-й день девятого лунного месяца</string>
+    <string name="season_halloween">Хэллоуин</string>
+    <string name="season_halloween_dates">С 28 октября по 1 ноября</string>
+    <string name="season_solstice">Зимнее солнцестояние</string>
+    <string name="season_solstice_dates">Ежегодно в день зимнего солнцестояния</string>
+    <string name="season_christmas">Рождество</string>
+    <string name="season_christmas_dates">24–26 декабря</string>
+    <string name="season_seasons">Времена года</string>
+    <string name="season_division">Смена сезонов</string>
+    <string name="season_north">Северное полушарие</string>
+    <string name="season_south">Южное полушарие</string>
+    <string name="season_solar_terms">24 солнечных сезона</string>
+    <string name="season_now">Время года: %1$s</string>
+    <string name="season_spring">Весна</string>
+    <string name="season_summer">Лето</string>
+    <string name="season_autumn">Осень</string>
+    <string name="season_solar_dates">С %1$s по %2$s следующего года</string>
+    <string name="season_dates">С %1$s по %2$s</string>
+    <string name="season_solar_hint">Даты определяются по пекинскому времени. Времена года начинаются в дни Личунь, Лися, Лицю и Лидун</string>
+    <string name="season_none">Без смены сезонов</string>
+    <string name="season_current">Сейчас выбрано «%1$s»</string>
+    <string name="season_auto_current">Сейчас выбрано: %1$s · %2$s</string>
+    <string name="season_winter">Зима</string>
+    <string name="season_effect_amount">Количество частиц</string>
+    <string name="season_effect_light">Мало</string>
+    <string name="season_effect_default">По умолчанию</string>
+    <string name="season_effect_heavy">Много</string>
+    <string name="season_north_dates">С 1 декабря до конца февраля</string>
+    <string name="season_south_dates">С 1 июня по 31 августа</string>
+    <string name="season_no_seasons">Сезонные эффекты не включаются автоматически</string>
+    <string name="season_auto">Авто</string>
+    <string name="season_always_on">Всегда вкл.</string>
+    <string name="season_always_off">Всегда выкл.</string>
+    <string name="season_automatic_hint">В автоматическом режиме праздничные эффекты зависят от местной даты, а сезонные — от выбранного календаря</string>
+    <string name="season_manual_hint">Выбор режима «Всегда вкл.» заменяет предыдущий выбор в той же категории</string>
+    <string name="season_restore">Восстановить настройки по умолчанию</string>
+    <string name="appearance_preview">Предпросмотр экрана и темы</string>
+    <string name="classic_icon_style">Классические значки</string>
+    <string name="classic_icon_switch_failed">Не удалось сменить значки. Повторите попытку позже.</string>
+    <string name="theme_colors">Тема и цвета</string>
+    <string name="ui_style">Стиль интерфейса</string>
+    <string name="trial_color">Свой цвет темы</string>
+    <string name="use_theme">Использовать цвета темы</string>
+    <string name="smoother_corners">Более плавные углы</string>
+    <string name="theme_mode">Режим темы</string>
+    <string name="coui_accent">Тон темы</string>
+    <string name="theme_seed">Цвет ключа</string>
+    <string name="palette_style">Стиль палитры</string>
+    <string name="color_spec">Цветовая спецификация</string>
+    <string name="feature_page">Страница функций</string>
+    <string name="feature_background">Фон страницы функций</string>
+    <string name="bottom_bar">Нижняя панель</string>
+    <string name="bottom_bar_collapse">Автоскрытие нижней панели</string>
+    <string name="bar_hide_labels">Скрыть подписи нижней панели</string>
+    <string name="gestures">Жесты</string>
+    <string name="main_swipe">Переключение главных страниц свайпом</string>
+    <string name="main_swipe_hint">Смахните влево или вправо, чтобы сменить вкладку</string>
+    <string name="sub_swipe">Возврат с вложенных страниц свайпом</string>
+    <string name="switch_haptics">Виброотклик переключателей</string>
+    <string name="switch_haptics_hint">Не применяется к действиям на нижней панели</string>
+    <string name="predictive_back_gesture">Жест «Назад» с предпросмотром</string>
+    <string name="predictive_back_gesture_desc">Показывать предыдущий экран по мере смахивания назад</string>
+    <string name="visual_effects">Эффекты материалов</string>
+    <string name="visual_blur">Размытие фона</string>
+    <string name="visual_outline">Светящиеся контуры</string>
+    <string name="animation_blur">Размытие при анимации</string>
+    <string-array name="theme_modes">
+        <item>Как в системе</item>
+        <item>Светлая тема</item>
+        <item>Тёмная тема</item>
+        <item>Monet · Системная</item>
+        <item>Monet · Светлая</item>
+        <item>Monet · Тёмная</item>
+    </string-array>
+    <string-array name="coui_colors">
+        <item>Как в системе</item>
+        <item>Синий</item>
+        <item>Зеленый</item>
+        <item>Фиолетовый</item>
+        <item>Красный</item>
+        <item>Оранжевый</item>
+        <item>Желтый</item>
+    </string-array>
+    <string-array name="theme_seeds">
+        <item>По умолчанию</item>
+        <item>Синий</item>
+        <item>Зеленый</item>
+        <item>Фиолетовый</item>
+        <item>Желтый</item>
+        <item>Оранжевый</item>
+        <item>Розовый</item>
+        <item>Бирюзовый</item>
+    </string-array>
+    <string-array name="feature_backgrounds">
+        <item>Выкл.</item>
+        <item>Плавное свечение</item>
+    </string-array>
+    <string-array name="bar_modes">
+        <item>COUI</item>
+        <item>LiquidGlass</item>
+        <item>Обычная нижняя панель</item>
+        <item>Выкл.</item>
+    </string-array>
+    <string-array name="collapse_modes">
+        <item>Свернуть влево</item>
+        <item>Свернуть вправо</item>
+        <item>Скрыть внизу</item>
+        <item>Выкл.</item>
+    </string-array>
+    <string-array name="visual_effect_modes">
+        <item>Как в системе</item>
+        <item>Выкл.</item>
+        <item>Вкл.</item>
+    </string-array>
+    <string name="material_color_spec">Цветовая спецификация</string>
+    <string name="material_palette_style">Цветовая палитра</string>
+    <string name="material_dynamic">Динамические цвета</string>
+    <string name="material_dynamic_on">Использовать цвета системных обоев</string>
+    <string name="material_dynamic_off">Использовать собственный цвет темы</string>
+    <string name="material_palette">Цвет темы</string>
+    <string name="material_floating_bar">Плавающая нижняя панель</string>
+    <string name="material_floating_bar_summary">Использовать плавающую панель навигации внизу экрана</string>
+    <string name="material_haptics">Тактильный отклик</string>
+    <string name="material_haptics_summary">Вибрация при переключении вкладок на нижней панели</string>
+    <string name="material_switch_icons">Значки на переключателях</string>
+    <string name="material_switch_icons_summary">Показывать на ползунке значок состояния переключателя</string>
+    <!-- Updates -->
+    <string name="update_options">Другие параметры</string>
+    <string name="update_settings">Обновить настройки</string>
+    <string name="version_label">Версия программного обеспечения</string>
+    <string name="version_format">%1$s(%2$s)</string>
+    <string name="new_version">Новая версия</string>
+    <string name="release_version">%1$s · %2$s</string>
+    <string name="log_link">Посмотреть примечания к выпуску</string>
+    <string name="log_title">Примечания к выпуску</string>
+    <string name="loading_release_notes">Загрузка примечаний к выпуску</string>
+    <string name="release_notes_failed">Не удалось загрузить примечания к выпуску. Вернитесь и снова проверьте наличие обновлений.</string>
+    <string name="no_release_notes">Для этой версии нет примечаний к выпуску</string>
+    <string name="expanded">Развернуто</string>
+    <string name="collapsed">Свернуто</string>
+    <string name="notices">Примечания</string>
+    <string name="notice_body">1. После загрузки нажмите «Установить обновление» и подтвердите действие в системном установщике.\n2. Если система запросит разрешение, разрешите OruviaX устанавливать приложения, затем вернитесь и снова нажмите «Установить обновление».</string>
+    <string name="no_updates">Уже обновлено</string>
+    <string name="no_matching_release">В этом канале нет подходящих выпусков</string>
+    <string name="check">Проверка обновлений</string>
+    <string name="check_again">Проверить снова</string>
+    <string name="check_failed">Не удалось получить обновление</string>
+    <string name="version_available">Доступна новая версия</string>
+    <string name="download">Скачать пакет</string>
+    <string name="download_size">Скачать обновление (%1$s)</string>
+    <string name="downloading">Загрузка обновления</string>
+    <string name="download_percent">Загрузка %1$d%%</string>
+    <string name="cancel_download">Отменить загрузку</string>
+    <string name="downloaded">Пакет обновления скачан</string>
+    <string name="download_failed">Ошибка загрузки</string>
+    <string name="download_again">Скачать заново</string>
+    <string name="install">Установить обновление</string>
+    <string name="startup_summary">При запуске приложения проверять наличие новых версий в выбранном канале</string>
+    <string name="startup_prompt">Проверять обновления при запуске</string>
+    <string name="channel">Канал обновлений</string>
+    <string name="build_type">Тип сборки</string>
+    <string name="update_rate_limit">Достигнут лимит запросов к GitHub. Повторите проверку позже.</string>
+    <string name="update_http_failure">Ошибка запроса к GitHub (HTTP %1$d). Повторите попытку позже.</string>
+    <string name="update_network_failure">Не удалось подключиться к GitHub. Проверьте соединение и повторите попытку.</string>
+    <string name="update_invalid_response">Не удалось получить сведения о выпуске с GitHub. Повторите попытку позже.</string>
+    <string name="update_incomplete_list">Слишком много выпусков. Не удалось определить версию для выбранного канала.</string>
+    <string name="update_download_error">Загрузка не завершена. Проверьте подключение и свободное место на устройстве, затем повторите попытку.</string>
+    <string name="update_storage_unavailable">Не удалось создать папку обновлений. Проверьте свободное место на устройстве.</string>
+    <string name="update_size_mismatch">Размер пакета не совпадает. Скачайте его заново.</string>
+    <string name="update_digest_mismatch">Пакет не прошёл проверку SHA-256. Скачайте его заново.</string>
+    <string name="update_invalid_apk">Не удалось проверить пакет. Скачайте его заново.</string>
+    <string name="update_wrong_package">Имя пакета не совпадает с именем пакета установленного приложения.</string>
+    <string name="update_version_mismatch">Версия пакета не соответствует сведениям о выпуске.</string>
+    <string name="update_version_not_newer">Версия пакета не новее установленной.</string>
+    <string name="update_signer_mismatch">Подпись пакета отсутствует или не совпадает с подписью установленного приложения.</string>
+    <string name="update_source_permission">Разрешите установку из этого источника, затем вернитесь и снова нажмите «Установить».</string>
+    <string name="update_source_unavailable">Не удалось открыть страницу разрешений. Разрешите установку из этого источника в настройках системы.</string>
+    <string name="update_installer_unavailable">Не удалось открыть системный установщик.</string>
+    <!-- About -->
+    <string name="about_version">Версия: %1$s</string>
+    <string name="about_description">Набор инструментов для настройки системы OPlus</string>
+    <string name="info_version">Версия</string>
+    <string name="info_package_name">Имя пакета</string>
+    <string name="about_detail_build_time">Время сборки</string>
+    <string name="about_detail_build_timestamp">Временная метка сборки</string>
+    <string name="about_author">Автор</string>
+    <string name="about_contributors">Участники</string>
+    <string name="about_contributors_onextbox">Участники ONextBox</string>
+    <string name="about_contributor_accounts">GitHub@%1$s\nCoolapk@%1$s</string>
+    <string name="about_agreements">Соглашения и уведомления</string>
+    <string name="onextbox_snapshot_entry">Снимок соглашений и заимствований ONextBox</string>
+    <string name="about_credits">Соглашения и ссылки</string>
+    <string name="about_credits_hint">Посмотреть открытые библиотеки, ресурсы и инструменты проекта</string>
+    <string name="about_repository">GitHub репозиторий</string>
+    <string name="about_repository_hint">Посмотреть исходный код и ход разработки OruviaX</string>
+    <string name="about_channels_and_groups">Каналы и группы</string>
+    <string name="about_news_hint">Официальные выпуски и объявления</string>
+    <string name="about_ci_hint">Тестовые сборки</string>
+    <string name="about_chat_hint">Общение и помощь</string>
+    <string name="about_link_unavailable">Не удалось открыть ссылку. Проверьте настройки браузера.</string>
+    <string name="project_references_ui">Интерфейсы пользовательского интерфейса и взаимодействия</string>
+    <string name="project_references_features">Используемые библиотеки и ресурсы</string>
+    <string name="project_references_libraries">Библиотеки и платформы</string>
+    <string name="project_references_tools">Инструменты разработки и тестирования</string>
+    <!-- Common -->
+    <string name="system">Как в системе</string>
+    <string name="light">Светлая тема</string>
+    <string name="dark">Тёмная тема</string>
+    <string name="default_accent">По умолчанию</string>
+    <string name="mint">Бирюзовый</string>
+    <string name="violet">Ирисовый</string>
+    <string name="orange">Коралловый</string>
+    <string name="cancel">Отмена</string>
+    <string name="confirm">ОК</string>
+    <string name="close">Закрыть</string>
+    <string name="back">Назад</string>
+    <string name="update">Обновление программного обеспечения</string>
+    <string name="intro_greeting">Привет</string>
+    <string name="intro_fresh">В новом облике</string>
+    <string name="intro_skip">Пропустить анимацию</string>
+    <string name="intro_start">Начать</string>
+    <string name="intro_language_title">Выбор языка</string>
+    <string name="intro_language_summary">Выберите язык для OruviaX</string>
+    <string name="intro_appearance_title">Интерфейс и тема</string>
+    <string name="intro_appearance_summary">Выберите стиль интерфейса и режим темы для OruviaX</string>
+    <string name="intro_unavailable">Недоступно</string>
+    <string name="intro_colors_summary">Выберите цвет темы или используйте цвета обоев</string>
+    <string name="intro_oruvia_colors_summary">В Oruvia UI используется красный цвет. Попробуйте ползунок и переключатель ниже.</string>
+    <string name="intro_icons_title">Значок и фон</string>
+    <string name="intro_icons_summary">Выберите значок приложения и фон раздела функций</string>
+    <string name="intro_icon_only_title">Значок приложения</string>
+    <string name="intro_icon_only_summary">Выберите стиль значка</string>
+    <string name="intro_navigation_title">Панель и жесты</string>
+    <string name="intro_navigation_summary">Настройте нижнюю панель и жесты смахивания</string>
+    <string name="intro_monet">Цвета Monet</string>
+    <string name="intro_permissions_title">Предоставление прав</string>
+    <string name="intro_permissions_summary">Чтобы продолжить, проверьте root-доступ и подключите включённый модуль к службе фреймворка</string>
+    <string name="intro_root_title">Root-доступ</string>
+    <string name="intro_root_summary">Проверяется только возможность получить root-доступ для этого приложения. Система может запросить разрешение</string>
+    <string name="intro_lsp_title">Модуль LSPosed</string>
+    <string name="intro_lsp_summary">Включите OruviaX в LSPosed, вернитесь и обновите статус. Для функций рабочего стола выберите системную оболочку. Если подключения нет, перезапустите OruviaX</string>
+    <string name="access_root_unchecked">Нажмите для проверки</string>
+    <string name="access_root_denied">Доступ не предоставлен</string>
+    <string name="access_root_unavailable">su недоступна</string>
+    <string name="access_root_timeout">Время проверки истекло</string>
+    <string name="access_root_unknown">Не удалось проверить доступ</string>
+    <string name="access_root_check">Проверить root-доступ</string>
+    <string name="access_verify">Проверить</string>
+    <string name="access_refresh">Обновить</string>
+    <string name="access_lsp_unbound">Нет связи со службой фреймворка</string>
+    <string name="access_lsp_old">Устаревшая версия API фреймворка</string>
+    <string name="access_lsp_connected">Подключено · API %1$d</string>
+    <string name="access_lsp_detail">%1$s %2$s · API %3$d</string>
+    <string name="access_lsp_explain">Здесь показано только состояние подключения к фреймворку. Нельзя проверить, загрузил ли системный лаунчер (com.android.launcher) модуль</string>
+    <string name="access_required">Требуется проверка root-доступа и подключение к службе фреймворка</string>
+    <string name="access_recheck">Проверить снова</string>
+    <string name="access_starting">Проверка прав доступа…</string>
+    <string name="access_module_description">Модуль Xposed для OruviaX работает только в системном лаунчере. Исправление анимации при превращении папки в один значок по умолчанию отключено</string>
+    <string name="intro_finish">Готово</string>
+    <string name="intro_next">Далее</string>
+    <string name="intro_back">Назад</string>
+</resources>

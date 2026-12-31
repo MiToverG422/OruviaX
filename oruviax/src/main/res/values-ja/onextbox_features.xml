@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ONextBox ee2d691, values-ja/strings.xml. Feature grid labels in launcher order. -->
+<resources>
+    <string name="onextbox_section_system_desktop">システムランチャー</string>
+    <string name="onextbox_section_lsp">システム UI</string>
+    <string name="onextbox_tab_settings">設定</string>
+    <string name="onextbox_feature_permission_manager_title">権限管理</string>
+    <string name="onextbox_phone_manager_title">スマートフォン管理</string>
+    <string name="onextbox_secure_pay_title">安全な支払い</string>
+    <string name="onextbox_game_assistant_title">ゲームアシスタント</string>
+    <string name="onextbox_theme_store_title">テーマストア</string>
+    <string name="onextbox_camera_page_title">カメラ</string>
+    <string name="onextbox_gallery_page_title">写真</string>
+    <string name="onextbox_multiapp_page_title">アプリの複製</string>
+    <string name="onextbox_oshare_title">Share</string>
+    <string name="onextbox_ota_page_title">ソフトウェア更新</string>
+    <string name="onextbox_feature_file_manager_title">ファイルマネージャー</string>
+    <string name="onextbox_battery_page_title">バッテリー</string>
+    <string name="onextbox_traffic_page_title">データ通信管理</string>
+    <string name="onextbox_keyboard_page_title">Xiaobu キーボード</string>
+    <string name="onextbox_browser_page_title">ブラウザ</string>
+    <string name="onextbox_weather_page_title">天気</string>
+    <string name="onextbox_photopicker_page_title">写真と動画</string>
+    <string name="onextbox_engineer_page_title">エンジニアモード</string>
+    <string name="onextbox_pictorial_page_title">ロック画面マガジン</string>
+    <string name="onextbox_feature_wallpapers_title">壁紙とカスタマイズ</string>
+    <string name="onextbox_feature_mobile_network_title">モバイルネットワーク</string>
+    <string name="onextbox_feature_aod_enhance_title">AOD</string>
+    <string name="onextbox_feature_screenshot_title">スクリーンショット</string>
+    <string name="onextbox_feature_screen_recording_title">画面録画</string>
+    <string name="onextbox_feature_assistant_title">スマートアシスタント</string>
+    <string name="onextbox_feature_translation_title">翻訳</string>
+    <string name="onextbox_sidebar_page_title">スマートサイドバー</string>
+    <string name="onextbox_installer_cleanup_title">アプリインストーラー</string>
+    <string name="onextbox_package_installer_title">パッケージインストーラー</string>
+    <string name="onextbox_feature_android_system_title">Android システム</string>
+    <string name="onextbox_feature_app_market_title">アプリマーケット</string>
+    <string name="onextbox_feature_wallet_title">ウォレットとカード</string>
+    <string name="onextbox_feature_quick_app_services_title">クイックアプリサービス</string>
+</resources>

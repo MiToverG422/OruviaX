@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_system_entry">Entry points</string>
+    <string name="setting_settings_home_entry">Settings icon</string>
+    <string name="setting_settings_home_entry_summary">Set the position of the module shortcut in system Settings</string>
+    <string name="setting_settings_home_entry_save_failed">Could not save the setting. Check the Xposed framework connection and try again</string>
+    <string name="setting_settings_home_entry_disabled">Disabled</string>
+    <string name="setting_settings_home_entry_top">Top</string>
+    <string name="setting_settings_home_entry_middle">Middle</string>
+    <string name="setting_settings_home_entry_bottom">Bottom</string>
+    <string name="setting_settings_home_entry_style">Icon style</string>
+    <string name="setting_settings_home_entry_style_system">Default</string>
+    <string name="setting_settings_home_entry_style_app">App icon</string>
+    <string name="setting_hide_module_icon">Hide module app icon</string>
+    <string name="setting_hide_module_icon_failed">Unable to change launcher icon visibility</string>
+</resources>

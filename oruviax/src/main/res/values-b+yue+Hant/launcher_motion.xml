@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="launcher_ios_motion_enable">啟用 App 轉場</string>
+    <string name="launcher_ios_motion_title">iOS 27 風格 App 轉場</string>
+    <string name="launcher_ios_motion_summary">開 App 嗰陣由圖示展開，退出嗰陣將視窗縮返入圖示</string>
+    <string name="launcher_ios_shape_group">視窗輪廓</string>
+    <string name="launcher_ios_genie">跟住圖示變形</string>
+    <string name="launcher_ios_genie_summary">視窗輪廓會跟住圖示位置變，轉場嗰陣圖示同視窗自然接上</string>
+    <string name="launcher_ios_opening_apps">開 App 嗰陣變形</string>
+    <string name="launcher_ios_closing_apps">退出嗰陣變形</string>
+    <string name="launcher_ios_bend">彎曲幅度</string>
+    <string name="launcher_ios_droplet_corners">動態視窗圓角</string>
+    <string name="launcher_ios_droplet_corners_summary">視窗展開同縮返嗰陣，圓角大小會平滑咁變</string>
+    <string name="launcher_ios_widgets">小工具轉場變形</string>
+    <string name="launcher_ios_widgets_summary">由主畫面小工具開 App 同返桌面嗰陣，一樣用曲面轉場同對應彈性</string>
+    <string name="launcher_ios_static_wallpaper">保持牆紙靜止</string>
+    <string name="launcher_ios_static_wallpaper_summary">開 App 同退出嗰陣唔會放大或者縮細主畫面牆紙</string>
+    <string name="launcher_ios_motion_apps">轉場速度同彈性</string>
+    <string name="launcher_ios_open_speed">開 App 轉場速度</string>
+    <string name="launcher_ios_close_speed">退出轉場速度</string>
+    <string name="launcher_ios_bounce">返主畫面嗰陣回彈</string>
+    <string name="launcher_ios_bounce_summary">向上掃返主畫面嗰陣，視窗縮返入圖示時會輕輕彈一下</string>
+    <string name="launcher_ios_bounce_strength">回彈力度</string>
+    <string name="launcher_ios_timing_group">播放倍率</string>
+    <string name="launcher_ios_slow_motion">轉場時長倍率</string>
+</resources>

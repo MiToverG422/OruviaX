@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hidden_recent_search">Search by app or package name</string>
+    <string name="hidden_recent_count">Selected: %1$d</string>
+    <string name="hidden_recent_add">Add package</string>
+    <string name="hidden_recent_empty">No matching apps</string>
+    <string name="hidden_recent_retry">Could not load apps. Tap to retry.</string>
+</resources>

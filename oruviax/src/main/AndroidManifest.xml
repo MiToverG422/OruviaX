@@ -1,0 +1,148 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+    <queries>
+        <!-- Icon sources for ONextBoxFeature, including system apps with no launcher activity. -->
+        <package android:name="com.android.launcher" />
+        <package android:name="com.oplus.launcher" />
+        <package android:name="com.coloros.launcher" />
+        <package android:name="com.android.systemui" />
+        <package android:name="com.android.settings" />
+        <package android:name="com.oplus.securitypermission" />
+        <package android:name="com.oplus.safecenter" />
+        <package android:name="com.coloros.phonemanager" />
+        <package android:name="com.coloros.securepay" />
+        <package android:name="com.oplus.games" />
+        <package android:name="com.heytap.themestore" />
+        <package android:name="com.oplus.themestore" />
+        <package android:name="com.oplus.camera" />
+        <package android:name="com.coloros.gallery3d" />
+        <package android:name="com.oplus.multiapp" />
+        <package android:name="com.coloros.oshare" />
+        <package android:name="com.oplus.ota" />
+        <package android:name="com.oplus.sau" />
+        <package android:name="com.coloros.filemanager" />
+        <package android:name="com.oplus.battery" />
+        <package android:name="com.oplus.trafficmonitor" />
+        <package android:name="com.oplus.keyboard" />
+        <package android:name="com.heytap.browser" />
+        <package android:name="com.coloros.weather2" />
+        <package android:name="com.android.photopicker" />
+        <package android:name="com.google.android.photopicker" />
+        <package android:name="com.oplus.engineermode" />
+        <package android:name="com.heytap.pictorial" />
+        <package android:name="com.oplus.wallpapers" />
+        <package android:name="com.android.phone" />
+        <package android:name="com.oplus.aod" />
+        <package android:name="com.oplus.screenshot" />
+        <package android:name="com.coloros.screenshot" />
+        <package android:name="com.oplus.screenrecorder" />
+        <package android:name="com.coloros.screenrecorder" />
+        <package android:name="com.heytap.speechassist" />
+        <package android:name="com.coloros.speechassist" />
+        <package android:name="com.oplus.speechassist" />
+        <package android:name="com.google.android.googlequicksearchbox" />
+        <package android:name="com.coloros.translate" />
+        <package android:name="com.coloros.smartsidebar" />
+        <package android:name="com.oplus.appdetail" />
+        <package android:name="com.oplus.stdsp" />
+        <package android:name="com.android.packageinstaller" />
+        <package android:name="com.google.android.packageinstaller" />
+        <package android:name="android" />
+        <package android:name="com.oplus.euicc" />
+        <package android:name="com.google.android.euicc" />
+        <package android:name="com.heytap.market" />
+        <package android:name="com.finshell.wallet" />
+        <package android:name="com.nearme.instant.platform" />
+        <package android:name="com.oplus.athena" />
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent>
+        <provider android:authorities="com.oplus.customize.coreapp.configmanager.configprovider.AppFeatureProvider" />
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:scheme="content" android:mimeType="application/vnd.android.package-archive" />
+        </intent>
+        <package android:name="com.android.permissioncontroller" />
+        <package android:name="com.google.android.permissioncontroller" />
+        <package android:name="com.heytap.colorfulengine" />
+        <package android:name="com.coloros.assistantscreen" />
+    </queries>
+    <application
+        android:name=".access.OruviaApplication"
+        android:allowBackup="false"
+        android:description="@string/access_module_description"
+        android:enableOnBackInvokedCallback="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:label="@string/app_name"
+        android:localeConfig="@xml/locales_config"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.OruviaX">
+        <meta-data android:name="com.oplus.support_uxonline" android:value="true" />
+        <provider
+            android:name=".ui.update.UpdateFileProvider"
+            android:authorities="${applicationId}.updates"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/update_paths" />
+        </provider>
+        <!-- ColorOS 17 reports screenLayout along with locale and layout direction. -->
+        <activity
+            android:name=".ui.intro.IntroActivity"
+            android:configChanges="locale|layoutDirection|screenLayout"
+            android:exported="false"
+            android:theme="@style/Theme.OruviaX.Intro" />
+        <activity
+            android:name=".MainActivity"
+            android:configChanges="locale|layoutDirection|screenLayout"
+            android:exported="false" />
+        <activity android:name=".diagnostics.CrashHistoryActivity" android:exported="false" />
+        <activity
+            android:name=".diagnostics.CrashReportActivity"
+            android:exported="false"
+            android:process=":diagnostics" />
+        <!-- The manager and system Settings can open the app even with both icons hidden. -->
+        <activity
+            android:name=".ModuleSettings"
+            android:relinquishTaskIdentity="true"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="de.robv.android.xposed.category.MODULE_SETTINGS" />
+            </intent-filter>
+        </activity>
+        <!-- Only the short-lived launchers are switchable. MainActivity owns the running task. -->
+        <activity
+            android:name=".Launcher"
+            android:relinquishTaskIdentity="true"
+            android:enabled="true"
+            android:icon="@mipmap/ic_launcher"
+            android:roundIcon="@mipmap/ic_launcher_round"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".ClassicLauncher"
+            android:relinquishTaskIdentity="true"
+            android:theme="@style/Theme.OruviaX.Classic"
+            android:enabled="false"
+            android:icon="@mipmap/ic_launcher_classic"
+            android:roundIcon="@mipmap/ic_launcher_classic_round"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

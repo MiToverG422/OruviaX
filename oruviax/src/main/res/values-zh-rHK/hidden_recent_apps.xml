@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hidden_recent_search">搜尋應用程式名稱或套件名稱</string>
+    <string name="hidden_recent_count">已選取 %1$d 個應用程式</string>
+    <string name="hidden_recent_add">新增套件名稱</string>
+    <string name="hidden_recent_empty">找不到相符的應用程式</string>
+    <string name="hidden_recent_retry">無法載入應用程式清單，輕觸重試</string>
+</resources>
