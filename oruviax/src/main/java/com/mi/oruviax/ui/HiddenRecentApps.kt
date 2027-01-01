@@ -198,7 +198,7 @@ internal fun HiddenRecentApps(
 }
 
 @Composable
-private fun RecentAppSearch(search: TextFieldState) {
+internal fun RecentAppSearch(search: TextFieldState) {
     val hint = stringResource(R.string.hidden_recent_search)
     val clear = stringResource(R.string.feature_clear)
     if (LocalAppearance.current.style.isCoui) {
@@ -222,15 +222,15 @@ private fun RecentAppSearch(search: TextFieldState) {
     }
 }
 
-private sealed interface RecentRow { val key: String }
+internal sealed interface RecentRow { val key: String }
 private data class RecentNotice(val message: Int) : RecentRow { override val key = ":notice" }
 private data class AddPackage(val pkg: String) : RecentRow { override val key = ":add" }
-private data class RecentApp(val pkg: String, val label: String) : RecentRow { override val key get() = pkg }
+internal data class RecentApp(val pkg: String, val label: String) : RecentRow { override val key get() = pkg }
 
 private fun labelOrder(locale: Locale) =
     compareBy<RecentApp, String>(Collator.getInstance(locale)) { it.label }.thenBy { it.pkg }
 
-private suspend fun readRecentApps(pm: PackageManager, locale: Locale) = withContext(Dispatchers.IO) {
+internal suspend fun readRecentApps(pm: PackageManager, locale: Locale) = withContext(Dispatchers.IO) {
     val flags = (PackageManager.MATCH_DISABLED_COMPONENTS or
         PackageManager.MATCH_DISABLED_UNTIL_USED_COMPONENTS or PackageManager.MATCH_UNINSTALLED_PACKAGES).toLong()
     val launchable = pm.queryIntentActivities(
@@ -247,11 +247,11 @@ private suspend fun readRecentApps(pm: PackageManager, locale: Locale) = withCon
         }.sortedWith(labelOrder(locale)).toList()
 }
 
-private class RecentIcon(val image: ImageBitmap?)
+internal class RecentIcon(val image: ImageBitmap?)
 
 /** Keep visible rows and resizes independent of the package scan. An invalidated
  * entry cannot be put back into the cache by a late load for an older APK. */
-private class RecentIcons(private val pm: PackageManager, private val size: Int) {
+internal class RecentIcons(private val pm: PackageManager, private val size: Int) {
     private val loader = Dispatchers.IO.limitedParallelism(4)
     private val capacity = (6 * 1024 * 1024 / (size * size * 4)).coerceIn(16, 144)
     private val entries = LruCache<String, MutableState<RecentIcon?>>(capacity)
@@ -272,7 +272,7 @@ private class RecentIcons(private val pm: PackageManager, private val size: Int)
 }
 
 @Composable
-private fun RecentAppIcon(kit: UiKit, pkg: String, icons: RecentIcons, revision: Int) {
+internal fun RecentAppIcon(kit: UiKit, pkg: String, icons: RecentIcons, revision: Int) {
     val entry = remember(icons, pkg, revision) { icons.entry(pkg) }
     LaunchedEffect(entry) {
         if (entry.value == null) entry.value = icons.read(pkg)

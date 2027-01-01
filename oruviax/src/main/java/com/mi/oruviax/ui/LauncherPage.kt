@@ -33,8 +33,10 @@ internal fun LauncherPage(kit: UiKit, page: Page, open: (Page) -> Unit, back: ()
         if (access.snapshot.value.framework is FrameworkState.Connected) controller.ensureLoaded()
     }
     val status = state.status
+    val includesRoot = page == Page.PreviewDesktop || page == Page.LauncherPages || page == Page.LauncherLayout
     val error = when (status) {
-        LauncherStatus.Unavailable, LauncherStatus.ScopeMissing -> R.string.launcher_framework_unavailable
+        LauncherStatus.Unavailable, LauncherStatus.ScopeMissing ->
+            if (includesRoot) null else R.string.launcher_framework_unavailable
         LauncherStatus.Unsupported -> R.string.launcher_unsupported
         LauncherStatus.Failed -> R.string.launcher_sync_failed
         else -> null

@@ -1,18 +1,14 @@
 package com.mi.oruviax.ui
 
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
-import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.res.stringResource
-import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.mi.oruviax.R
 import com.mi.oruviax.launcher.LauncherState
-import com.mi.oruviax.launcher.launcherController
 import com.mi.oruviax.launcher.layout.DockCorners
 import com.mi.oruviax.launcher.layout.SearchProvider
 
@@ -29,14 +25,11 @@ internal val desktopLayoutSearch = listOf(
 )
 
 @Composable
-private fun LayoutUnlockRow(kit: UiKit, ready: Boolean) {
-    val setting = LocalContext.current.launcherController.system?.layout
-    val unlocked = setting?.state?.collectAsStateWithLifecycle()?.value
-    LaunchedEffect(ready, setting) { if (ready) setting?.ensureLoaded() }
-    kit.FeatureSwitch(R.string.feature_launcher_layout_unlock_title, unlocked?.value == true,
-        stringResource(R.string.feature_launcher_layout_unlock_summary), ready && unlocked?.editable == true) { requested ->
-        if (ready && unlocked?.editable == true) setting?.set(requested)
-    }
+private fun LayoutUnlockRow(kit: UiKit) {
+    val setting = rootControls().layout
+    val unlocked = setting.observeSetting()
+    kit.FeatureSwitch(R.string.feature_launcher_layout_unlock_title, unlocked.value == true,
+        stringResource(R.string.feature_launcher_layout_unlock_summary), unlocked.editable, setting::set)
 }
 
 @Composable
@@ -46,7 +39,7 @@ internal fun DesktopLayoutSettings(kit: UiKit, state: LauncherState, update: Upd
     val grid = config.grid
     val resources = LocalResources.current
     kit.Group(stringResource(R.string.feature_group_layout), listOf<Slot>(
-        { LayoutUnlockRow(kit, ready) },
+        { LayoutUnlockRow(kit) },
         {
             kit.SwitchWithSlider(R.string.launcher_custom_grid_title, grid.enabled, ready,
                 change = { on -> update { it.copy(grid = it.grid.copy(enabled = on)) } }) {
