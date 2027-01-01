@@ -66,7 +66,7 @@ internal fun SystemUiContent(
         kit.PageColumn(padding) {
             Column(Modifier.testTag(if (id == ROOT) "featurePreview-SystemUi" else "systemUi-$id")) {
                 for (group in groups) {
-                    val rows = group.rows.filterNot { Build.VERSION.SDK_INT < 37 && it.item.key.startsWith("systemui_aosp_charging_") }
+                    val rows = group.rows.filter { it.item.supportsSdk(Build.VERSION.SDK_INT) }
                     if (rows.isEmpty()) continue
                     key(group.title, rows.first().item.key) {
                         val card: Slot = {

@@ -16,6 +16,8 @@
     <string name="su_back_gesture_indicator_group">Back indicator</string>
     <string name="su_back_gesture_left">Left edge</string>
     <string name="su_back_gesture_predictive_style">Predictive back style</string>
+    <string name="su_back_gesture_in_app_fix">Fix in-app predictive back</string>
+    <string name="su_back_gesture_in_app_fix_summary">Fix an issue that has prevented predictive back from working in some apps since ColorOS 17.0.1.</string>
     <string name="su_back_gesture_release">Extra release feedback</string>
     <string name="su_back_gesture_release_summary">Add feedback when a back gesture is committed</string>
     <string name="su_back_gesture_right">Right edge</string>

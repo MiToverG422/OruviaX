@@ -16,6 +16,8 @@
     <string name="su_back_gesture_indicator_group">戻るインジケーター</string>
     <string name="su_back_gesture_left">左側の領域</string>
     <string name="su_back_gesture_predictive_style">予測型「戻る」のスタイル</string>
+    <string name="su_back_gesture_in_app_fix">アプリ内の予測型「戻る」を修正</string>
+    <string name="su_back_gesture_in_app_fix_summary">ColorOS 17.0.1 以降、一部のアプリ内で予測型「戻る」が機能しない問題を修正します。</string>
     <string name="su_back_gesture_release">指を離すときの振動を追加</string>
     <string name="su_back_gesture_release_summary">戻る操作の確定時に追加で振動</string>
     <string name="su_back_gesture_right">右側の領域</string>

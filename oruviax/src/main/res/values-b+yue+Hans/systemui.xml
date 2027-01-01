@@ -16,6 +16,8 @@
     <string name="su_back_gesture_indicator_group">返回指示器</string>
     <string name="su_back_gesture_left">左侧区域</string>
     <string name="su_back_gesture_predictive_style">预测返回样式</string>
+    <string name="su_back_gesture_in_app_fix">修复应用内预测性返回</string>
+    <string name="su_back_gesture_in_app_fix_summary">修复由 ColorOS 17.0.1 开始部分应用入面嘅预测性返回失效问题</string>
     <string name="su_back_gesture_release">增强放手震感</string>
     <string name="su_back_gesture_release_summary">确认返回时增加一次放手震动</string>
     <string name="su_back_gesture_right">右侧区域</string>

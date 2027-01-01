@@ -16,6 +16,8 @@
     <string name="su_back_gesture_indicator_group">Индикатор возврата</string>
     <string name="su_back_gesture_left">Левая сторона</string>
     <string name="su_back_gesture_predictive_style">Стиль предиктивного возврата</string>
+    <string name="su_back_gesture_in_app_fix">Исправить предиктивный возврат в приложениях</string>
+    <string name="su_back_gesture_in_app_fix_summary">Исправляет ошибку, из-за которой начиная с ColorOS 17.0.1 в некоторых приложениях не работает предиктивный возврат.</string>
     <string name="su_back_gesture_release">Дополнительный отклик при отпускании</string>
     <string name="su_back_gesture_release_summary">Дополнительная вибрация при подтверждении возврата</string>
     <string name="su_back_gesture_right">Правая сторона</string>

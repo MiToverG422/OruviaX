@@ -16,6 +16,8 @@
     <string name="su_back_gesture_indicator_group">Chỉ báo quay lại</string>
     <string name="su_back_gesture_left">Vùng bên trái</string>
     <string name="su_back_gesture_predictive_style">Kiểu quay lại dự đoán</string>
+    <string name="su_back_gesture_in_app_fix">Sửa lỗi quay lại dự đoán trong ứng dụng</string>
+    <string name="su_back_gesture_in_app_fix_summary">Khắc phục lỗi quay lại dự đoán không hoạt động trong một số ứng dụng kể từ ColorOS 17.0.1.</string>
     <string name="su_back_gesture_release">Rung thêm khi thả tay</string>
     <string name="su_back_gesture_release_summary">Rung thêm một lần khi xác nhận quay lại</string>
     <string name="su_back_gesture_right">Vùng bên phải</string>
