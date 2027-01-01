@@ -8,6 +8,7 @@ import kotlinx.serialization.json.JsonPrimitive
 import kotlinx.serialization.json.boolean
 import kotlinx.serialization.json.booleanOrNull
 import kotlinx.serialization.json.buildJsonObject
+import kotlinx.serialization.json.long
 import kotlinx.serialization.json.int
 import kotlinx.serialization.json.jsonObject
 import kotlinx.serialization.json.jsonPrimitive
@@ -20,6 +21,7 @@ internal object ConfigCodec {
         for ((key, value) in values) put(key, when (value) {
             is Boolean -> JsonPrimitive(value)
             is Int -> JsonPrimitive(value)
+            is Long -> JsonPrimitive(value)
             is String -> JsonPrimitive(if (redact) "[REDACTED]" else value)
             is Set<*> -> if (redact) JsonPrimitive("[REDACTED]") else JsonArray(value.map { JsonPrimitive(it as String) })
             else -> error("Unsupported configuration value")
@@ -27,11 +29,13 @@ internal object ConfigCodec {
     }
 
     fun decode(group: String, source: JsonObject): ConfigValues {
-        val raw = source.mapValues { (_, value) ->
+        val raw = source.mapValues { (key, value) ->
             when (value) {
                 is JsonArray -> value.map { it.jsonPrimitive.apply { require(isString) }.content }.toSet()
                 is JsonPrimitive -> when {
                     value.isString -> value.content
+                    group == com.mi.oruviax.scopes.APP_GROUP &&
+                        com.mi.oruviax.ui.systemui.UiCatalog.fields[key]?.kind == com.mi.oruviax.ui.systemui.UiKind.Color -> value.long
                     else -> value.booleanOrNull ?: value.int
                 }
                 else -> error("Invalid configuration value")

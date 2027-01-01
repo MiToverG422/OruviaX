@@ -11,6 +11,7 @@ import com.mi.oruviax.launcher.motion.MotionAmount
 import com.mi.oruviax.launcher.motion.MotionSwitch
 import com.mi.oruviax.launcher.recents.validRecentPackage
 import com.mi.oruviax.scopes.APP_GROUP
+import com.mi.oruviax.scopes.InstallerConfig
 import com.mi.oruviax.scopes.LEGACY_SETTINGS_ENTRY
 import com.mi.oruviax.scopes.Option
 import com.mi.oruviax.scopes.OperatorConfig
@@ -63,6 +64,10 @@ internal object ConfigValuesPolicy {
         }
         APP_GROUP -> if (OperatorConfig.owns(key)) OperatorConfig.accepts(key, value)
         else if (SideKeyConfig.owns(key)) SideKeyConfig.accepts(key, value)
+        else if (InstallerConfig.owns(key)) InstallerConfig.accepts(key, value)
+        else if (key == Option.OtaArtwork.key) com.mi.oruviax.scopes.OtaArtwork.parse(value) != null
+        else if (key in com.mi.oruviax.ui.systemui.UiCatalog.fields)
+            com.mi.oruviax.ui.systemui.UiCatalog.fields.getValue(key).valid(value)
         else if (key == LEGACY_SETTINGS_ENTRY) value is Boolean else options[key]?.let {
             if (it.isInteger) value is Int && (value in it.range || value == it.default) else value is Boolean
         }
@@ -116,14 +121,15 @@ internal fun configDifferences(before: ConfigGroups, after: ConfigGroups) = conf
 internal class ConfigChanged : Exception()
 internal class ConfigRollbackFailed(cause: Throwable) : Exception(cause)
 
-/** Each remote group commits independently. Only undo our own verified values. */
+/** Each store commits independently. Only undo our own verified values. */
 internal fun applyConfig(
     before: ConfigGroups, target: ConfigGroups, republish: Boolean,
     read: (String) -> ConfigValues, write: (String, ConfigValues, ConfigValues) -> Unit,
 ) {
+    require(before.keys == target.keys)
     val touched = mutableListOf<String>()
     try {
-        for (group in configGroups) {
+        for (group in before.keys) {
             val old = before.getValue(group)
             val next = target.getValue(group)
             if (read(group) != old) throw ConfigChanged()
@@ -132,7 +138,7 @@ internal fun applyConfig(
             write(group, old, next)
             check(read(group) == next)
         }
-        if (configGroups.any { read(it) != target.getValue(it) }) throw ConfigChanged()
+        if (before.keys.any { read(it) != target.getValue(it) }) throw ConfigChanged()
     } catch (error: Throwable) {
         var failed = false
         for (group in touched.asReversed()) {
