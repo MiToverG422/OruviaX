@@ -45,11 +45,13 @@ private fun XposedInterface.prepareHost(process: String, group: String?, system:
     scope = [LAUNCHER_PACKAGE, Hosts.Settings, Hosts.Telephony, Hosts.Phone, Hosts.Payment, Hosts.Theme, Hosts.ThemeAlt,
         Hosts.Clones, Hosts.Battery, Hosts.Updater, Hosts.SystemFiles, Hosts.Traffic, Hosts.Weather,
         Hosts.Share, Hosts.Picker, Hosts.PickerAlt, Hosts.Shot, Hosts.ShotAlt,
-        Hosts.Recorder, Hosts.RecorderAlt, Hosts.Sidebar, Hosts.Aod, Hosts.Ui, Hosts.System,
-        Hosts.Permission, Hosts.Controller, Hosts.ControllerAlt, Hosts.Game,
+        Hosts.Recorder, Hosts.RecorderAlt, Hosts.Sidebar, Hosts.Aod, Hosts.Ui, Hosts.Direct, Hosts.Metis, Hosts.System,
+        Hosts.Permission, Hosts.SafeCenter, Hosts.Controller, Hosts.ControllerAlt, Hosts.Game,
         Hosts.Wallpapers, Hosts.ColorEngine, Hosts.Engineer, Hosts.Pictorial,
         Hosts.QuickApp, Hosts.AssistantScreen, Hosts.Translation, Hosts.FileManager,
-        Hosts.Esim, Hosts.EsimAlt], staticScope = true)
+        Hosts.Esim, Hosts.EsimAlt, Hosts.SharedPower, Hosts.AppDetail, Hosts.Stdsp,
+        Hosts.Browser, Hosts.Wallet, Hosts.Keyboard,
+        Hosts.PackageInstaller, Hosts.PackageInstallerAlt, Hosts.AppMarket, Hosts.GoogleApp], staticScope = true)
 object ModuleEntry : YukiHookXposedModule {
     // YukiHook 1.5 registers raw framework listeners in the INIT phase only.
     override fun onInit() {
