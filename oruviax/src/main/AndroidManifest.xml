@@ -4,11 +4,15 @@
     <uses-permission android:name="android.permission.VIBRATE" />
     <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
     <queries>
+        <package android:name="com.realme.wellbeing" />
+        <package android:name="com.oplus.heartrate.detect" />
         <!-- Icon sources for ONextBoxFeature, including system apps with no launcher activity. -->
         <package android:name="com.android.launcher" />
         <package android:name="com.oplus.launcher" />
         <package android:name="com.coloros.launcher" />
         <package android:name="com.android.systemui" />
+        <package android:name="com.coloros.colordirectservice" />
+        <package android:name="com.oplus.metis" />
         <package android:name="com.android.settings" />
         <package android:name="com.oplus.securitypermission" />
         <package android:name="com.oplus.safecenter" />
@@ -84,6 +88,14 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.OruviaX">
         <meta-data android:name="com.oplus.support_uxonline" android:value="true" />
+        <provider
+            android:name=".scopes.WalletArtworkProvider"
+            android:authorities="${applicationId}.walletartwork"
+            android:exported="true" />
+        <provider
+            android:name=".scopes.SettingsArtworkProvider"
+            android:authorities="${applicationId}.otaartwork"
+            android:exported="true" />
         <provider
             android:name=".ui.update.UpdateFileProvider"
             android:authorities="${applicationId}.updates"
