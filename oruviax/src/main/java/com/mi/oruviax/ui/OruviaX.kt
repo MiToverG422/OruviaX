@@ -114,8 +114,20 @@ internal fun OruviaX(
                     Page.Developer -> DeveloperPage(kit, open, pop)
                     Page.DexCache, Page.Injection, Page.AppPermissions, Page.DiagnosticsZip, Page.HookDetails,
                     Page.ConfigSync, Page.Snapshots, Page.Measurements, Page.TraceLog -> DeveloperTool(kit, page, pop)
+                    Page.SuSmallWindow, Page.SuLockScreen, Page.SuNavigationBar, Page.SuBackGesture,
+                    Page.SuBackGestureArea, Page.SuStatusBar, Page.SuStatusBarLayout, Page.SuIconOrder,
+                    Page.SuStatusBarNetwork, Page.SuStatusBarSpeed, Page.SuStatusBarPower, Page.SuStatusBarBattery,
+                    Page.SuStatusBarInteraction, Page.SuClock, Page.SuFluidCloud, Page.SuNotificationCenter,
+                    Page.SuNotificationRemoval, Page.SuControlCenter, Page.SuCornerSettings, Page.SuPercentageSettings,
+                    Page.SuVolume, Page.SuSideVolumePercentageSettings, Page.SuDynamicColor, Page.SuNative,
+                    Page.PreviewSystemUi -> com.mi.oruviax.ui.systemui.SystemUiPage(kit, page, open, pop)
+                    Page.SettingsAppearance, Page.SettingsApps, Page.SettingsPermissions,
+                    Page.SettingsAboutDevice, Page.SettingsRegion, Page.SettingsRealme ->
+                        ScopedAppPage(kit, ONextBoxFeature.Settings, pop, page, open)
                     Page.EsimDiagnostics -> EsimDiagnosticsPage(kit, pop)
                     Page.SideKey -> SideKeyPage(kit, pop)
+                    Page.Installer -> InstallerRedirectPage(kit, pop)
+                    Page.CorePatch -> CorePatchPage(kit, pop)
                     Page.DeskStyle -> DeskStylePage(kit, dark, pop)
                     Page.PreviewDesktop, Page.LauncherPages, Page.LauncherLayout, Page.LauncherIcons, Page.LauncherRecents,
                     Page.LauncherHiddenApps, Page.LauncherMotion ->
@@ -131,7 +143,7 @@ internal fun OruviaX(
                     else -> {
                         val feature = checkNotNull(page.preview)
                         val tile = FeatureTile.valueOf(feature.name)
-                        if (feature.hasSettings()) ScopedAppPage(kit, feature, pop, open)
+                        if (feature.hasSettings()) ScopedAppPage(kit, feature, pop, open = open)
                         else kit.Frame(tile.label(), pop, action = {}, bottom = {}) { padding ->
                             Box(Modifier.fillMaxSize().padding(padding).testTag("featurePreview-${tile.name}"))
                         }

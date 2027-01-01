@@ -68,8 +68,14 @@ internal enum class Page(val preview: ONextBoxFeature? = null) : NavKey {
     PreviewQuickAppServices(ONextBoxFeature.QuickAppServices),
     PreviewAthena(ONextBoxFeature.Athena),
     Developer, DexCache, Injection, AppPermissions, DiagnosticsZip, HookDetails,
-    ConfigSync, Snapshots, Measurements, TraceLog, EsimDiagnostics, SideKey,
-    ReferenceDetail, ReferenceLicense;
+    ConfigSync, Snapshots, Measurements, TraceLog, EsimDiagnostics, SideKey, Installer, CorePatch,
+    ReferenceDetail, ReferenceLicense,
+    SuSmallWindow, SuLockScreen, SuNavigationBar, SuBackGesture, SuBackGestureArea,
+    SuStatusBar, SuStatusBarLayout, SuIconOrder, SuStatusBarNetwork, SuStatusBarSpeed,
+    SuStatusBarPower, SuStatusBarBattery, SuStatusBarInteraction, SuClock, SuFluidCloud,
+    SuNotificationCenter, SuNotificationRemoval, SuControlCenter, SuCornerSettings, SuPercentageSettings,
+    SuVolume, SuSideVolumePercentageSettings, SuDynamicColor, SuNative,
+    SettingsAppearance, SettingsApps, SettingsPermissions, SettingsAboutDevice, SettingsRegion, SettingsRealme;
 
     val available: Boolean get() = when (this) {
         LauncherMotion -> FeatureAvailability.launcherMotion
