@@ -1,11 +1,40 @@
 package com.mi.oruviax.systemui
 
+import com.mi.oruviax.systemui.MonetSettings.Palette
 import com.mi.oruviax.systemui.MonetSettings.Spec
 import java.lang.reflect.Constructor
 
 private fun Class<*>.constant(name: String) = runCatching {
     getDeclaredField(name).apply { isAccessible = true }.get(null)
 }.getOrNull()
+
+/** Some hosts omit CMF from ThemeStyle.values() but still accept it by name. */
+internal class MonetStyles(loader: ClassLoader?) {
+    private val styles: Map<Palette, Int?>
+
+    init {
+        fun host(name: String) = runCatching { HostClassLookup.load(name, loader) }.getOrNull()
+        val type = host("android.content.theming.ThemeStyle")
+        val valueOf = runCatching { type?.getMethod("valueOf", String::class.java) }.getOrNull()
+        // Some processes have no public ThemeStyle lookup. Only use the extended
+        // numeric table with the corresponding multi-seed, CMF-capable ColorScheme.
+        val knownStyles = valueOf == null && host("com.google.ux.material.libmonet.scheme.SchemeCmf") != null &&
+            runCatching {
+                host("com.android.systemui.monet.ColorScheme")?.getConstructor(
+                    List::class.java, Boolean::class.javaPrimitiveType, Integer.TYPE, Double::class.javaPrimitiveType)
+            }.getOrNull() != null
+        styles = Palette.entries.associateWith { palette ->
+            val id = when {
+                valueOf != null -> runCatching { valueOf.invoke(null, palette.name) as? Int }.getOrNull()
+                knownStyles -> palette.frameworkId
+                else -> type?.constant(palette.name) as? Int
+            }
+            id?.takeIf { it >= 0 } ?: if (palette == Palette.TONAL_SPOT) palette.frameworkId else null
+        }
+    }
+
+    operator fun get(palette: Palette): Int? = styles[palette]
+}
 
 /** ColorScheme has already built the palettes when it calls this constructor. */
 internal class MonetSchemeBinding(constructor: Constructor<*>) {

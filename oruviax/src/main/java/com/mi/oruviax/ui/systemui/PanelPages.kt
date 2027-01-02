@@ -137,8 +137,10 @@ internal fun UiCatalog.panelPages() {
         choice(MonetSettings.SPEC, R.string.su_feature_monet_color_spec_title,
             MonetSettings.Spec.entries.map { it.id to it.label } + off,
             summary = R.string.su_feature_monet_color_spec_summary)
-        toggle("systemui_force_tonal_spot", R.string.su_feature_force_tonal_spot_title,
-            R.string.su_feature_force_tonal_spot_summary)
+        choice(MonetSettings.PALETTE, R.string.su_feature_monet_palette_title,
+            MonetSettings.Palette.entries.map { it.id to it.label } + off,
+            default = MonetSettings.legacyPalette(checked(MonetSettings.PALETTE)),
+            summary = R.string.su_feature_monet_palette_summary)
     }
 
     page("Native", R.string.su_feature_group_native, R.string.su_feature_system_ui_native_entry_summary) {

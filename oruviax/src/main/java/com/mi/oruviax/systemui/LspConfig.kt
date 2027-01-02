@@ -68,7 +68,6 @@ internal object LspConfig {
     const val KEY_PERMANENT_CLOCK_SECONDS = "systemui_permanent_clock_seconds"
     const val KEY_ROUND_NOTIFICATION_CLEAR_BUTTON = "systemui_round_notification_clear_button"
     const val KEY_SYSTEMUI_FORCE_NATIVE_CLIPBOARD_OVERLAY = "systemui_force_native_clipboard_overlay"
-    const val KEY_SYSTEMUI_FORCE_TONAL_SPOT = "systemui_force_tonal_spot"
     const val KEY_SYSTEMUI_HIDE_MOBILE_ROAMING_INDICATOR = "systemui_hide_mobile_roaming_indicator"
     const val KEY_SYSTEMUI_HIDE_NETWORK_ACTIVITY_INDICATOR = "systemui_hide_network_activity_indicator"
     const val KEY_SYSTEMUI_HIDE_QS_EDIT = "systemui_hide_qs_edit"
@@ -103,7 +102,6 @@ internal object LspConfig {
     fun isSmallWindowFeatureEnabledXposed(feature: SmallWindowFeature) = HookConfigSnapshot.boolean(feature.key, false) == true
     fun isStatusBarInteractionFeatureEnabledXposed(feature: StatusBarInteractionFeature) = HookConfigSnapshot.boolean(feature.key, false) == true
     fun isSystemUiForceNativeClipboardOverlayEnabledXposed() = HookConfigSnapshot.boolean(KEY_SYSTEMUI_FORCE_NATIVE_CLIPBOARD_OVERLAY, false) == true
-    fun isSystemUiForceTonalSpotEnabledXposed() = HookConfigSnapshot.boolean(KEY_SYSTEMUI_FORCE_TONAL_SPOT, false) == true
     fun isSystemUiHideMobileRoamingIndicatorEnabledXposed() = HookConfigSnapshot.boolean(KEY_SYSTEMUI_HIDE_MOBILE_ROAMING_INDICATOR, false) == true
     fun isSystemUiHideNetworkActivityIndicatorEnabledXposed() = HookConfigSnapshot.boolean(KEY_SYSTEMUI_HIDE_NETWORK_ACTIVITY_INDICATOR, false) == true
     fun isSystemUiHideQsEditEnabledXposed() = HookConfigSnapshot.boolean(KEY_SYSTEMUI_HIDE_QS_EDIT, false) == true

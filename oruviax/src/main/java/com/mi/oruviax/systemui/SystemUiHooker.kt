@@ -38,7 +38,6 @@ object SystemUiHooker {
         "com.oplus.systemui.notification.sort.NotificationSortExImpl"
     private const val THEME_OVERLAY_CONTROLLER_CLASS =
         "com.android.systemui.theme.ThemeOverlayController"
-    private const val FRAMEWORK_THEME_STYLE_CLASS = "android.content.theming.ThemeStyle"
     private const val OPLUS_NODE_SPEC_BUILDER_EX_IMPL_CLASS =
         "com.oplus.systemui.statusbar.notification.collection.render.OplusNodeSpecBuilderExImpl"
     private const val OS17_MOBILE_BINDING_CLASS =
@@ -68,7 +67,6 @@ object SystemUiHooker {
     private const val HIDE_MOBILE_ROAMING = "systemui:hide-mobile-roaming"
     private val internationalNetworkDisplayApplied = AtomicBoolean(false)
     private val internationalNotificationStyleApplied = AtomicBoolean(false)
-    private val tonalSpotStyleApplied = AtomicBoolean(false)
     private val mobileRoamingIndicatorHidden = AtomicBoolean(false)
     private val networkActivityIndicatorHidden = AtomicBoolean(false)
     private val nativePowerMenuShown = AtomicBoolean(false)
@@ -178,12 +176,13 @@ object SystemUiHooker {
                 it.declaringClass.name == OPLUS_NODE_SPEC_BUILDER_EX_IMPL_CLASS ||
                 (it.declaringClass.name == FEATURE_OPTION_CLASS && it.name == "isExpRegion") },
         ) { hookInternationalNotificationStyle(classLoader) }
+        // Keep the original hook IDs so an active override survives a live module update.
         SystemUiHookActivation.installReversible(
-            "systemui:tonal-spot", setOf(LspConfig.KEY_SYSTEMUI_FORCE_TONAL_SPOT),
-            LspConfig::isSystemUiForceTonalSpotEnabledXposed,
+            "systemui:tonal-spot", setOf(MonetSettings.PALETTE),
+            { MonetSettings.palette() != null },
             legacyTarget = { it.declaringClass.name == THEME_OVERLAY_CONTROLLER_CLASS &&
                 it.name == "fetchThemeStyleFromSetting" },
-        ) { hookForceTonalSpotStyle(classLoader) }
+        ) { hookMonetPalette(classLoader) }
         SystemUiHookActivation.installReversible(
             "systemui:monet-spec", setOf(MonetSettings.SPEC),
             { MonetSettings.spec() != null },
@@ -203,40 +202,22 @@ object SystemUiHooker {
         log("SystemUI hooked in $packageName")
     }
 
-/** Dynamic palette style override, preserving the selected seed colour. */
-    private fun hookForceTonalSpotStyle(classLoader: ClassLoader?) {
-        val controllerClass = ModernReflect.findClassIfExists(
-            THEME_OVERLAY_CONTROLLER_CLASS,
-            classLoader,
-        ) ?: run {
-            log("SystemUI Tonal Spot hook unavailable: ThemeOverlayController missing")
+    private fun hookMonetPalette(classLoader: ClassLoader?) {
+        val controller = ModernReflect.findClassIfExists(THEME_OVERLAY_CONTROLLER_CLASS, classLoader) ?: run {
+            log("SystemUI Monet palette hook unavailable: ThemeOverlayController missing")
             return
         }
-        val tonalSpotValue = runCatching {
-            val styleClass = ModernReflect.findClass(
-                FRAMEWORK_THEME_STYLE_CLASS,
-                classLoader,
-            )
-            ModernReflect.callStaticMethod(styleClass, "valueOf", "TONAL_SPOT") as Int
-        }.getOrElse {
-            // ColorOS 17's framework ThemeStyle maps TONAL_SPOT to 1.
-            1
-        }
-        val methods = controllerClass.declaredMethods.filter { method ->
-            method.name == "fetchThemeStyleFromSetting" &&
-                method.parameterTypes.isEmpty() &&
-                method.returnType == Integer.TYPE
+        val styles = MonetStyles(classLoader)
+        val methods = controller.declaredMethods.filter {
+            it.name == "fetchThemeStyleFromSetting" && it.parameterCount == 0 && it.returnType == Integer.TYPE
         }
         methods.forEach { method ->
             val key = "systemui:force-tonal-spot:${method.toGenericString()}"
-            ModernHookRegistry.installFastMigrating(key, method, 0, XposedInterface.Hooker {
-                if (tonalSpotStyleApplied.compareAndSet(false, true)) {
-                    log("SystemUI dynamic palette style forced to TONAL_SPOT ($tonalSpotValue)")
-                }
-                tonalSpotValue
+            ModernHookRegistry.installFastMigrating(key, method, 0, XposedInterface.Hooker { chain ->
+                MonetSettings.palette()?.let(styles::get) ?: chain.proceed()
             })
         }
-        log("SystemUI Tonal Spot palette hooks: ${methods.size}")
+        log("SystemUI Monet palette hooks: ${methods.size}")
     }
 
     private fun hookForceMonetColorSpec(classLoader: ClassLoader?) {
