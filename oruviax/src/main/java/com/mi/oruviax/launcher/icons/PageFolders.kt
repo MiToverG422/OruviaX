@@ -232,15 +232,11 @@ internal fun IconHost.installFolderGuards(items: PageItems) {
 }
 
 private fun IconHost.simpleModeCheck(): () -> Boolean {
-    val named = type("com.android.launcher.mode.LauncherModeManager")
-    val mode = named ?: listOfNotNull(type("gr5"), type("as5")).single {
-        it.field("t")?.type?.name == "com.android.launcher.mode.LauncherMode" &&
-            it.method("c")?.returnType == it && it.method("m")?.returnType == spanBool
-    }
+    val mode = checkNotNull(modeManager())
     val instance = mode.declaredMethods.single {
         it.parameterCount == 0 && it.returnType == mode && Modifier.isStatic(it.modifiers)
     }.apply { isAccessible = true }
-    val simple = mode.getMethod(if (named == null) "m" else "isInSimpleMode")
+    val simple = mode.method("isInSimpleMode") ?: mode.getMethod("m")
     return { simple.invoke(instance.invoke(null)) == true }
 }
 

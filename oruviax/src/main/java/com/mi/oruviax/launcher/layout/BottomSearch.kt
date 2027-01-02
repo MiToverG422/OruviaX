@@ -28,6 +28,28 @@ internal fun LayoutHost.installSearch() {
     bind("search recovery") { installSearchRecovery(provider) }
 }
 
+/** These search implementations have several identical (Context) -> Boolean
+ * signatures. Match both providers and the manager before using the aliases. */
+internal enum class SearchProfile(
+    val exported: String, val manager: String, val region: String, val listener: String,
+    val dispatcher: String, val dispatch: String, val features: String, val fold: String,
+    val tablet: String, val screen: String, val engine: String,
+) {
+    V3("e", "iu0", "rq3", "oy4", "wg1", "y", "zy", "O0", "B1", "sp9", "tl3"),
+    V4("d", "iu0", "rq3", "py4", "gx2", "E", "ez", "K0", "x1", "xr9", "nl3"),
+    V5("e", "uu0", "yq3", "yy4", "tx2", "y", "gz", "D0", "q1", "jr9", "wl3");
+
+    fun matches(host: LayoutHost): Boolean {
+        val domestic = host.type(BOTTOM + "c") ?: return false
+        val google = host.type(BOTTOM + exported) ?: return false
+        val base = domestic.superclass ?: return false
+        return google.superclass == base &&
+            domestic.method(if (this == V5) "k" else "p", CTX)?.returnType == BOOL &&
+            google.method(if (this == V5) "s" else "t", CTX)?.returnType == Void.TYPE &&
+            host.type(manager)?.method(if (this == V5) "g" else "m", CTX)?.returnType == BOOL
+    }
+}
+
 /** A named implementation and the R8-inlined variant share the same native search contract.
  * Changing provider requires a launcher restart. Never replace an active widget mid-bind. */
 internal class SearchBinding(private val host: LayoutHost) {
@@ -38,12 +60,12 @@ internal class SearchBinding(private val host: LayoutHost) {
     val legacy = host.type(BOTTOM + "DomesticBottomSearch")?.let {
         runCatching { it.getDeclaredConstructor() }.isSuccess && host.type(BOTTOM + "i") != null
     } == true
-    val direct = !legacy && host.type(BOTTOM + "c")?.method("p", CTX)?.returnType == BOOL &&
-        host.type(BOTTOM + "e")?.method("t", CTX)?.returnType == Void.TYPE &&
-        host.type("iu0")?.method("m", CTX)?.returnType == BOOL
+    val profile = if (legacy) null else SearchProfile.entries.singleOrNull { it.matches(host) }
+    fun alias(previous: String, current: String) = if (profile == SearchProfile.V5) current else previous
     private val probe = when {
         legacy -> null
-        direct -> host.require(BOTTOM + if (google) "e" else "c").getDeclaredMethod(if (google) "t" else "p", CTX)
+        profile != null -> host.require(BOTTOM + if (google) profile.exported else "c")
+            .getDeclaredMethod(if (google) alias("t", "s") else alias("p", "k"), CTX)
         else -> host.symbols.find(if (google) "updateSupportQsbWidgetFlag: mSupportQsbWidgetFlag="
             else "readSupportBottomSearchFromBrowser: mBrowserSupportBottomSearch: ").single {
             it.paramTypeNames == listOf(CTX.name) && it.returnTypeName == if (google) "void" else "boolean"
@@ -53,7 +75,7 @@ internal class SearchBinding(private val host: LayoutHost) {
     val base = if (legacy) host.require(BOTTOM + "e") else checkNotNull(selected.superclass)
     val manager = when {
         legacy -> host.require(BOTTOM + "i")
-        direct -> host.require("iu0")
+        profile != null -> host.require(profile.manager)
         else -> host.require(host.symbols.find("BottomSearchManager").single { it.name == "getLogTag" }.className)
     }
     private val proxy = manager.declaredFields.single {
@@ -61,21 +83,21 @@ internal class SearchBinding(private val host: LayoutHost) {
     }.apply { isAccessible = true }
     private val save = when {
         legacy -> host.require(BOTTOM + "k").getDeclaredMethod("t", CTX, INT, BOOL)
-        direct -> host.require(BOTTOM + "a").getDeclaredMethod("q", CTX, INT, BOOL)
+        profile != null -> host.require(BOTTOM + "a").getDeclaredMethod(alias("q", "l"), CTX, INT, BOOL)
         else -> host.symbols.find("putInt LAUNCHER_SEARCH_SWITCH value: ").single {
             it.paramTypeNames == listOf(CTX.name, "int", "boolean")
         }.getMethodInstance(host.loader)
     }
     private val region = when {
         legacy -> null
-        direct -> host.require("rq3").slot("O")
+        profile != null -> host.require(profile.region).slot("O")
         else -> host.symbols.data(save).usingFields.map { it.field }.distinctBy { it.descriptor }.single {
             it.typeName == "boolean" && Modifier.isStatic(it.modifiers) && it.className != save.declaringClass.name
         }.getFieldInstance(host.loader).apply { isAccessible = true }
     }
-    val enabled = checkNotNull(manager.method(if (legacy) "r" else "m", CTX))
-    private val toggle = checkNotNull(save.declaringClass.method(if (legacy) "o" else "n", CTX))
-    val refresh = checkNotNull(selected.method(if (legacy) "o" else "l", home, BOOL))
+    val enabled = checkNotNull(manager.method(if (legacy) "r" else alias("m", "g"), CTX))
+    private val toggle = checkNotNull(save.declaringClass.method(if (legacy) "o" else alias("n", "h"), CTX))
+    val refresh = checkNotNull(selected.method(if (legacy) "o" else alias("l", "f"), home, BOOL))
     val support = if (legacy) selected.method("e", CTX)?.takeIf { it.returnType == BOOL } else selected.declaredMethods.single {
         it != probe && it.returnType == BOOL && !Modifier.isStatic(it.modifiers) &&
             it.parameterTypes.contentEquals(arrayOf(CTX))
@@ -112,11 +134,11 @@ internal class SearchBinding(private val host: LayoutHost) {
         if (!google) {
             initField { Interpolator::class.java.isAssignableFrom(it.type) }
         } else {
-            selected.slot("s").set(candidate, selected.slot("w").get(null))
-            selected.slot("u").set(candidate, "ExportBottomSearch")
-            val engine = checkNotNull(selected.slot("v").get(null))
+            selected.slot(alias("s", "r")).set(candidate, selected.slot(alias("w", "v")).get(null))
+            selected.slot(alias("u", "t")).set(candidate, "ExportBottomSearch")
+            val engine = checkNotNull(selected.slot(alias("v", "u")).get(null))
             val resolver = context.contentResolver
-            checkNotNull(engine.javaClass.method("i", String::class.java)).invoke(engine, Settings.Secure.getString(resolver, ENGINE))
+            checkNotNull(engine.javaClass.method(alias("i", "b"), String::class.java)).invoke(engine, Settings.Secure.getString(resolver, ENGINE))
             if (!observing) {
                 val observer = selected.declaredFields.single {
                     Modifier.isStatic(it.modifiers) && ContentObserver::class.java.isAssignableFrom(it.type)
@@ -156,7 +178,7 @@ internal class SearchBinding(private val host: LayoutHost) {
                 val ctx = call.getArg(0) as? Context ?: activity
                 if (active && ctx != null) available(call.thisObject, ctx) else call.proceed()
             }
-            if (!google) selected.method("d", launcher)?.takeIf { it.returnType == BOOL }?.let { method ->
+            if (!google) selected.method(alias("d", "n"), launcher)?.takeIf { it.returnType == BOOL }?.let { method ->
                 around(method) { call ->
                     if (active) supported(checkNotNull(call.thisObject), call.getArg(0) as Context) else call.proceed()
                 }
@@ -200,18 +222,21 @@ internal class SearchBinding(private val host: LayoutHost) {
     /** Newer domestic builds inline the product check in the task scheduler as well.
      * Use the existing lifecycle and the launcher's own suspend job, including its switch and cleanup. */
     private fun domesticJob() = with(host) {
-        val schedule = if (direct) selected.getDeclaredMethod("h", home, BOOL) else
+        val schedule = if (profile != null) selected.getDeclaredMethod(alias("h", "a"), home, BOOL) else
             symbols.find("interruptAddOrDelete: rus force disabled, interrupt=true").single {
                 it.className == selected.name && it.paramTypeNames == listOf(home.name, "boolean")
             }.getMethodInstance(loader)
         val job = require(BOTTOM + "DomesticBottomSearch\$addOrDeleteBottomSearchWidget\$2")
             .declaredConstructors.single { it.parameterCount == 4 && it.parameterTypes.take(3) == listOf(selected, home, BOOL) }
             .apply { isAccessible = true }
-        val related = if (direct) emptyList() else symbols.data(schedule).invokes
-        val dispatch = if (direct) require("wg1").methodsNamed("y").single { it.parameterCount == 5 } else
+        val related = if (profile != null) emptyList() else symbols.data(schedule).invokes
+        val dispatch = if (profile != null) require(profile.dispatcher).methodsNamed(profile.dispatch).single {
+            it.parameterCount == 5 && it.parameterTypes[2].name == "kotlinx.coroutines.CoroutineStart" &&
+                it.parameterTypes[3].name == "kotlin.jvm.functions.Function2" && it.parameterTypes[4] == INT
+        } else
             related.single { it.paramCount == 5 && it.paramTypeNames.takeLast(3) ==
                 listOf("kotlinx.coroutines.CoroutineStart", "kotlin.jvm.functions.Function2", "int") }.getMethodInstance(loader)
-        val scope = if (direct) require("androidx.lifecycle.b").methodsNamed("a").single { it.parameterCount == 1 }
+        val scope = if (profile != null) require("androidx.lifecycle.b").methodsNamed("a").single { it.parameterCount == 1 }
             else related.single { it.paramCount == 1 && it.className.startsWith("androidx.lifecycle.") &&
                 dispatch.parameterTypes[0].isAssignableFrom(require(it.returnTypeName)) }.getMethodInstance(loader)
         val lifecycle = home.getMethod("getLifecycle")
@@ -232,9 +257,9 @@ internal class SearchBinding(private val host: LayoutHost) {
 
 private fun LayoutHost.preference(binding: SearchBinding) {
     val fragment = require(LAUNCH + "settings." + if (binding.legacy) "LauncherSettingsFragment" else "c")
-    val group = fragment.slot("mLauncherCategory", "K")
-    val local = fragment.slot("mOpenBottomSearchBoxEntry", "C")
-    val exported = fragment.slot("mDockSearchBoxForQSB", "D")
+    val group = fragment.slot("mLauncherCategory", binding.alias("K", "J"))
+    val local = fragment.slot("mOpenBottomSearchBoxEntry", binding.alias("C", "B"))
+    val exported = fragment.slot("mDockSearchBoxForQSB", binding.alias("D", "C"))
     val entry = require("androidx.preference.Preference")
     val parent = entry.getMethod("getParent")
     val enable = entry.getMethod("setEnabled", BOOL)
@@ -246,7 +271,7 @@ private fun LayoutHost.preference(binding: SearchBinding) {
     val add = change("addPreference", if (binding.legacy) "b" else "g")
     val held = Collections.newSetFromMap(WeakHashMap<Any, Boolean>())
     val listener = if (!binding.google || binding.legacy) null else runCatching {
-        if (binding.direct) require("oy4") else {
+        if (binding.profile != null) require(binding.profile.listener) else {
             val target = symbols.find("jumpToTaskBarSearchPage: error=").single { it.returnTypeName == "void" }
             val owner = target.callers.single { method ->
                 method.returnTypeName == "boolean" && method.paramTypeNames == listOf(entry.name) &&

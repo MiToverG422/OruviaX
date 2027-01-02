@@ -77,6 +77,15 @@ internal open class LauncherHost(val api: XposedInterface, val loader: ClassLoad
     fun type(name: String): Class<*>? = runCatching { loader.loadClass(name) }.getOrNull()
     fun require(name: String) = checkNotNull(type(name)) { name }
 
+    // The active mode and previous mode are adjacent fields of the same type.
+    // Check the complete manager contract before using any obfuscated predicate.
+    fun modeManager(): Class<*>? = type("com.android.launcher.mode.LauncherModeManager")
+        ?: sequenceOf("gr5", "as5", "mr5").mapNotNull(::type).singleOrNull { owner ->
+            owner.declaredFields.count { it.type.name == "com.android.launcher.mode.LauncherMode" } == 2 &&
+                owner.method("c")?.let { Modifier.isStatic(it.modifiers) && it.returnType == owner } == true &&
+                listOf("l", "m", "o").all { owner.method(it)?.returnType == Boolean::class.javaPrimitiveType }
+        }
+
     fun bind(action: String, block: () -> Unit) {
         runCatching(block).onFailure {
             if (reported.add(action)) {

@@ -10,6 +10,7 @@ import com.mi.oruviax.launcher.reportLauncherFailure
 import com.mi.oruviax.launcher.tryDeoptimize
 import com.mi.oruviax.launcher.tryLauncherAction
 import java.lang.reflect.Method
+import java.lang.reflect.Modifier
 import java.util.WeakHashMap
 import kotlin.math.abs
 import kotlin.math.roundToInt
@@ -96,14 +97,34 @@ internal class PageItems(host: IconHost, val apps: Boolean, val folders: Boolean
     fun limit(page: Any, x: Int, y: Int) = PageSpan((columns.invoke(page) as Int) - x, (rows.invoke(page) as Int) - y)
 }
 
+/** Select the page, limits and down coordinates together. The neighbouring
+ * fields are also integers and looking them up separately can swap the axes. */
+internal class ResizeFrameFields(private val frame: Class<*>, cell: Class<*>) {
+    val page = frame.declaredFields.single { it.type == cell && !Modifier.isStatic(it.modifiers) }
+        .apply { isAccessible = true }
+
+    private val shifted = when (page.name) {
+        "w" -> false
+        "v" -> true
+        else -> error("Unknown resize frame layout")
+    }
+
+    private fun axis(name: String) = frame.slot(name).also {
+        check(it.type == spanInt && !Modifier.isStatic(it.modifiers))
+    }
+
+    val maxX = axis(if (shifted) "T" else "U")
+    val maxY = axis(if (shifted) "U" else "V")
+    val downX = axis(if (shifted) "l0" else "m0")
+    val downY = axis(if (shifted) "m0" else "n0")
+}
+
 private class ResizeFrames(private val host: IconHost, private val items: PageItems) {
     private val frame = host.require(FRAME)
     private val target = frame.getMethod("getItemView")
     private val manager = frame.getMethod("getResizeFrameAnimManager")
     private val hostInfo = target.returnType.getMethod("getHostViewInfo")
-    private val page = frame.slot("w").also { check(it.type == items.cell) }
-    private val maxX = frame.slot("U").also { check(it.type == spanInt) }
-    private val maxY = frame.slot("V").also { check(it.type == spanInt) }
+    private val fields = ResizeFrameFields(frame, items.cell)
     private val rect = items.cell.getMethod("cellToRect", Rect::class.java, spanInt, spanInt, spanInt, spanInt)
     private val children = items.cell.getMethod("getShortcutsAndWidgets")
     private val movable = items.lp.slot("canReorder")
@@ -129,8 +150,6 @@ private class ResizeFrames(private val host: IconHost, private val items: PageIt
     }
     private val drags = WeakHashMap<Any, Drag>()
     private val released = WeakHashMap<Any, PageCommit>()
-    private val downX = frame.slot("m0")
-    private val downY = frame.slot("n0")
     private var touchEvent: MotionEvent? = null
 
     private fun selected(owner: Any): Any? {
@@ -142,7 +161,7 @@ private class ResizeFrames(private val host: IconHost, private val items: PageIt
     private fun begin(owner: Any): Drag? {
         val item = selected(owner) ?: return null
         val view = owner as View
-        val board = page.get(owner) as? View ?: return null
+        val board = fields.page.get(owner) as? View ?: return null
         val x = items.x(item)
         val y = items.y(item)
         val limit = items.limit(board, x, y)
@@ -162,12 +181,12 @@ private class ResizeFrames(private val host: IconHost, private val items: PageIt
         val stepY = abs(pitch[1]).roundToInt()
         if (stepX <= 0 || stepY <= 0) return null
         return Drag(PagePull(initial, limit, stepX, stepY, view.layoutDirection == View.LAYOUT_DIRECTION_RTL,
-            downX.getInt(owner), downY.getInt(owner)),
+            fields.downX.getInt(owner), fields.downY.getInt(owner)),
             items.key(item), x, y)
     }
 
     private fun blocked(owner: Any, drag: Drag, size: PageSpan): Boolean {
-        val board = page.get(owner) ?: return true
+        val board = fields.page.get(owner) ?: return true
         val group = children.invoke(board) as? ViewGroup ?: return true
         val active = target.invoke(owner)
         for (i in 0 until group.childCount) {
@@ -206,8 +225,8 @@ private class ResizeFrames(private val host: IconHost, private val items: PageIt
             drag.pull.at(event.x.toInt(), event.y.toInt(), current) ?: return false
         }
         val animator = manager.invoke(owner) ?: return true
-        maxX.setInt(owner, drag.pull.limit.x)
-        maxY.setInt(owner, drag.pull.limit.y)
+        fields.maxX.setInt(owner, drag.pull.limit.x)
+        fields.maxY.setInt(owner, drag.pull.limit.y)
         if (desired != current && (desired != drag.last || end) &&
             (drag.cancelled || !blocked(owner, drag, desired))) {
             preview.invoke(animator, drag.x, 0f, 0f, drag.y, desired.x, desired.y, false)
@@ -221,8 +240,8 @@ private class ResizeFrames(private val host: IconHost, private val items: PageIt
             val item = selected(owner) ?: return
             val span = items.span(item)
             if (!span.extended) return
-            maxX.setInt(owner, maxOf(maxX.getInt(owner), span.x))
-            maxY.setInt(owner, maxOf(maxY.getInt(owner), span.y))
+            fields.maxX.setInt(owner, maxOf(fields.maxX.getInt(owner), span.x))
+            fields.maxY.setInt(owner, maxOf(fields.maxY.getInt(owner), span.y))
         }
         after(attached) { call, _ ->
             val owner = call.thisObject as View
@@ -281,7 +300,7 @@ private class ResizeFrames(private val host: IconHost, private val items: PageIt
             drags.remove(owner)
             // Also cover reopening an already oversized tile without moving.
             val item = runCatching { selected(owner) }.getOrNull()
-            val board = page.get(owner) as? View
+            val board = fields.page.get(owner) as? View
             tryLauncherAction("keep full page limits on detach") { protect(owner) }
             try { call.proceed() } finally {
                 tryLauncherAction("save launcher extension") {
