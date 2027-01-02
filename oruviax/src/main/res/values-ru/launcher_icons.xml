@@ -38,4 +38,7 @@
     <string name="launcher_notification_dot_shadow_summary">Восстановить тень под точкой уведомления, которую рисует AOSP</string>
     <string name="launcher_unlimited_folder_input">Убрать ограничение ввода в папках</string>
     <string name="launcher_unlimited_folder_input_summary">Убрать ограничение длины названия папки</string>
+    <string name="launcher_full_page_apps">Расширять значки до целой страницы</string>
+    <string name="launcher_full_page_folders">Расширять папки до целой страницы</string>
+    <string name="launcher_full_page_summary">После перезапуска рабочего стола потяните за правый нижний угол. Размер ограничен сеткой страницы без док-панели.</string>
 </resources>

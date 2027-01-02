@@ -37,6 +37,7 @@ internal data class LauncherState(
     val layout: LayoutSettings = LayoutSettings(),
     val library: Boolean = false,
     val motion: MotionSettings = MotionSettings(),
+    val supportsFullPage: Boolean = true,
 ) {
     val editable get() = status == LauncherStatus.Ready || status == LauncherStatus.Saving
 }
@@ -83,7 +84,7 @@ private fun launcherPreferences(context: Context, requested: LauncherChange?): L
         val icons = IconSettings.read(values)
         val layout = LayoutSettings.read(values)
         val current = LauncherState(LauncherStatus.Ready, values[DISSOLVE_KEY] == true, recent, canDissolve,
-            icons, layout, values[LIBRARY_KEY] == true, MotionSettings.read(values))
+            icons, layout, values[LIBRARY_KEY] == true, MotionSettings.read(values), supportsFullPage = major == 17)
         if (requested == null) {
             ConfigTools.confirmed(context, LAUNCHER_GROUP, values)
             return@locked current

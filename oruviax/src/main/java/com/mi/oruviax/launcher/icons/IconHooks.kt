@@ -1,7 +1,10 @@
 package com.mi.oruviax.launcher.icons
 
 import android.content.SharedPreferences
+import android.graphics.drawable.Drawable
 import android.util.Log
+import android.view.View
+import android.widget.TextView
 import com.mi.oruviax.diagnostics.DiagnosticData
 import com.mi.oruviax.diagnostics.FeatureProbe
 import com.mi.oruviax.launcher.LAUNCHER_GROUP
@@ -43,6 +46,28 @@ internal class IconHost(api: XposedInterface, loader: ClassLoader) : LauncherHos
     private val source = LiveIcons(api.getRemotePreferences(LAUNCHER_GROUP))
     val settings get() = source.value
     fun active(vararg options: IconOption) = options.any { settings[it] }
+
+    // LauncherHost deliberately binds each method only once. These two phases
+    // must share that one binding regardless of which options were installed.
+    private var measureIcon: ((TextView) -> Unit)? = null
+    private var finishBounds: ((View, Drawable) -> Unit)? = null
+
+    fun bindIconBounds(method: Method, before: ((TextView) -> Unit)? = null,
+                       after: ((View, Drawable) -> Unit)? = null) {
+        if (before != null) measureIcon = before
+        if (after != null) finishBounds = after
+        if (installed(method)) return
+        around(method) { call ->
+            val view = call.thisObject as TextView
+            measureIcon?.invoke(view)
+            val result = call.proceed()
+            val drawable = call.getArg(0) as? Drawable
+            if (drawable != null && finishBounds != null) tryLauncherAction("finish desktop icon bounds") {
+                finishBounds?.invoke(view, drawable)
+            }
+            result
+        }
+    }
 }
 
 internal open class LauncherHost(val api: XposedInterface, val loader: ClassLoader) {
@@ -144,5 +169,6 @@ internal fun installIconOptions(api: XposedInterface, loader: ClassLoader) {
         feature("folder indicators", IconOption.Indicator) { installFolderIndicators() }
         feature("folder close", IconOption.ReturnHome) { installFolderReturn() }
         feature("folder names", IconOption.LongNames) { installFolderNames() }
+        feature("full page resize", IconOption.FullPageApps, IconOption.FullPageFolders) { installFullPageResize() }
     }
 }
