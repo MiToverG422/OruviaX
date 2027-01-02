@@ -141,6 +141,10 @@ internal fun UiCatalog.panelPages() {
             MonetSettings.Palette.entries.map { it.id to it.label } + off,
             default = MonetSettings.legacyPalette(checked(MonetSettings.PALETTE)),
             summary = R.string.su_feature_monet_palette_summary)
+        toggle(MonetSettings.CUSTOM_SEED, R.string.su_monet_custom_seed_title)
+        whenVisible(checked(MonetSettings.CUSTOM_SEED)) {
+            color(MonetSettings.SEED, R.string.su_monet_seed_color, MonetSettings.DEFAULT_SEED.toInt())
+        }
     }
 
     page("Native", R.string.su_feature_group_native, R.string.su_feature_system_ui_native_entry_summary) {

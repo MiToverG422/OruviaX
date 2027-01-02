@@ -179,6 +179,9 @@
     <string name="su_keyguard_shuffle_pin_title">隨機排列數字密碼鍵盤</string>
     <string name="su_keyguard_swipe_pin_summary">滑過數字鍵輸入密碼，重複輸入同一數字時需滑出按鍵後再滑入</string>
     <string name="su_keyguard_swipe_pin_title">滑動輸入鎖定畫面數字密碼（實驗性）</string>
+    <string name="su_monet_custom_seed_title">自訂系統莫奈取色</string>
+    <string name="su_monet_seed_color">自訂顏色</string>
+    <string name="su_monet_seed_presets">預設顏色</string>
     <string name="su_monet_spec_2021">SPEC_2021</string>
     <string name="su_monet_spec_2025">SPEC_2025</string>
     <string name="su_monet_spec_2026">SPEC_2026</string>

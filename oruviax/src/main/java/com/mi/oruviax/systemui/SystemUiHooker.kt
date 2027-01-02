@@ -188,6 +188,10 @@ object SystemUiHooker {
             { MonetSettings.spec() != null },
             legacyTarget = { it.declaringClass.name == MonetSchemeBinding.SCHEME && it.parameterCount == 12 },
         ) { hookForceMonetColorSpec(classLoader) }
+        SystemUiHookActivation.installReversible(
+            "systemui:monet-seed", setOf(MonetSettings.CUSTOM_SEED, MonetSettings.SEED),
+            { MonetSettings.seed() != null },
+        ) { hookMonetSeed(classLoader) }
 
         SystemUiControlCenterHooks.hook(classLoader)
         SystemUiHookActivation.installReversible(
@@ -200,6 +204,28 @@ object SystemUiHooker {
             LspConfig::isNativeNotifyIconEnabledXposed, legacyTarget = SystemUiNotificationIconHooker::legacyTarget,
         ) { SystemUiNotificationIconHooker.hook(classLoader, packageName) }
         log("SystemUI hooked in $packageName")
+    }
+
+    private fun hookMonetSeed(classLoader: ClassLoader?) {
+        val binding = MonetSeedBinding(classLoader)
+        val targets = listOfNotNull(binding.overlays, binding.googleColors)
+        if (targets.isEmpty()) {
+            log("SystemUI Monet seed hook unavailable: no theme color entry points")
+            return
+        }
+        for (target in targets) {
+            ModernHookRegistry.installFast("systemui:monet-seed:${target.name}", target) { chain ->
+                val seed = MonetSettings.seed() ?: return@installFast chain.proceed()
+                val args = binding.arguments(target, chain.args, seed) ?: return@installFast chain.proceed()
+                binding.withSeed(seed) { chain.proceed(args) }
+            }
+        }
+        binding.filter?.let { filter ->
+            ModernHookRegistry.installFast("systemui:monet-seed:neutral", filter) { chain ->
+                binding.restoreNeutral(chain.proceed())
+            }
+        }
+        log("SystemUI Monet seed hooks: ${targets.size}, neutral colors: ${binding.filter != null}")
     }
 
     private fun hookMonetPalette(classLoader: ClassLoader?) {

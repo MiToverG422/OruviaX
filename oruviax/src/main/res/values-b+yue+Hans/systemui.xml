@@ -179,6 +179,9 @@
     <string name="su_keyguard_shuffle_pin_title">随机排列数字密码键盘</string>
     <string name="su_keyguard_swipe_pin_summary">扫过数字键输入密码，重复输入同一个数字要先扫出按键再扫入</string>
     <string name="su_keyguard_swipe_pin_title">滑动输入锁屏数字密码（实验性）</string>
+    <string name="su_monet_custom_seed_title">自订系统 Monet 取色</string>
+    <string name="su_monet_seed_color">自订颜色</string>
+    <string name="su_monet_seed_presets">预设颜色</string>
     <string name="su_monet_spec_2021">SPEC_2021</string>
     <string name="su_monet_spec_2025">SPEC_2025</string>
     <string name="su_monet_spec_2026">SPEC_2026</string>

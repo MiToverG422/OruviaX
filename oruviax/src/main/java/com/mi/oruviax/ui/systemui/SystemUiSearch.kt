@@ -104,6 +104,8 @@ private fun aliases(key: String): String {
         "DynamicColor" -> "动态配色|壁纸取色|莫奈|monet|material you"
         MonetSettings.SPEC -> "莫奈取色规范|颜色规范|monet spec|spec 2026"
         MonetSettings.PALETTE -> "莫奈调色盘|动态取色修复|monet palette|Tonal Spot|TonalSpot|FruitSalad|Monochrome"
+        MonetSettings.CUSTOM_SEED -> "自定义系统取色|壁纸取色|莫奈颜色|monet seed|custom system color"
+        MonetSettings.SEED -> "莫奈种子色|预设颜色|自选颜色|seed color|hex|RGB"
         "Native" -> "类原生|原生风格|AOSP|stock android"
         "small_window_mute_stashed" -> "小窗静音|挂起静音|mute floating window"
         "small_window_unlimited_count" -> "多开小窗|小窗数量|multiple floating windows"

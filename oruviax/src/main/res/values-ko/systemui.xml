@@ -179,6 +179,9 @@
     <string name="su_keyguard_shuffle_pin_title">PIN 키패드 무작위 배열</string>
     <string name="su_keyguard_swipe_pin_summary">숫자 키를 쓸어 PIN을 입력하며 같은 숫자는 키 밖으로 나갔다가 다시 들어와 입력합니다</string>
     <string name="su_keyguard_swipe_pin_title">스와이프로 PIN 입력 (실험적)</string>
+    <string name="su_monet_custom_seed_title">시스템 Monet 색상 맞춤설정</string>
+    <string name="su_monet_seed_color">사용자 지정 색상</string>
+    <string name="su_monet_seed_presets">기본 제공 색상</string>
     <string name="su_monet_spec_2021">SPEC_2021</string>
     <string name="su_monet_spec_2025">SPEC_2025</string>
     <string name="su_monet_spec_2026">SPEC_2026</string>

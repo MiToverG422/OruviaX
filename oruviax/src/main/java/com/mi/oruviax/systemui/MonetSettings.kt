@@ -7,6 +7,9 @@ internal object MonetSettings {
     const val SPEC = "systemui_monet_color_spec_mode"
     // Retain the original key so installed settings and existing backups keep their selection.
     const val PALETTE = "systemui_force_tonal_spot"
+    const val CUSTOM_SEED = "systemui_monet_custom_seed"
+    const val SEED = "systemui_monet_seed_color"
+    const val DEFAULT_SEED = 0xff2196f3L
     const val OFF = 0
 
     enum class Spec(val id: Int, val label: Int) {
@@ -31,6 +34,15 @@ internal object MonetSettings {
     }
 
     fun legacyPalette(enabled: Boolean) = if (enabled) Palette.TONAL_SPOT.id else OFF
+
+    // Color preferences can arrive as signed Ints widened to Long or as unsigned ARGB.
+    fun opaqueSeed(raw: Long?): Long {
+        val color = raw?.takeIf { it in Int.MIN_VALUE.toLong()..0xffffffffL } ?: DEFAULT_SEED
+        return (color and 0xffffffL) or 0xff000000L
+    }
+
+    fun seed(): Int? = if (HookConfigSnapshot.boolean(CUSTOM_SEED, false) == true)
+        opaqueSeed(HookConfigSnapshot.long(SEED)).toInt() else null
 
     fun palette(): Palette? {
         val fallback = legacyPalette(HookConfigSnapshot.boolean(PALETTE, false) == true)

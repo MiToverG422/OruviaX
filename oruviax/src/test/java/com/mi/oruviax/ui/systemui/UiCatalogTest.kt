@@ -50,7 +50,7 @@ class UiCatalogTest {
         assertEquals(12, catalog.values.count { it.parent == ROOT })
         val items = catalog.values.flatMap { it.allItems }.filterNot { it.kind == UiKind.Link || it.kind == UiKind.Reset }
         assertEquals(items.size, UiCatalog.fields.size)
-        assertEquals(172, items.size)
+        assertEquals(174, items.size)
         items.forEach { assertTrue(it.key, it.valid(it.default)) }
         for (section in catalog.values) {
             if (section.id != ROOT) assertNotNull(section.parent, catalog[section.parent])

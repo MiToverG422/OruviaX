@@ -179,6 +179,9 @@
     <string name="su_keyguard_shuffle_pin_title">PIN キーパッドをランダム配置</string>
     <string name="su_keyguard_swipe_pin_summary">数字キーをなぞって PIN を入力し、同じ数字を続けるときは一度キーの外に出てから戻ります</string>
     <string name="su_keyguard_swipe_pin_title">スワイプで PIN を入力（試験的）</string>
+    <string name="su_monet_custom_seed_title">システムの Monet カラーをカスタマイズ</string>
+    <string name="su_monet_seed_color">カスタムカラー</string>
+    <string name="su_monet_seed_presets">プリセットカラー</string>
     <string name="su_monet_spec_2021">SPEC_2021</string>
     <string name="su_monet_spec_2025">SPEC_2025</string>
     <string name="su_monet_spec_2026">SPEC_2026</string>
