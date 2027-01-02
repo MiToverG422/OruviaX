@@ -123,7 +123,7 @@
     <string name="su_feature_native_notify_icon_title">Biểu tượng thông báo gốc</string>
     <string name="su_feature_native_power_menu_summary">Sử dụng menu nguồn kiểu gốc</string>
     <string name="su_feature_native_power_menu_title">Menu nguồn gốc</string>
-    <string name="su_feature_navigation_handle_auto_hide_summary">Làm mờ thanh khi không sử dụng và khôi phục khi chạm</string>
+    <string name="su_feature_navigation_handle_auto_hide_summary">Thanh cử chỉ mờ dần đến khi ẩn hoàn toàn và hiện dần khi chạm vào</string>
     <string name="su_feature_navigation_handle_auto_hide_title">Tự động ẩn thanh cử chỉ</string>
     <string name="su_feature_navigation_handle_length_label">Độ dài thanh cử chỉ</string>
     <string name="su_feature_navigation_handle_length_title">Tùy chỉnh thanh cử chỉ</string>

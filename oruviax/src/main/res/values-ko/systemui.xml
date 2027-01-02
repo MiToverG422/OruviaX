@@ -123,7 +123,7 @@
     <string name="su_feature_native_notify_icon_title">기본 알림 아이콘</string>
     <string name="su_feature_native_power_menu_summary">기본 스타일 전원 메뉴 사용</string>
     <string name="su_feature_native_power_menu_title">기본 전원 메뉴</string>
-    <string name="su_feature_navigation_handle_auto_hide_summary">사용하지 않을 때 바를 흐리게 하고 터치하면 복원</string>
+    <string name="su_feature_navigation_handle_auto_hide_summary">사용하지 않을 때 제스처 바가 서서히 사라지고 터치하면 다시 나타납니다</string>
     <string name="su_feature_navigation_handle_auto_hide_title">제스처 바 자동 숨김</string>
     <string name="su_feature_navigation_handle_length_label">제스처 바 길이</string>
     <string name="su_feature_navigation_handle_length_title">제스처 바 사용자 지정</string>
