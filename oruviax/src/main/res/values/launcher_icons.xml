@@ -40,5 +40,5 @@
     <string name="launcher_unlimited_folder_input_summary">Remove folder-name length limits</string>
     <string name="launcher_full_page_apps">Expand app icons to a full page</string>
     <string name="launcher_full_page_folders">Expand folders to a full page</string>
-    <string name="launcher_full_page_summary">Restart the launcher, then drag the bottom-right handle to resize up to the full grid, excluding the dock.</string>
+    <string name="launcher_full_page_summary">Adjust the width and height one grid cell at a time, up to a full page.</string>
 </resources>

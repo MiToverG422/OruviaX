@@ -40,5 +40,5 @@
     <string name="launcher_unlimited_folder_input_summary">移除文件夹名称的输入长度限制</string>
     <string name="launcher_full_page_apps">扩展应用图标尺寸至整页</string>
     <string name="launcher_full_page_folders">扩展文件夹尺寸至整页</string>
-    <string name="launcher_full_page_summary">重启桌面后，拖动右下角手柄可逐格拉伸至整页，不含 Dock 栏</string>
+    <string name="launcher_full_page_summary">可逐格调整宽度和高度，最大可铺满整页</string>
 </resources>

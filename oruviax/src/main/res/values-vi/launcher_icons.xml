@@ -40,5 +40,5 @@
     <string name="launcher_unlimited_folder_input_summary">Bỏ giới hạn độ dài tên thư mục</string>
     <string name="launcher_full_page_apps">Mở rộng biểu tượng ứng dụng ra cả trang</string>
     <string name="launcher_full_page_folders">Mở rộng thư mục ra cả trang</string>
-    <string name="launcher_full_page_summary">Khởi động lại trình khởi chạy rồi kéo tay nắm ở góc dưới bên phải để mở rộng ra cả trang, không bao gồm thanh dock.</string>
+    <string name="launcher_full_page_summary">Có thể điều chỉnh chiều rộng và chiều cao theo từng ô, tối đa bằng cả trang.</string>
 </resources>
