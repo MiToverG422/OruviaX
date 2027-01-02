@@ -181,6 +181,7 @@
     <string name="su_keyguard_swipe_pin_title">스와이프로 PIN 입력 (실험적)</string>
     <string name="su_monet_spec_2021">SPEC_2021</string>
     <string name="su_monet_spec_2025">SPEC_2025</string>
+    <string name="su_monet_spec_2026">SPEC_2026</string>
     <string name="su_native_live_update_summary">플루이드 클라우드 대신 기본 실시간 업데이트 칩을 표시합니다</string>
     <string name="su_native_live_update_title">기본 실시간 알림 칩</string>
     <string name="su_nav_geometry_bottom">하단 여백</string>

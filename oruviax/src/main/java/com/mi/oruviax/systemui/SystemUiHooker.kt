@@ -39,10 +39,6 @@ object SystemUiHooker {
     private const val THEME_OVERLAY_CONTROLLER_CLASS =
         "com.android.systemui.theme.ThemeOverlayController"
     private const val FRAMEWORK_THEME_STYLE_CLASS = "android.content.theming.ThemeStyle"
-    private const val MONET_DYNAMIC_SCHEME_CLASS =
-        "com.google.ux.material.libmonet.dynamiccolor.DynamicScheme"
-    private const val MONET_SPEC_VERSION_CLASS =
-        "com.google.ux.material.libmonet.dynamiccolor.ColorSpec\$SpecVersion"
     private const val OPLUS_NODE_SPEC_BUILDER_EX_IMPL_CLASS =
         "com.oplus.systemui.statusbar.notification.collection.render.OplusNodeSpecBuilderExImpl"
     private const val OS17_MOBILE_BINDING_CLASS =
@@ -73,7 +69,6 @@ object SystemUiHooker {
     private val internationalNetworkDisplayApplied = AtomicBoolean(false)
     private val internationalNotificationStyleApplied = AtomicBoolean(false)
     private val tonalSpotStyleApplied = AtomicBoolean(false)
-    private val monetColorSpecApplied = AtomicBoolean(false)
     private val mobileRoamingIndicatorHidden = AtomicBoolean(false)
     private val networkActivityIndicatorHidden = AtomicBoolean(false)
     private val nativePowerMenuShown = AtomicBoolean(false)
@@ -190,9 +185,9 @@ object SystemUiHooker {
                 it.name == "fetchThemeStyleFromSetting" },
         ) { hookForceTonalSpotStyle(classLoader) }
         SystemUiHookActivation.installReversible(
-            "systemui:monet-spec", setOf(LspConfig.KEY_SYSTEMUI_MONET_COLOR_SPEC_MODE),
-            { LspConfig.getSystemUiMonetColorSpecModeXposed() != LspConfig.SYSTEMUI_MONET_COLOR_SPEC_OFF },
-            legacyTarget = { it.declaringClass.name == MONET_DYNAMIC_SCHEME_CLASS && it.parameterCount == 12 },
+            "systemui:monet-spec", setOf(MonetSettings.SPEC),
+            { MonetSettings.spec() != null },
+            legacyTarget = { it.declaringClass.name == MonetSchemeBinding.SCHEME && it.parameterCount == 12 },
         ) { hookForceMonetColorSpec(classLoader) }
 
         SystemUiControlCenterHooks.hook(classLoader)
@@ -244,43 +239,22 @@ object SystemUiHooker {
         log("SystemUI Tonal Spot palette hooks: ${methods.size}")
     }
 
-    /** Read the current choice on each host scheme creation, including 2021 to 2025 switches. */
     private fun hookForceMonetColorSpec(classLoader: ClassLoader?) {
-        val dynamicSchemeClass = ModernReflect.findClassIfExists(
-            MONET_DYNAMIC_SCHEME_CLASS,
-            classLoader,
-        ) ?: run {
+        val scheme = ModernReflect.findClassIfExists(MonetSchemeBinding.SCHEME, classLoader) ?: run {
             log("SystemUI Monet spec hook unavailable: DynamicScheme missing")
             return
         }
-        val specVersionClass = ModernReflect.findClassIfExists(
-            MONET_SPEC_VERSION_CLASS,
-            classLoader,
-        ) ?: run {
-            log("SystemUI Monet spec hook unavailable: SpecVersion missing")
-            return
-        }
-        fun spec(name: String) = runCatching {
-            specVersionClass.getDeclaredField(name).apply { isAccessible = true }.get(null)
-        }.getOrNull()
-        val spec2021 = spec("SPEC_2021")
-        val spec2025 = spec("SPEC_2025")
-        val constructors = dynamicSchemeClass.declaredConstructors.filter { constructor ->
-            constructor.parameterCount == 12 &&
-                constructor.parameterTypes.getOrNull(5)?.name == MONET_SPEC_VERSION_CLASS
-        }
+        val constructors = scheme.declaredConstructors.filter(MonetSchemeBinding::matches)
         constructors.forEach { constructor ->
+            val binding = MonetSchemeBinding(constructor)
             val key = "systemui:force-monet-spec:${constructor.toGenericString()}"
             ModernHookRegistry.installFastMigrating(key, constructor, 0, XposedInterface.Hooker { chain ->
-                val forced = when (LspConfig.getSystemUiMonetColorSpecModeXposed()) {
-                    LspConfig.SYSTEMUI_MONET_COLOR_SPEC_2021 -> spec2021
-                    LspConfig.SYSTEMUI_MONET_COLOR_SPEC_2025 -> spec2025
-                    else -> null
-                } ?: return@Hooker chain.proceed()
-                if (monetColorSpecApplied.compareAndSet(false, true)) log("SystemUI Monet spec forced to $forced")
-                chain.proceed(chain.args.toTypedArray().also { it[5] = forced })
+                val args = MonetSettings.spec()?.let { binding.arguments(it, chain.args) }
+                    ?: return@Hooker chain.proceed()
+                chain.proceed(args)
             })
         }
+        log("SystemUI Monet specification hooks: ${constructors.size}")
     }
 
     /** Equivalent to setting always_show_data_rat_icon_bool=false in SystemUI resources. */

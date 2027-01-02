@@ -77,18 +77,12 @@ internal object LspConfig {
     const val KEY_SYSTEMUI_HIDE_QS_TOP_CARRIER = "systemui_hide_qs_top_carrier"
     const val KEY_SYSTEMUI_INTERNATIONAL_NETWORK_DISPLAY = "systemui_international_network_display"
     const val KEY_SYSTEMUI_INTERNATIONAL_NOTIFICATION_STYLE = "systemui_international_notification_style"
-    const val KEY_SYSTEMUI_MONET_COLOR_SPEC_MODE = "systemui_monet_color_spec_mode"
     const val KEY_SYSTEMUI_NATIVE_POWER_MENU = "systemui_native_power_menu"
-    const val SYSTEMUI_MONET_COLOR_SPEC_OFF = 0
-    const val SYSTEMUI_MONET_COLOR_SPEC_2025 = 1
-    const val SYSTEMUI_MONET_COLOR_SPEC_2021 = 2
 
     fun getNavigationHandleLengthDpXposed() = ImmersiveNavigationRules.normalizeLengthPreference(
         HookConfigSnapshot.int(KEY_NAVIGATION_HANDLE_LENGTH_DP, -1) ?: -1)
     fun getNavigationHandleOpacityXposed() = ImmersiveNavigationRules.normalizeOpacity(
         HookConfigSnapshot.int(KEY_NAVIGATION_HANDLE_OPACITY, -1) ?: -1)
-    fun getSystemUiMonetColorSpecModeXposed() = HookConfigSnapshot.int(KEY_SYSTEMUI_MONET_COLOR_SPEC_MODE, 0)
-        ?.takeIf { it in 0..2 } ?: SYSTEMUI_MONET_COLOR_SPEC_OFF
     fun isAospBackPanelEnabledXposed() = when (HookConfigSnapshot.int(BackGestureSettings.STYLE, -1)) {
         0 -> true
         1, 2 -> false

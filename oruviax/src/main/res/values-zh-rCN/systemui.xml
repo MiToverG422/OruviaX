@@ -117,7 +117,7 @@
     <string name="su_feature_large_network_type_summary">使用放大的网络类型图标</string>
     <string name="su_feature_large_network_type_title">大号网络类型图标</string>
     <string name="su_feature_monet_color_spec_off">关闭</string>
-    <string name="su_feature_monet_color_spec_summary">直接覆盖 SystemUI 内部使用的动态取色规范</string>
+    <string name="su_feature_monet_color_spec_summary">指定 SystemUI 使用的动态取色规范</string>
     <string name="su_feature_monet_color_spec_title">强制设置莫奈取色规范</string>
     <string name="su_feature_native_notify_icon_summary">为支持的应用启用原生通知图标，需要重启系统</string>
     <string name="su_feature_native_notify_icon_title">原生通知图标</string>
@@ -181,6 +181,7 @@
     <string name="su_keyguard_swipe_pin_title">滑动输入锁屏数字密码（实验性）</string>
     <string name="su_monet_spec_2021">SPEC_2021</string>
     <string name="su_monet_spec_2025">SPEC_2025</string>
+    <string name="su_monet_spec_2026">SPEC_2026</string>
     <string name="su_native_live_update_summary">使用原生实时通知胶囊替代流体云</string>
     <string name="su_native_live_update_title">原生实时通知胶囊</string>
     <string name="su_nav_geometry_bottom">底部边距</string>

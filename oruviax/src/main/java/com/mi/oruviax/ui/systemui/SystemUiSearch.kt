@@ -4,6 +4,7 @@ import android.content.res.Resources
 import android.os.Build
 import com.mi.oruviax.R
 import com.mi.oruviax.systemui.BackGestureSettings
+import com.mi.oruviax.systemui.MonetSettings
 import com.mi.oruviax.ui.ONextBoxFeature
 import com.mi.oruviax.ui.SmartTarget
 import com.mi.oruviax.ui.navigation.Page
@@ -101,6 +102,7 @@ private fun aliases(key: String): String {
         "Volume" -> "音量面板|音量条|volume panel"
         "SideVolumePercentageSettings" -> "侧边音量百分比设置|volume percentage settings"
         "DynamicColor" -> "动态配色|壁纸取色|莫奈|monet|material you"
+        MonetSettings.SPEC -> "莫奈取色规范|颜色规范|monet spec|spec 2026"
         "Native" -> "类原生|原生风格|AOSP|stock android"
         "small_window_mute_stashed" -> "小窗静音|挂起静音|mute floating window"
         "small_window_unlimited_count" -> "多开小窗|小窗数量|multiple floating windows"
